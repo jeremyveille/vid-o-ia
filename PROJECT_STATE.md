@@ -4,7 +4,7 @@
 > **Dossier racine :** `C:\Users\jerem\vidéo ia`
 > **Projet actif :** `abeille-voyageuse` — *L'Abeille Voyageuse* (série/film 2D Animé Moderne 1080p, 16:9 plein écran, multi-voix français, sans barre de sous-titres)
 > **Environnement matériel :** Windows 11, Intel Core i7-13700K, 32 Go RAM, AMD Radeon RX 6700 XT (12 Go VRAM), ComfyUI Desktop v0.47.0 (`C:\Users\jerem\AppData\Local\Comfy-Desktop\ComfyUI-Installs\ComfyUI\ComfyUI`), `.venv` Python 3.12.10, FFmpeg 9.0.1, HyperFrames.
-> **Historique Git :** Aucun dépôt `.git` initialisé dans `C:\Users\jerem\vidéo ia` ni dans `abeille-voyageuse`.
+> **Historique Git & GitHub :** Dépôt Git initialisé sur `main` et connecté à `https://github.com/jeremyveille/vid-o-ia.git` (public, `.gitignore` excluant `.venv`, secrets et médias lourds).
 
 ---
 
