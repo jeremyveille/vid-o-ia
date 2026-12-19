@@ -1,0 +1,375 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      background: #1a1410;
+      font-family: 'Nunito', sans-serif;
+    }
+    .stage {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+    }
+    .src-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .bg-canvas {
+      position: absolute;
+      inset: 0;
+      width: 1920px;
+      height: 1080px;
+      display: block;
+    }
+    .actors-layer {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 4;
+    }
+    .actor-sprite {
+      position: absolute;
+      left: 0;
+      top: 0;
+      transform-origin: center center;
+      margin-left: -195px;
+      margin-top: -195px;
+      filter: drop-shadow(0 14px 20px rgba(42, 22, 8, 0.28));
+    }
+    .actor-sprite img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .trail-pollen {
+      position: absolute;
+      left: 0;
+      top: 0;
+      border-radius: 50%;
+      background: #ffe885;
+      box-shadow: 0 0 12px 2px rgba(255, 218, 72, 0.90);
+      z-index: 10;
+    }
+    .lantern-aura {
+      position: absolute;
+      left: -160px;
+      top: -160px;
+      width: 320px;
+      height: 320px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 228, 130, 0.72) 0%, rgba(255, 192, 72, 0.28) 42%, rgba(255, 170, 40, 0) 72%);
+      z-index: 11;
+      pointer-events: none;
+    }
+    .vignette {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 55% 40%, rgba(255,232,140,0.12) 40%, rgba(55,34,8,0.28) 100%);
+      pointer-events: none;
+      z-index: 14;
+    }
+    .sunbeam {
+      position: absolute;
+      top: -120px;
+      left: -80px;
+      width: 1300px;
+      height: 900px;
+      background: linear-gradient(128deg, rgba(255, 246, 196, 0.30) 0%, rgba(255, 230, 150, 0.10) 38%, rgba(255, 230, 150, 0) 70%);
+      pointer-events: none;
+      z-index: 15;
+    }
+    .particles {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 16;
+    }
+    .shooting-star {
+      position: absolute;
+      top: 140px;
+      left: 520px;
+      width: 240px;
+      height: 4px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,248,210,0.85) 75%, #ffffff 100%);
+      box-shadow: 0 0 16px rgba(255, 250, 220, 0.95);
+      transform-origin: right center;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .pollen {
+      position: absolute;
+      border-radius: 50%;
+      background: #ffe478;
+      box-shadow: 0 0 10px 2px rgba(255, 215, 70, 0.85);
+    }
+    .petal {
+      position: absolute;
+      border-radius: 65% 35% 70% 30% / 60% 40% 60% 40%;
+      box-shadow: 0 2px 6px rgba(90, 20, 20, 0.25);
+    }
+    .star {
+      position: absolute;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 0 12px 2px rgba(219, 234, 254, 0.95);
+    }
+    .chapter-pill {
+      position: absolute;
+      top: 96px;
+      left: 192px;
+      z-index: 22;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 13px 28px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, rgba(255, 249, 234, 0.92) 0%, rgba(248, 230, 195, 0.90) 100%);
+      border: 2.5px solid rgba(217, 154, 58, 0.92);
+      box-shadow: 0 10px 26px rgba(56, 30, 10, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    }
+    .chapter-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #c23b5e;
+      box-shadow: 0 0 8px rgba(194, 59, 94, 0.45);
+      flex-shrink: 0;
+    }
+    .chapter-text {
+      color: #4d2511;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
+    }
+    .title-card {
+      position: absolute;
+      top: 104px;
+      left: 192px;
+      z-index: 22;
+      max-width: 860px;
+      padding: 10px;
+      border-radius: 30px;
+      background: linear-gradient(165deg, rgba(255, 249, 234, 0.93) 0%, rgba(249, 232, 198, 0.90) 100%);
+      border: 3px solid rgba(217, 154, 58, 0.92);
+      box-shadow: 0 18px 46px rgba(56, 30, 10, 0.30), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    }
+    .title-card-inner {
+      padding: 22px 34px 24px 34px;
+      border-radius: 22px;
+      border: 2px dashed rgba(176, 118, 48, 0.48);
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .brand-logo {
+      height: 36px;
+      width: auto;
+      display: block;
+      filter: drop-shadow(0 1px 2px rgba(45, 28, 12, 0.16));
+    }
+    .brand-logo-sm {
+      height: 32px;
+      width: auto;
+      display: block;
+      filter: drop-shadow(0 1px 2px rgba(45, 28, 12, 0.16));
+    }
+    .eyebrow {
+      color: #8f571d;
+      font-size: 28px;
+      font-weight: 800;
+      font-style: italic;
+      letter-spacing: 0.6px;
+    }
+    .main-title {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 72px;
+      line-height: 1.06;
+      font-weight: 900;
+      color: #4d2511;
+      text-shadow: 0 2px 0 rgba(255, 255, 255, 0.72);
+    }
+    .sub-title {
+      margin-top: 10px;
+      font-size: 30px;
+      font-weight: 800;
+      color: #c23b5e;
+    }
+    .end-banner {
+      position: absolute;
+      bottom: 84px;
+      left: 230px;
+      right: 230px;
+      z-index: 22;
+      padding: 9px;
+      border-radius: 28px;
+      background: linear-gradient(165deg, rgba(255, 249, 234, 0.93) 0%, rgba(248, 229, 193, 0.91) 100%);
+      border: 3px solid rgba(217, 154, 58, 0.92);
+      box-shadow: 0 18px 46px rgba(48, 22, 10, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    }
+    .end-banner-inner {
+      padding: 18px 34px 20px 34px;
+      border-radius: 20px;
+      border: 2px dashed rgba(176, 118, 48, 0.48);
+      text-align: center;
+    }
+    .end-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+    .end-kicker {
+      color: #9e5d19;
+      font-size: 28px;
+      font-weight: 900;
+      letter-spacing: 2.5px;
+    }
+    .end-sep {
+      color: #c98a32;
+      font-size: 28px;
+      font-weight: 900;
+    }
+    .end-title {
+      margin: 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 56px;
+      font-weight: 900;
+      color: #4d2511;
+      text-shadow: 0 2px 0 rgba(255, 255, 255, 0.7);
+    }
+    .end-sub {
+      margin-top: 6px;
+      font-size: 30px;
+      font-weight: 800;
+      color: #c23b5e;
+    }
+    .end-credits {
+      margin-top: 10px;
+      font-size: 20px;
+      font-weight: 700;
+      color: #6b4423;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene_06" data-width="1920" data-height="1080">
+    <div id="scene_06-stage" class="stage" data-layout-allow-overflow>
+      <img id="scene_06-src" class="src-hidden" src="assets/bgs/bg_06.jpg" alt="Un cœur en or" data-layout-ignore />
+      <canvas id="scene_06-canvas" class="bg-canvas" width="1920" height="1080"></canvas>
+      
+      <div class="actors-layer" data-layout-ignore>
+      <div id="s06-bf1" class="actor-sprite" style="width:140px;z-index:7;" data-layout-ignore><img src="assets/actors/butterfly_orange.png" alt="" /></div>
+      <div id="s06-tr-0" class="trail-pollen" style="width:16px;height:16px;" data-layout-ignore></div>
+      <div id="s06-tr-1" class="trail-pollen" style="width:16px;height:16px;" data-layout-ignore></div>
+      <div id="s06-tr-2" class="trail-pollen" style="width:16px;height:16px;" data-layout-ignore></div>
+      <div id="s06-tr-3" class="trail-pollen" style="width:16px;height:16px;" data-layout-ignore></div>
+      <div id="s06-tr-4" class="trail-pollen" style="width:12px;height:12px;" data-layout-ignore></div>
+      <div id="s06-tr-5" class="trail-pollen" style="width:12px;height:12px;" data-layout-ignore></div>
+      <div id="s06-tr-6" class="trail-pollen" style="width:12px;height:12px;" data-layout-ignore></div>
+      <div id="s06-tr-7" class="trail-pollen" style="width:12px;height:12px;" data-layout-ignore></div>
+      <div id="s06-tr-8" class="trail-pollen" style="width:12px;height:12px;" data-layout-ignore></div>
+      <div id="s06-tr-9" class="trail-pollen" style="width:8px;height:8px;" data-layout-ignore></div>
+      <div id="s06-tr-10" class="trail-pollen" style="width:8px;height:8px;" data-layout-ignore></div>
+      <div id="s06-tr-11" class="trail-pollen" style="width:8px;height:8px;" data-layout-ignore></div>
+      <div id="s06-tr-12" class="trail-pollen" style="width:8px;height:8px;" data-layout-ignore></div>
+      <div id="s06-tr-13" class="trail-pollen" style="width:8px;height:8px;" data-layout-ignore></div>
+      <div id="s06-tr-14" class="trail-pollen" style="width:8px;height:8px;" data-layout-ignore></div>
+      <div id="s06-tr-15" class="trail-pollen" style="width:8px;height:8px;" data-layout-ignore></div>
+      <div id="s06-lili" class="actor-sprite" style="width:395px;z-index:12;" data-layout-ignore><img src="assets/actors/lili_pollen.png" alt="" /></div>
+      </div>
+      <div class="vignette" data-layout-ignore></div>
+      <div id="scene_06-sunbeam" class="sunbeam" data-layout-ignore></div>
+      <div class="particles" data-layout-ignore>
+      <div id="s06-p00" class="pollen" style="left:499px;top:359px;width:9px;height:9px;"></div>
+      <div id="s06-p01" class="pollen" style="left:987px;top:797px;width:12px;height:12px;"></div>
+      <div id="s06-p02" class="pollen" style="left:335px;top:324px;width:14px;height:14px;"></div>
+      <div id="s06-p03" class="pollen" style="left:594px;top:641px;width:16px;height:16px;"></div>
+      <div id="s06-p04" class="pollen" style="left:1678px;top:607px;width:16px;height:16px;"></div>
+      <div id="s06-p05" class="pollen" style="left:1326px;top:122px;width:15px;height:15px;"></div>
+      <div id="s06-p06" class="pollen" style="left:843px;top:540px;width:16px;height:16px;"></div>
+      <div id="s06-p07" class="pollen" style="left:1546px;top:570px;width:9px;height:9px;"></div>
+      <div id="s06-p08" class="pollen" style="left:1796px;top:158px;width:12px;height:12px;"></div>
+      <div id="s06-p09" class="pollen" style="left:198px;top:857px;width:13px;height:13px;"></div>
+      <div id="s06-p10" class="pollen" style="left:415px;top:560px;width:8px;height:8px;"></div>
+      <div id="s06-p11" class="pollen" style="left:382px;top:504px;width:16px;height:16px;"></div>
+      <div id="s06-p12" class="pollen" style="left:813px;top:123px;width:9px;height:9px;"></div>
+      <div id="s06-p13" class="pollen" style="left:382px;top:480px;width:12px;height:12px;"></div>
+      <div id="s06-p14" class="pollen" style="left:849px;top:393px;width:9px;height:9px;"></div>
+      <div id="s06-p15" class="pollen" style="left:1593px;top:853px;width:12px;height:12px;"></div>
+      <div id="s06-p16" class="pollen" style="left:170px;top:267px;width:14px;height:14px;"></div>
+      <div id="s06-p17" class="pollen" style="left:613px;top:579px;width:15px;height:15px;"></div>
+      </div>
+      
+    <div id="scene_06-chapter" class="chapter-pill">
+      <span class="chapter-dot"></span>
+      <span class="chapter-text">Chapitre 6 — Le pollen magique</span>
+    </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#scene_06-stage", {opacity: 0}, {opacity: 1, duration: 0.65, ease: "power2.out"}, 0);
+    const stageCtrl = window.initCartoonStage({"canvasId": "scene_06-canvas", "imgId": "scene_06-src", "duration": 18.62, "scaleFrom": 1.03, "scaleTo": 1.1, "panFrom": [0.01, -0.005], "panTo": [-0.01, 0.005], "windAmp": 0.0068, "windXRange": [-0.2, 1.2], "waterLevel": 0.56, "nightMode": false});
+    const sceneActorsCfg = [{"id": "s06-bf1", "src": "assets/actors/butterfly_orange.png", "w": 140, "z": 7, "kind": "butterfly", "bobFreq": 4.2, "bobAmp": 20, "flapFreq": 14.5, "phase": 1.8, "waypoints": [{"t": 0.0, "x": 1980, "y": 280, "scale": 0.72}, {"t": 9.31, "x": 1080, "y": 230, "scale": 0.78}, {"t": 18.62, "x": -100, "y": 310, "scale": 0.74}]}, {"id": "s06-lili", "src": "assets/actors/lili_pollen.png", "w": 395, "z": 12, "kind": "lili", "bobFreq": 4.4, "bobAmp": 18, "phase": 0.0, "trailPrefix": "s06-tr-", "trailCount": 16, "waypoints": [{"t": 0.0, "x": -140, "y": 340, "scale": 0.9}, {"t": 4.5, "x": 580, "y": 420, "scale": 0.98}, {"t": 9.2, "x": 980, "y": 410, "scale": 1.04, "face": 1}, {"t": 13.8, "x": 1240, "y": 370, "scale": 1.02, "face": 1}, {"t": 18.62, "x": 1680, "y": 280, "scale": 0.92}]}];
+    // Center each actor sprite dynamically based on its authored width
+    sceneActorsCfg.forEach(function(a) {
+      const el = document.getElementById(a.id);
+      if (el) {
+        el.style.marginLeft = (-a.w * 0.5) + "px";
+        el.style.marginTop = (-a.w * 0.5) + "px";
+      }
+    });
+    const sceneClock = { t: 0 };
+    if (window.updateCartoonActors) window.updateCartoonActors(sceneActorsCfg, 0);
+    tl.fromTo(sceneClock, { t: 0 }, {
+      t: 18.57,
+      duration: 18.57,
+      ease: "none",
+      onUpdate: function() {
+        if (stageCtrl) stageCtrl.render(sceneClock.t);
+        if (window.updateCartoonActors) window.updateCartoonActors(sceneActorsCfg, sceneClock.t);
+      }
+    }, 0);
+    tl.fromTo("#scene_06-sunbeam", {opacity: 0.16, x: -40}, {opacity: 0.34, x: 50, duration: 17.69, ease: "sine.inOut"}, 0);
+    tl.fromTo("#s06-p00", {x:0, y:0, scale:0.65, opacity:0}, {x:163, y:-196, scale:1.15, opacity:0.77, duration:16.75, ease:"sine.inOut"}, 1.47);
+    tl.fromTo("#s06-p01", {x:0, y:0, scale:0.65, opacity:0}, {x:116, y:-244, scale:1.15, opacity:0.65, duration:14.62, ease:"sine.inOut"}, 3.6);
+    tl.fromTo("#s06-p02", {x:0, y:0, scale:0.65, opacity:0}, {x:4, y:-268, scale:1.15, opacity:0.76, duration:15.01, ease:"sine.inOut"}, 3.21);
+    tl.fromTo("#s06-p03", {x:0, y:0, scale:0.65, opacity:0}, {x:49, y:-398, scale:1.15, opacity:0.65, duration:16.93, ease:"sine.inOut"}, 1.29);
+    tl.fromTo("#s06-p04", {x:0, y:0, scale:0.65, opacity:0}, {x:176, y:-233, scale:1.15, opacity:0.63, duration:16.69, ease:"sine.inOut"}, 1.53);
+    tl.fromTo("#s06-p05", {x:0, y:0, scale:0.65, opacity:0}, {x:-69, y:-210, scale:1.15, opacity:0.8, duration:16.48, ease:"sine.inOut"}, 1.74);
+    tl.fromTo("#s06-p06", {x:0, y:0, scale:0.65, opacity:0}, {x:51, y:-272, scale:1.15, opacity:0.63, duration:15.56, ease:"sine.inOut"}, 2.66);
+    tl.fromTo("#s06-p07", {x:0, y:0, scale:0.65, opacity:0}, {x:100, y:-390, scale:1.15, opacity:0.74, duration:16.19, ease:"sine.inOut"}, 2.03);
+    tl.fromTo("#s06-p08", {x:0, y:0, scale:0.65, opacity:0}, {x:-14, y:-203, scale:1.15, opacity:0.67, duration:17.87, ease:"sine.inOut"}, 0.35);
+    tl.fromTo("#s06-p09", {x:0, y:0, scale:0.65, opacity:0}, {x:197, y:-353, scale:1.15, opacity:0.88, duration:15.54, ease:"sine.inOut"}, 2.68);
+    tl.fromTo("#s06-p10", {x:0, y:0, scale:0.65, opacity:0}, {x:81, y:-209, scale:1.15, opacity:0.52, duration:16.31, ease:"sine.inOut"}, 1.91);
+    tl.fromTo("#s06-p11", {x:0, y:0, scale:0.65, opacity:0}, {x:69, y:-211, scale:1.15, opacity:0.76, duration:14.26, ease:"sine.inOut"}, 3.96);
+    tl.fromTo("#s06-p12", {x:0, y:0, scale:0.65, opacity:0}, {x:155, y:-245, scale:1.15, opacity:0.86, duration:14.36, ease:"sine.inOut"}, 3.86);
+    tl.fromTo("#s06-p13", {x:0, y:0, scale:0.65, opacity:0}, {x:117, y:-381, scale:1.15, opacity:0.63, duration:16.29, ease:"sine.inOut"}, 1.93);
+    tl.fromTo("#s06-p14", {x:0, y:0, scale:0.65, opacity:0}, {x:28, y:-224, scale:1.15, opacity:0.82, duration:16.76, ease:"sine.inOut"}, 1.46);
+    tl.fromTo("#s06-p15", {x:0, y:0, scale:0.65, opacity:0}, {x:154, y:-272, scale:1.15, opacity:0.47, duration:17.2, ease:"sine.inOut"}, 1.02);
+    tl.fromTo("#s06-p16", {x:0, y:0, scale:0.65, opacity:0}, {x:-8, y:-221, scale:1.15, opacity:0.79, duration:17.44, ease:"sine.inOut"}, 0.78);
+    tl.fromTo("#s06-p17", {x:0, y:0, scale:0.65, opacity:0}, {x:148, y:-348, scale:1.15, opacity:0.86, duration:14.44, ease:"sine.inOut"}, 3.78);
+    
+    
+    tl.fromTo("#scene_06-chapter", {opacity: 0, x: -24}, {opacity: 1, x: 0, duration: 0.65, ease: "power3.out"}, 0.35);
+    tl.to("#scene_06-chapter", {opacity: 0, x: -12, duration: 0.55, ease: "power2.in"}, 4.8);
+    tl.to("#scene_06-stage", {opacity: 0, duration: 0.6, ease: "power2.in"}, 17.97);
+    window.__timelines["scene_06"] = tl;
+  </script>
+</template>

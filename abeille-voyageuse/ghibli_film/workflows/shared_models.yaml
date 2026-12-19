@@ -1,0 +1,8 @@
+comfyui_shared:
+  base_path: C:/Users/jerem/AppData/Local/Comfy-Desktop/ComfyUI-Shared/
+  checkpoints: models/checkpoints
+  diffusion_models: models/diffusion_models
+  loras: models/loras
+  text_encoders: models/text_encoders
+  vae: models/vae
+  latent_upscale_models: models/latent_upscale_models

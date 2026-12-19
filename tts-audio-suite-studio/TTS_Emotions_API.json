@@ -1,0 +1,59 @@
+{
+  "1": {
+    "class_type": "Qwen3TTSEngineNode",
+    "inputs": {
+      "model_variant": "Voice Design - 1.7B VoiceDesign",
+      "device": "auto",
+      "voice_preset": "None (Zero-shot / Custom)",
+      "language": "French",
+      "instruct": "",
+      "top_k": 50,
+      "top_p": 0.95,
+      "temperature": 0.8,
+      "repetition_penalty": 1.05,
+      "max_new_tokens": 2048,
+      "dtype": "float16",
+      "attn_implementation": "sdpa",
+      "x_vector_only_mode": false,
+      "use_torch_compile": false,
+      "use_cuda_graphs": false,
+      "compile_mode": "default",
+      "asr_use_forced_aligner": false,
+      "asr_translate_target_language": "French",
+      "asr_translate_instruction_override": "Translate the speech from {source_language} into {target_language} text. Return only the translated text.",
+      "runtime_mode": "⚠️ Shared Runtime"
+    },
+    "_meta": {
+      "title": "⚙️ Qwen3-TTS Engine (1.7B VoiceDesign - Français)"
+    }
+  },
+  "2": {
+    "class_type": "UnifiedVoiceDesignerNode",
+    "inputs": {
+      "TTS_engine": [
+        "1",
+        0
+      ],
+      "reference_text": "Ne t'inquiète pas, je vais t'aider ! Un peu de pollen magique, et hop !",
+      "seed": 5101,
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, native Parisian French accent with completely natural French pronunciation, bright sweet lively cartoon heroine tone, warm encouraging joyful energy."
+    },
+    "_meta": {
+      "title": "🎨 Voice Designer (Lili l'Abeille - Joie & Bienveillance)"
+    }
+  },
+  "3": {
+    "class_type": "SaveAudioAdvanced",
+    "inputs": {
+      "audio": [
+        "2",
+        1
+      ],
+      "filename_prefix": "tts_abeille/01_lili_pollen_qwen3_vd",
+      "format": "flac"
+    },
+    "_meta": {
+      "title": "Save Audio (Lossless FLAC -> WAV 48kHz)"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "total_duration": 187.02,
+  "voice": "fr-FR-YvetteNeural",
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "L'abeille voyageuse",
+      "subtitle_header": "Chapitre 1 — La prairie de Lili",
+      "narration": "Au milieu d'une immense prairie couverte de fleurs sauvages vivait une petite abeille nommée Lili. Lili n'était pas une abeille comme les autres. Pendant que les ruches bourdonnaient autour des champs de lavande, elle rêvait d'aventure, de grands paysages, et surtout, de magnifiques fleurs rares à découvrir.",
+      "captions": [
+        "Au milieu d'une immense prairie couverte de fleurs sauvages vivait une petite abeille nommée Lili.",
+        "Lili n'était pas une abeille comme les autres.",
+        "Pendant que les ruches bourdonnaient autour des champs de lavande,",
+        "elle rêvait d'aventure, de grands paysages, et de magnifiques fleurs rares à découvrir."
+      ],
+      "lead_in": 1.6,
+      "tail": 1.2,
+      "index": 1,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_01.mp3",
+      "vo_duration": 18.38,
+      "scene_start": 0.0,
+      "scene_duration": 21.18,
+      "vo_abs_start": 1.6
+    },
+    {
+      "id": "scene_02",
+      "title": "Le grand départ",
+      "subtitle_header": "Chapitre 2 — À l'aventure !",
+      "narration": "Un matin de printemps, elle enfila son petit chapeau de voyage, prit une minuscule carte froissée, et annonça joyeusement : Aujourd'hui, je pars explorer le monde des fleurs ! Elle s'envola au-dessus des collines dorées, des rivières brillantes et des jardins parfumés.",
+      "captions": [
+        "Un matin de printemps, elle enfila son petit chapeau de voyage et prit sa carte froissée.",
+        "« Aujourd'hui, je pars explorer le monde des fleurs ! »",
+        "Elle s'envola au-dessus des collines dorées, des rivières brillantes et des jardins parfumés."
+      ],
+      "lead_in": 0.6,
+      "tail": 1.1,
+      "index": 2,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_02.mp3",
+      "vo_duration": 16.37,
+      "scene_start": 21.18,
+      "scene_duration": 18.07,
+      "vo_abs_start": 21.78
+    },
+    {
+      "id": "scene_03",
+      "title": "La mer de coquelicots",
+      "subtitle_header": "Chapitre 3 — Les coquelicots rieurs",
+      "narration": "Très vite, elle découvrit un champ immense rempli de coquelicots rouges éclatants, qui ondulaient sous le vent comme une mer magique. Bouche bée, Lili s'émerveilla : Oh, vous êtes encore plus beaux que dans mes rêves ! Les coquelicots riaient doucement pendant qu'elle butinait, laissant derrière elle une pluie dorée de pollen scintillant.",
+      "captions": [
+        "Elle découvrit un champ immense de coquelicots rouges ondulant comme une mer magique.",
+        "« Oh… vous êtes encore plus beaux que dans mes rêves ! »",
+        "Lili butina délicatement chaque fleur, laissant une pluie dorée de pollen scintillant."
+      ],
+      "lead_in": 0.6,
+      "tail": 1.1,
+      "index": 3,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_03.mp3",
+      "vo_duration": 19.42,
+      "scene_start": 39.25,
+      "scene_duration": 21.12,
+      "vo_abs_start": 39.85
+    },
+    {
+      "id": "scene_04",
+      "title": "De nouvelles amies",
+      "subtitle_header": "Chapitre 4 — Tulipes et marguerites",
+      "narration": "Plus loin, Lili se fit des amies partout où elle passait : des tulipes multicolores qui racontaient des histoires rigolotes sur une tulipe ballerine qui dansait même sous la pluie, et des marguerites timides qui adoraient ses doux compliments.",
+      "captions": [
+        "Plus loin, Lili se fit des amies partout où elle passait :",
+        "des tulipes multicolores qui racontaient des histoires drôlissimes,",
+        "et des marguerites timides qui aimaient les compliments."
+      ],
+      "lead_in": 0.6,
+      "tail": 1.0,
+      "index": 4,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_04.mp3",
+      "vo_duration": 12.62,
+      "scene_start": 60.37,
+      "scene_duration": 14.22,
+      "vo_abs_start": 60.97
+    },
+    {
+      "id": "scene_05",
+      "title": "Les secrets du soleil",
+      "subtitle_header": "Chapitre 5 — Roses et vieux tournesol",
+      "narration": "Elle rencontra des roses élégantes qui sentaient la confiture sucrée, et même un vieux tournesol géant qui connaissait tous les secrets du soleil. Le soleil donne la vie, la chaleur et la lumière, lui confia-t-il : regarde bien chaque matin, et tu comprendras ses petits miracles.",
+      "captions": [
+        "Elle rencontra des roses élégantes qui sentaient la confiture sucrée,",
+        "et un vieux tournesol géant qui connaissait tous les secrets du soleil.",
+        "« Regarde bien chaque matin, et tu comprendras ses petits miracles. »"
+      ],
+      "lead_in": 0.6,
+      "tail": 1.1,
+      "index": 5,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_05.mp3",
+      "vo_duration": 16.9,
+      "scene_start": 74.59,
+      "scene_duration": 18.6,
+      "vo_abs_start": 75.19
+    },
+    {
+      "id": "scene_06",
+      "title": "Un cœur en or",
+      "subtitle_header": "Chapitre 6 — Le pollen magique",
+      "narration": "Parfois, Lili aidait les fleurs fatiguées à retrouver leur pollen. Ne t'inquiète pas, je vais t'aider ! Un peu de pollen magique, et hop ! Les fleurs redressaient leurs pétales, pleines d'énergie : Merci Lili, petite abeille au grand cœur !",
+      "captions": [
+        "Parfois, Lili aidait les fleurs fatiguées à retrouver leur pollen.",
+        "« Ne t'inquiète pas ! Un peu de pollen magique, et hop ! »",
+        "« Merci Lili, petite abeille au grand cœur ! »"
+      ],
+      "lead_in": 0.6,
+      "tail": 1.0,
+      "index": 6,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_06.mp3",
+      "vo_duration": 17.02,
+      "scene_start": 93.19,
+      "scene_duration": 18.62,
+      "vo_abs_start": 93.79
+    },
+    {
+      "id": "scene_07",
+      "title": "Le papillon perdu",
+      "subtitle_header": "Chapitre 7 — Douceur du soir",
+      "narration": "Parfois aussi, elle guidait des papillons perdus jusque dans leur prairie. Suis-moi, on y est presque ! Et certains soirs, face au coucher du soleil, elle savourait une douce goutte de miel en sentant la brise du soir. Demain, une autre aventure l'attend.",
+      "captions": [
+        "Parfois, elle guidait des papillons perdus : « Suis-moi, on y est presque ! »",
+        "Certains soirs, face au coucher du soleil, elle savourait une douce goutte de miel.",
+        "Demain, une autre aventure l'attend."
+      ],
+      "lead_in": 0.6,
+      "tail": 1.1,
+      "index": 7,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_07.mp3",
+      "vo_duration": 17.3,
+      "scene_start": 111.81,
+      "scene_duration": 19.0,
+      "vo_abs_start": 112.41
+    },
+    {
+      "id": "scene_08",
+      "title": "Le secret des coquelicots",
+      "subtitle_header": "Chapitre 8 — La beauté du monde",
+      "narration": "Mais les coquelicots restaient ses fleurs préférées. Ils lui rappelaient que le monde était fragile, coloré et merveilleux. Chaque fois qu'elle revenait parmi eux, elle se souvenait de leur secret : le bonheur est partout quand on prend le temps de l'admirer.",
+      "captions": [
+        "Mais les coquelicots restaient ses fleurs préférées.",
+        "Ils lui rappelaient que le monde était fragile, coloré et merveilleux.",
+        "Leur secret : le bonheur est partout quand on prend le temps de l'admirer."
+      ],
+      "lead_in": 0.6,
+      "tail": 1.2,
+      "index": 8,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_08.mp3",
+      "vo_duration": 14.95,
+      "scene_start": 130.81,
+      "scene_duration": 16.75,
+      "vo_abs_start": 131.41
+    },
+    {
+      "id": "scene_09",
+      "title": "Le voyage continue",
+      "subtitle_header": "Chapitre 9 — Au fil des saisons",
+      "narration": "Un soir d'été, sous les étoiles, Lili murmura : Le monde est immense, et chaque fleur possède une histoire. Au printemps, en été, en automne et en hiver, elle continua de parcourir le monde avec sa petite carte, son chapeau fleuri, un brin de courage et un cœur curieux.",
+      "captions": [
+        "Un soir d'été, sous les étoiles, Lili murmura : « Chaque fleur possède une histoire. »",
+        "Au printemps, en été, en automne et en hiver, elle parcourut le monde,",
+        "avec sa petite carte, son chapeau fleuri, un brin de courage et un cœur curieux."
+      ],
+      "lead_in": 0.6,
+      "tail": 1.1,
+      "index": 9,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_09.mp3",
+      "vo_duration": 17.76,
+      "scene_start": 147.56,
+      "scene_duration": 19.46,
+      "vo_abs_start": 148.16
+    },
+    {
+      "id": "scene_10",
+      "title": "À bientôt Lili !",
+      "subtitle_header": "Fin de L'abeille voyageuse",
+      "narration": "Et quand le vent souffle doucement dans les champs de coquelicots, on peut parfois entendre le léger bourdonnement de Lili, l'abeille voyageuse. Continue de rêver, continue d'explorer, et garde ton cœur ouvert aux merveilles de la vie. À bientôt pour de nouvelles aventures !",
+      "captions": [
+        "Quand le vent souffle dans les coquelicots, on entend le doux bourdonnement de Lili…",
+        "Continue de rêver, continue d'explorer, et garde ton cœur ouvert aux merveilles de la vie.",
+        "À bientôt pour de nouvelles aventures !"
+      ],
+      "lead_in": 0.7,
+      "tail": 2.4,
+      "index": 10,
+      "voice": "fr-FR-YvetteNeural",
+      "vo_file": "assets/audio/vo_10.mp3",
+      "vo_duration": 16.9,
+      "scene_start": 167.02,
+      "scene_duration": 20.0,
+      "vo_abs_start": 167.72
+    }
+  ]
+}

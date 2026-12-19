@@ -1,0 +1,287 @@
+{
+  "project": "L_Abeille_Voyageuse_Studio_Ghibli",
+  "created_at": "2026-12-18T16:40:11",
+  "updated_at": "2026-12-18T23:39:22",
+  "stage": "init",
+  "completed_items": {
+    "ost": {
+      "opening_take1": {
+        "done_at": "2026-12-18T16:48:29",
+        "flac": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\opening_take1.flac",
+        "wav_48k": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\opening_take1_48k.wav",
+        "preview_mp3": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\opening_take1_preview.mp3",
+        "preview_bytes": 300620,
+        "duration_s": 50.0,
+        "elapsed_s": 58.3,
+        "bpm": 112,
+        "keyscale": "G major",
+        "kind": "opening"
+      },
+      "opening_take2": {
+        "done_at": "2026-12-18T16:49:24",
+        "flac": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\opening_take2.flac",
+        "wav_48k": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\opening_take2_48k.wav",
+        "preview_mp3": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\opening_take2_preview.mp3",
+        "preview_bytes": 300620,
+        "duration_s": 50.0,
+        "elapsed_s": 50.2,
+        "bpm": 112,
+        "keyscale": "G major",
+        "kind": "opening"
+      },
+      "ending_take1": {
+        "done_at": "2026-12-18T16:50:58",
+        "flac": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\ending_take1.flac",
+        "wav_48k": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\ending_take1_48k.wav",
+        "preview_mp3": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\ending_take1_preview.mp3",
+        "preview_bytes": 300620,
+        "duration_s": 50.0,
+        "elapsed_s": 90.8,
+        "bpm": 84,
+        "keyscale": "F major",
+        "kind": "ending"
+      },
+      "ending_take2": {
+        "done_at": "2026-12-18T16:52:35",
+        "flac": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\ending_take2.flac",
+        "wav_48k": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\ending_take2_48k.wav",
+        "preview_mp3": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\audio\\ost\\ending_take2_preview.mp3",
+        "preview_bytes": 300620,
+        "duration_s": 50.0,
+        "elapsed_s": 92.4,
+        "bpm": 84,
+        "keyscale": "F major",
+        "kind": "ending"
+      }
+    },
+    "keyframes": {
+      "ghibli_bg_03": {
+        "done_at": "2026-12-18T16:57:55",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_03.png",
+        "elapsed_s": 269.3,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_03_depth.png"
+      },
+      "ghibli_bg_03_open": {
+        "done_at": "2026-12-18T17:06:57",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_03_open.png",
+        "elapsed_s": 96.3
+      },
+      "ghibli_bg_09": {
+        "done_at": "2026-12-18T17:08:59",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_09.png",
+        "elapsed_s": 118.6,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_09_depth.png"
+      },
+      "ghibli_opening_dawn": {
+        "done_at": "2026-12-18T17:11:04",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_opening_dawn.png",
+        "elapsed_s": 122.5,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_opening_dawn_depth.png"
+      },
+      "ghibli_bg_01": {
+        "done_at": "2026-12-18T17:13:52",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_01.png",
+        "elapsed_s": 118.5,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_01_depth.png"
+      },
+      "ghibli_bg_02": {
+        "done_at": "2026-12-18T17:15:54",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_02.png",
+        "elapsed_s": 118.6,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_02_depth.png"
+      },
+      "ghibli_bg_04": {
+        "done_at": "2026-12-18T17:20:20",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_04.png",
+        "elapsed_s": 263.3,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_04_depth.png"
+      },
+      "ghibli_bg_05": {
+        "done_at": "2026-12-18T17:44:20",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_05.png",
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_05_depth.png",
+        "recovered": true
+      },
+      "ghibli_bg_05_open": {
+        "done_at": "2026-12-18T17:58:54",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_05_open.png",
+        "elapsed_s": 871.7
+      },
+      "ghibli_bg_06": {
+        "done_at": "2026-12-18T18:03:24",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_06.png",
+        "elapsed_s": 267.1,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_06_depth.png"
+      },
+      "ghibli_bg_06_open": {
+        "done_at": "2026-12-18T18:09:19",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_06_open.png",
+        "elapsed_s": 351.5
+      },
+      "ghibli_bg_07": {
+        "done_at": "2026-12-18T18:13:43",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_07.png",
+        "elapsed_s": 261.1,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_07_depth.png"
+      },
+      "ghibli_bg_08": {
+        "done_at": "2026-12-18T18:18:13",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_08.png",
+        "elapsed_s": 267.2,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_08_depth.png"
+      },
+      "ghibli_bg_10": {
+        "done_at": "2026-12-18T18:20:15",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\keyframes\\ghibli_bg_10.png",
+        "elapsed_s": 118.6,
+        "depth_map": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\depth_maps\\ghibli_bg_10_depth.png"
+      }
+    },
+    "chapters": {
+      "00_opening": {
+        "done_at": "2026-12-18T18:28:06",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\00_opening.mp4",
+        "size_mb": 129.88
+      },
+      "ch_01": {
+        "done_at": "2026-12-18T18:30:41",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_01.mp4",
+        "size_mb": 49.91
+      },
+      "ch_02": {
+        "done_at": "2026-12-18T18:32:46",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_02.mp4",
+        "size_mb": 39.47
+      },
+      "ch_03": {
+        "done_at": "2026-12-18T18:35:50",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_03.mp4",
+        "size_mb": 58.85
+      },
+      "ch_04": {
+        "done_at": "2026-12-18T18:37:44",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_04.mp4",
+        "size_mb": 34.59
+      },
+      "ch_05": {
+        "done_at": "2026-12-18T19:00:26",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_05.mp4",
+        "size_mb": 44.54
+      },
+      "ch_06": {
+        "done_at": "2026-12-18T18:42:11",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_06.mp4",
+        "size_mb": 39.84
+      },
+      "ch_07": {
+        "done_at": "2026-12-18T18:43:57",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_07.mp4",
+        "size_mb": 47.25
+      },
+      "ch_08": {
+        "done_at": "2026-12-18T18:45:58",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_08.mp4",
+        "size_mb": 38.85
+      },
+      "ch_09": {
+        "done_at": "2026-12-18T18:47:44",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_09.mp4",
+        "size_mb": 44.16
+      },
+      "ch_10": {
+        "done_at": "2026-12-18T18:50:02",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_10.mp4",
+        "size_mb": 45.67
+      },
+      "11_ending": {
+        "done_at": "2026-12-18T18:56:42",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\11_ending.mp4",
+        "size_mb": 129.75
+      },
+      "FULL_GHIBLI_MASTER": {
+        "done_at": "2026-12-18T19:00:29",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4",
+        "size_mb": 702.75
+      }
+    },
+    "chapters_v2": {
+      "00_opening": {
+        "done_at": "2026-12-18T19:43:35",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\00_opening.mp4",
+        "size_mb": 105.35
+      },
+      "ch_01": {
+        "done_at": "2026-12-18T19:46:55",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_01.mp4",
+        "size_mb": 41.02
+      },
+      "ch_02": {
+        "done_at": "2026-12-18T19:49:34",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_02.mp4",
+        "size_mb": 31.85
+      },
+      "ch_03": {
+        "done_at": "2026-12-18T19:53:27",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_03.mp4",
+        "size_mb": 47.31
+      },
+      "ch_04": {
+        "done_at": "2026-12-18T19:55:48",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_04.mp4",
+        "size_mb": 28.41
+      },
+      "ch_05": {
+        "done_at": "2026-12-18T19:58:54",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_05.mp4",
+        "size_mb": 35.35
+      },
+      "ch_06": {
+        "done_at": "2026-12-18T20:01:29",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_06.mp4",
+        "size_mb": 32.32
+      },
+      "ch_07": {
+        "done_at": "2026-12-18T20:03:58",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_07.mp4",
+        "size_mb": 38.54
+      },
+      "ch_08": {
+        "done_at": "2026-12-18T20:06:34",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_08.mp4",
+        "size_mb": 31.32
+      },
+      "ch_09": {
+        "done_at": "2026-12-18T20:09:01",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_09.mp4",
+        "size_mb": 35.85
+      },
+      "ch_10": {
+        "done_at": "2026-12-18T20:12:00",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_10.mp4",
+        "size_mb": 37.37
+      },
+      "11_ending": {
+        "done_at": "2026-12-18T20:20:32",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\11_ending.mp4",
+        "size_mb": 109.07
+      },
+      "FULL_GHIBLI_MASTER_V2": {
+        "done_at": "2026-12-18T20:20:35",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4",
+        "size_mb": 573.75
+      }
+    }
+  },
+  "notes": [],
+  "last_safe_save_reason": "Sauvegarde automatique finale 5 minutes avant l'extinction AutoShutdown21h (23h45) — Film Studio Ghibli V2 + Opening/Ending FR complets et préservés",
+  "shutdown_guard": {
+    "now": "2026-12-18T23:39:22",
+    "shutdown_at": "2026-12-18T23:45:00",
+    "cutoff_at": "2026-12-18T23:40:00",
+    "lead_minutes": 5,
+    "remaining_seconds": 37.9,
+    "remaining_hhmm": "00h00m",
+    "source": "AutoShutdown21h (23:45:00)",
+    "past_cutoff": false
+  }
+}

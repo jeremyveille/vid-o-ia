@@ -1,0 +1,79 @@
+# ============================================================
+# L'Abeille Voyageuse — Vidéo IA (.gitignore)
+# Excludes local virtual environments, heavy rendered media,
+# model weights, temporary caches, and secrets.
+# ============================================================
+
+# --- Python & Node environments ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+node_modules/
+.cache/
+
+# --- Third-party skills & local vendor bundles ---
+.agents/
+vendor/
+
+# --- Secrets & local credentials ---
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*credential*
+!**/CREDITS.txt
+
+# --- Heavy video & audio outputs (GitHub 100 MB limit) ---
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+
+# --- Heavy generated image assets, keyframes, depth maps & backups ---
+abeille-voyageuse/assets/
+abeille-voyageuse/chapters_2d/
+abeille-voyageuse/ghibli_film/keyframes/
+abeille-voyageuse/ghibli_film/depth_maps/
+abeille-voyageuse/ghibli_film/audio/
+abeille-voyageuse/ghibli_film/chapters_ghibli/
+abeille-voyageuse/ghibli_film/backups_shutdown/
+abeille-voyageuse/ghibli_film/_tmp_render/
+abeille-voyageuse/out/
+tts-audio-suite-studio/backups/
+tts-audio-suite-studio/outputs_abeille_voyageuse/
+
+# --- AI model weights & archives ---
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.onnx
+*.zip
+*.7z
+*.tar.gz
+*.odg
+*.pdf
+
+# --- Temp, logs, HyperFrames caches & OS artifacts ---
+.hyperframes/
+.thumbnails/
+abeille-voyageuse/cinema_preview/
+_render_tmp/
+_tmp_render/
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+SHUTDOWN_SAFE_LOG.txt

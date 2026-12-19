@@ -1,0 +1,67 @@
+{
+  "1": {
+    "class_type": "LoadVideo",
+    "inputs": {
+      "file": "test_cinema_4s.mp4"
+    },
+    "_meta": {
+      "title": "Load Source Video Chunk"
+    }
+  },
+  "2": {
+    "class_type": "GetVideoComponents",
+    "inputs": {
+      "video": ["1", 0]
+    },
+    "_meta": {
+      "title": "Extract Video Frames, FPS and Audio"
+    }
+  },
+  "3": {
+    "class_type": "ImageAddNoise",
+    "inputs": {
+      "image": ["2", 0],
+      "seed": 42,
+      "strength": 0.011
+    },
+    "_meta": {
+      "title": "Subtle 35mm Organic Film Grain (Pre-Grade)"
+    }
+  },
+  "4": {
+    "class_type": "GLSLShader",
+    "inputs": {
+      "fragment_shader": "#version 300 es\nprecision highp float;\n\nuniform sampler2D u_image0;\nuniform vec2 u_resolution;\n\nin vec2 v_texCoord;\nlayout(location = 0) out vec4 fragColor0;\n\nvec3 screenBlend(vec3 base, vec3 add) {\n    return 1.0 - (1.0 - base) * (1.0 - clamp(add, 0.0, 1.0));\n}\n\nvec3 filmSCurve(vec3 x) {\n    // Kodak 2383-inspired filmic S-curve: lifted painterly toe, richer midtone depth, creamy shoulder\n    vec3 c = clamp(x, 0.0, 1.0);\n    vec3 s = c * c * (3.0 - 2.0 * c);\n    vec3 contrasted = mix(c, s, 0.24);\n    contrasted = 0.012 + contrasted * 0.988;\n    vec3 shoulder = contrasted / (1.0 + 0.06 * max(contrasted - 0.75, 0.0));\n    return clamp(shoulder, 0.0, 1.0);\n}\n\nvoid main() {\n    vec2 uv = v_texCoord;\n\n    // Fine cinemascope matte bars (84px top & bottom on 1080p -> 2.11:1 theatrical framing,\n    // preserving 11px clean breathing margin below every subtitle bar)\n    float barNorm = 84.0 / 1080.0;\n    float edgePx = 1.0 / u_resolution.y;\n    float barMask = smoothstep(barNorm - edgePx, barNorm + edgePx, uv.y)\n                  * (1.0 - smoothstep(1.0 - barNorm - edgePx, 1.0 - barNorm + edgePx, uv.y));\n    if (barMask <= 0.001) {\n        fragColor0 = vec4(0.0, 0.0, 0.0, 1.0);\n        return;\n    }\n\n    vec2 centered = uv - 0.5;\n    float dist = length(centered * vec2(1.0, 0.85));\n\n    // 1. Ultra-subtle corner cinema lens chromatic aberration (zero in center & subtitle zone)\n    float caAmount = smoothstep(0.32, 0.75, dist) * 0.0005;\n    vec2 caDir = centered * caAmount;\n    vec3 base;\n    base.r = texture(u_image0, clamp(uv + caDir, 0.0, 1.0)).r;\n    base.g = texture(u_image0, uv).g;\n    base.b = texture(u_image0, clamp(uv - caDir, 0.0, 1.0)).b;\n\n    // 2. Single-pass 32-tap Vogel-spiral isotropic optical bloom & warm Kodak halation\n    const int SAMPLES = 32;\n    const float GOLDEN_ANGLE = 2.39996323;\n    vec2 maxRad = vec2(26.0) / u_resolution;\n    vec3 halAcc = vec3(0.0);\n    float wSum = 0.0;\n    for (int i = 0; i < SAMPLES; i++) {\n        float fi = float(i);\n        float rNorm = sqrt((fi + 0.5) / float(SAMPLES));\n        float theta = fi * GOLDEN_ANGLE;\n        vec2 ofs = vec2(cos(theta), sin(theta)) * rNorm * maxRad;\n        vec3 s = texture(u_image0, clamp(uv + ofs, 0.0, 1.0)).rgb;\n        float sLum = dot(s, vec3(0.2126, 0.7152, 0.0722));\n        float hiMask = smoothstep(0.64, 0.98, sLum);\n        float w = exp(-2.2 * rNorm * rNorm);\n        halAcc += s * hiMask * w;\n        wSum += w;\n    }\n    vec3 halation = (halAcc / wSum) * vec3(1.20, 0.96, 0.72);\n\n    // Screen blend optical halation (smooth highlight glow without clipping)\n    vec3 col = screenBlend(base, halation * 0.34);\n\n    // 3. Kodak 2383-inspired filmic S-curve\n    col = filmSCurve(col);\n\n    // 4. Warm golden animation split-toning (sunlit gold highs, warm mids, cool-slate deep shadows)\n    float lum = dot(col, vec3(0.2126, 0.7152, 0.0722));\n    float hiWeight = smoothstep(0.45, 0.95, lum);\n    float midWeight = 4.0 * lum * (1.0 - lum);\n    float shWeight = 1.0 - smoothstep(0.05, 0.48, lum);\n\n    col += hiWeight * vec3(0.030, 0.011, -0.025);\n    col += midWeight * vec3(0.013, 0.005, -0.010);\n    col += shWeight * vec3(-0.012, -0.002, 0.020);\n    col = clamp(col, 0.0, 1.0);\n\n    // 5. Gentle film color density / vibrance (protects vivid reds & yellows)\n    float maxC = max(col.r, max(col.g, col.b));\n    float minC = min(col.r, min(col.g, col.b));\n    float sat = maxC - minC;\n    float vibBoost = 0.09 * (1.0 - sat);\n    float gray = dot(col, vec3(0.2126, 0.7152, 0.0722));\n    col = mix(vec3(gray), col, 1.0 + vibBoost);\n    col = clamp(col, 0.0, 1.0);\n\n    // 6. Subtle optical cinema vignette (keeps center & subtitle bar clean and crisp)\n    float vig = 1.0 - smoothstep(0.38, 0.90, dist) * 0.17;\n    col *= vig;\n\n    // 7. Apply crisp antialiased pure-black cinemascope matte bars\n    col *= barMask;\n\n    fragColor0 = vec4(clamp(col, 0.0, 1.0), 1.0);\n}\n",
+      "size_mode": "from_input",
+      "images.image0": ["3", 0]
+    },
+    "_meta": {
+      "title": "Kodak 2383 Warm Film Grade, Halation & Cinemascope Matte"
+    }
+  },
+  "5": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": ["4", 0],
+      "fps": ["2", 2],
+      "audio": ["2", 1]
+    },
+    "_meta": {
+      "title": "Reassemble Cinematic Video with Original Audio"
+    }
+  },
+  "6": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": ["5", 0],
+      "filename_prefix": "abeille_cinema_chunk",
+      "format": "mp4",
+      "format.codec": "h264",
+      "format.codec.encoding": "re-encode",
+      "format.codec.encoding.crf": 16.0
+    },
+    "_meta": {
+      "title": "Save Cinematic MP4 Chunk"
+    }
+  }
+}
