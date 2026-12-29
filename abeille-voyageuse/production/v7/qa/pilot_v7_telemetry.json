@@ -1,0 +1,530 @@
+{
+  "duration_s": 32.0,
+  "frames": 960,
+  "fps": 30,
+  "shots": [
+    [
+      "P1_approche_crete",
+      0.0,
+      4.0,
+      0,
+      120
+    ],
+    [
+      "P2_decouverte_mer",
+      4.0,
+      8.5,
+      120,
+      255
+    ],
+    [
+      "P3_emerveillement",
+      8.5,
+      12.5,
+      255,
+      375
+    ],
+    [
+      "P4_immersion_slalom",
+      12.5,
+      17.0,
+      375,
+      510
+    ],
+    [
+      "P5a_dialogue_lili",
+      17.0,
+      20.4,
+      510,
+      612
+    ],
+    [
+      "P5b_contrechamp_fleur",
+      20.4,
+      24.0,
+      612,
+      720
+    ],
+    [
+      "P6_atterrissage_butin",
+      24.0,
+      28.5,
+      720,
+      855
+    ],
+    [
+      "P7_envol_horizon",
+      28.5,
+      32.0,
+      855,
+      960
+    ]
+  ],
+  "loudness": {
+    "input_stats": {
+      "input_i": "-25.06",
+      "input_tp": "-4.67",
+      "input_lra": "10.50",
+      "input_thresh": "-35.20",
+      "output_i": "-15.88",
+      "output_tp": "-1.00",
+      "output_lra": "8.30",
+      "output_thresh": "-25.95",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.12"
+    },
+    "duration_s": 32.0,
+    "target_i": -16.0,
+    "target_tp": -1.0
+  },
+  "sample_frames": [
+    {
+      "frame": 0,
+      "t": 0.0,
+      "shot": "P1_approche_crete",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 15,
+      "t": 0.5,
+      "shot": "P1_approche_crete",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 30,
+      "t": 1.0,
+      "shot": "P1_approche_crete",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 45,
+      "t": 1.5,
+      "shot": "P1_approche_crete",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 60,
+      "t": 2.0,
+      "shot": "P1_approche_crete",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 75,
+      "t": 2.5,
+      "shot": "P1_approche_crete",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 90,
+      "t": 3.0,
+      "shot": "P1_approche_crete",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 105,
+      "t": 3.5,
+      "shot": "P1_approche_crete",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 120,
+      "t": 4.0,
+      "shot": "P2_decouverte_mer",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 135,
+      "t": 4.5,
+      "shot": "P2_decouverte_mer",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 150,
+      "t": 5.0,
+      "shot": "P2_decouverte_mer",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 165,
+      "t": 5.5,
+      "shot": "P2_decouverte_mer",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 180,
+      "t": 6.0,
+      "shot": "P2_decouverte_mer",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 195,
+      "t": 6.5,
+      "shot": "P2_decouverte_mer",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 210,
+      "t": 7.0,
+      "shot": "P2_decouverte_mer",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 225,
+      "t": 7.5,
+      "shot": "P2_decouverte_mer",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 240,
+      "t": 8.0,
+      "shot": "P2_decouverte_mer",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 255,
+      "t": 8.5,
+      "shot": "P3_emerveillement",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 270,
+      "t": 9.0,
+      "shot": "P3_emerveillement",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 285,
+      "t": 9.5,
+      "shot": "P3_emerveillement",
+      "pose": "three_quarter_r",
+      "viseme": "gasp"
+    },
+    {
+      "frame": 300,
+      "t": 10.0,
+      "shot": "P3_emerveillement",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 315,
+      "t": 10.5,
+      "shot": "P3_emerveillement",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 330,
+      "t": 11.0,
+      "shot": "P3_emerveillement",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 345,
+      "t": 11.5,
+      "shot": "P3_emerveillement",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 360,
+      "t": 12.0,
+      "shot": "P3_emerveillement",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 375,
+      "t": 12.5,
+      "shot": "P4_immersion_slalom",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 390,
+      "t": 13.0,
+      "shot": "P4_immersion_slalom",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 405,
+      "t": 13.5,
+      "shot": "P4_immersion_slalom",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 420,
+      "t": 14.0,
+      "shot": "P4_immersion_slalom",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 435,
+      "t": 14.5,
+      "shot": "P4_immersion_slalom",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 450,
+      "t": 15.0,
+      "shot": "P4_immersion_slalom",
+      "pose": "three_quarter_l",
+      "viseme": "closed"
+    },
+    {
+      "frame": 465,
+      "t": 15.5,
+      "shot": "P4_immersion_slalom",
+      "pose": "three_quarter_l",
+      "viseme": "closed"
+    },
+    {
+      "frame": 480,
+      "t": 16.0,
+      "shot": "P4_immersion_slalom",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 495,
+      "t": 16.5,
+      "shot": "P4_immersion_slalom",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 510,
+      "t": 17.0,
+      "shot": "P5a_dialogue_lili",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 525,
+      "t": 17.5,
+      "shot": "P5a_dialogue_lili",
+      "pose": "three_quarter_r",
+      "viseme": "O_U"
+    },
+    {
+      "frame": 540,
+      "t": 18.0,
+      "shot": "P5a_dialogue_lili",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 555,
+      "t": 18.5,
+      "shot": "P5a_dialogue_lili",
+      "pose": "three_quarter_r",
+      "viseme": "O_U"
+    },
+    {
+      "frame": 570,
+      "t": 19.0,
+      "shot": "P5a_dialogue_lili",
+      "pose": "three_quarter_r",
+      "viseme": "M_B_P"
+    },
+    {
+      "frame": 585,
+      "t": 19.5,
+      "shot": "P5a_dialogue_lili",
+      "pose": "three_quarter_r",
+      "viseme": "O_U"
+    },
+    {
+      "frame": 600,
+      "t": 20.0,
+      "shot": "P5a_dialogue_lili",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 615,
+      "t": 20.5,
+      "shot": "P5b_contrechamp_fleur",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 630,
+      "t": 21.0,
+      "shot": "P5b_contrechamp_fleur",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 645,
+      "t": 21.5,
+      "shot": "P5b_contrechamp_fleur",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 660,
+      "t": 22.0,
+      "shot": "P5b_contrechamp_fleur",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 675,
+      "t": 22.5,
+      "shot": "P5b_contrechamp_fleur",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 690,
+      "t": 23.0,
+      "shot": "P5b_contrechamp_fleur",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 705,
+      "t": 23.5,
+      "shot": "P5b_contrechamp_fleur",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 720,
+      "t": 24.0,
+      "shot": "P6_atterrissage_butin",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 735,
+      "t": 24.5,
+      "shot": "P6_atterrissage_butin",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 750,
+      "t": 25.0,
+      "shot": "P6_atterrissage_butin",
+      "pose": "landing_prep",
+      "viseme": "closed"
+    },
+    {
+      "frame": 765,
+      "t": 25.5,
+      "shot": "P6_atterrissage_butin",
+      "pose": "landing_prep",
+      "viseme": "closed"
+    },
+    {
+      "frame": 780,
+      "t": 26.0,
+      "shot": "P6_atterrissage_butin",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 795,
+      "t": 26.5,
+      "shot": "P6_atterrissage_butin",
+      "pose": "forage_reach",
+      "viseme": "closed"
+    },
+    {
+      "frame": 810,
+      "t": 27.0,
+      "shot": "P6_atterrissage_butin",
+      "pose": "forage_reach",
+      "viseme": "closed"
+    },
+    {
+      "frame": 825,
+      "t": 27.5,
+      "shot": "P6_atterrissage_butin",
+      "pose": "forage_reach",
+      "viseme": "closed"
+    },
+    {
+      "frame": 840,
+      "t": 28.0,
+      "shot": "P6_atterrissage_butin",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 855,
+      "t": 28.5,
+      "shot": "P7_envol_horizon",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 870,
+      "t": 29.0,
+      "shot": "P7_envol_horizon",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 885,
+      "t": 29.5,
+      "shot": "P7_envol_horizon",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 900,
+      "t": 30.0,
+      "shot": "P7_envol_horizon",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 915,
+      "t": 30.5,
+      "shot": "P7_envol_horizon",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 930,
+      "t": 31.0,
+      "shot": "P7_envol_horizon",
+      "pose": "profile_r",
+      "viseme": "closed"
+    },
+    {
+      "frame": 945,
+      "t": 31.5,
+      "shot": "P7_envol_horizon",
+      "pose": "three_quarter_r",
+      "viseme": "closed"
+    }
+  ]
+}

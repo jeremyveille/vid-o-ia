@@ -1,0 +1,134 @@
+{
+  "probe": {
+    "size_mb": 715.93,
+    "format_dur_s": 565.0547,
+    "v_codec": "h264",
+    "width": 1920,
+    "height": 1080,
+    "r_fps": "30/1",
+    "avg_fps": "30/1",
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "nb_frames": 16951,
+    "v_dur_s": 565.0333,
+    "a_codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "a_dur_s": 565.0547,
+    "av_diff_s": 0.02133,
+    "chapters_count": 21
+  },
+  "loudness": {
+    "integrated_lufs": -16.0,
+    "lra_lu": 9.7,
+    "true_peak_dbfs": -0.9
+  },
+  "decode_ok": true,
+  "chapters_summary": [
+    {
+      "title": "Scene 01 - Ouverture, Prairie & Ruches de Lili",
+      "start_s": 0.0,
+      "end_s": 34.0
+    },
+    {
+      "title": "Scene 02 - Préparation & Porte « À l'aventure ! »",
+      "start_s": 34.0,
+      "end_s": 58.0
+    },
+    {
+      "title": "Scene 03 - Envol sur les Collines Dorées",
+      "start_s": 58.0,
+      "end_s": 80.0
+    },
+    {
+      "title": "Scene 04 - Jardins Parfumés & Ancienne Fontaine",
+      "start_s": 80.0,
+      "end_s": 102.0
+    },
+    {
+      "title": "Scene 05 - Découverte & Immersion Coquelicots (Pilote V7 P1–P4)",
+      "start_s": 102.0,
+      "end_s": 119.0
+    },
+    {
+      "title": "Scene 06 - Rencontre, Butinage & Envol Coquelicots (Pilote V7 P5–P7)",
+      "start_s": 119.0,
+      "end_s": 134.0
+    },
+    {
+      "title": "Scene 07 - Les Tulipes Ballerines Rigolotes",
+      "start_s": 134.0,
+      "end_s": 162.0
+    },
+    {
+      "title": "Scene 08 - Les Marguerites Timides",
+      "start_s": 162.0,
+      "end_s": 186.0
+    },
+    {
+      "title": "Scene 09 - Les Roses Confiture",
+      "start_s": 186.0,
+      "end_s": 208.0
+    },
+    {
+      "title": "Scene 10 - La Sagesse du Vieux Tournesol",
+      "start_s": 208.0,
+      "end_s": 240.0
+    },
+    {
+      "title": "Scene 11 - Belles Découvertes : Cascade & Carte",
+      "start_s": 240.0,
+      "end_s": 262.0
+    },
+    {
+      "title": "Scene 12 - Nouveaux Amis & Pique-Nique",
+      "start_s": 262.0,
+      "end_s": 288.0
+    },
+    {
+      "title": "Scene 13 - La Fleur Rose Fatiguée",
+      "start_s": 288.0,
+      "end_s": 314.0
+    },
+    {
+      "title": "Scene 14 - Le Réveil des Marguerites",
+      "start_s": 314.0,
+      "end_s": 338.0
+    },
+    {
+      "title": "Scene 15 - Le Papillon Violet Perdu",
+      "start_s": 338.0,
+      "end_s": 366.0
+    },
+    {
+      "title": "Scene 16 - Coucher de Soleil & Goutte de Miel",
+      "start_s": 366.0,
+      "end_s": 392.27
+    },
+    {
+      "title": "Scene 17 - Le Secret des Coquelicots",
+      "start_s": 392.27,
+      "end_s": 424.27
+    },
+    {
+      "title": "Scene 18 - Nuit Étoilée, Lanterne & 3 Médaillons",
+      "start_s": 424.27,
+      "end_s": 463.07
+    },
+    {
+      "title": "Scene 19 - Les Aventures aux Quatre Saisons",
+      "start_s": 463.07,
+      "end_s": 499.07
+    },
+    {
+      "title": "Scene 20 - Épilogue & Morale Finale",
+      "start_s": 499.07,
+      "end_s": 537.03
+    },
+    {
+      "title": "Scene 21 - Générique Officiel Cinématographique",
+      "start_s": 537.03,
+      "end_s": 565.03
+    }
+  ]
+}

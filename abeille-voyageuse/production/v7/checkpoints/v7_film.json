@@ -1,0 +1,72 @@
+{
+  "version": "7.0",
+  "scenes": {
+    "sc_05": {
+      "status": "pilot_v7_handoff",
+      "n_frames": 510,
+      "duration_s": 17.0
+    },
+    "sc_06": {
+      "status": "pilot_v7_handoff",
+      "n_frames": 450,
+      "duration_s": 15.0
+    },
+    "sc_18": {
+      "status": "rendered_v7"
+    },
+    "sc_01": {
+      "status": "rendered_v7"
+    },
+    "sc_17": {
+      "status": "rendered_v7"
+    },
+    "sc_10": {
+      "status": "rendered_v7"
+    },
+    "sc_19": {
+      "status": "rendered_v7"
+    },
+    "sc_20": {
+      "status": "rendered_v7"
+    },
+    "credits_final": {
+      "status": "rendered_v7"
+    },
+    "sc_15": {
+      "status": "rendered_v7"
+    },
+    "sc_07": {
+      "status": "rendered_v7"
+    },
+    "sc_16": {
+      "status": "rendered_v7"
+    },
+    "sc_12": {
+      "status": "rendered_v7"
+    },
+    "sc_13": {
+      "status": "rendered_v7"
+    },
+    "sc_02": {
+      "status": "rendered_v7"
+    },
+    "sc_08": {
+      "status": "rendered_v7"
+    },
+    "sc_14": {
+      "status": "rendered_v7"
+    },
+    "sc_03": {
+      "status": "rendered_v7"
+    },
+    "sc_04": {
+      "status": "rendered_v7"
+    },
+    "sc_09": {
+      "status": "rendered_v7"
+    },
+    "sc_11": {
+      "status": "rendered_v7"
+    }
+  }
+}
