@@ -1,0 +1,127 @@
+{
+  "file": "abeille-voyageuse\\production\\masters\\Pilote_Coquelicots_7Plans_1080p30_V4.mp4",
+  "size_mb": 106.8,
+  "duration_s": 35.0,
+  "width": 1920,
+  "height": 1080,
+  "r_frame_rate": "30/1",
+  "avg_frame_rate": "30/1",
+  "pix_fmt": "yuv420p",
+  "nb_frames": 1050,
+  "audio_sr": 48000,
+  "audio_ch": 2,
+  "ebur128_i_lufs": null,
+  "ebur128_lra_lu": 1.4,
+  "ebur128_tp_dbfs": -2.0,
+  "clipped_samples": 0,
+  "stereo_corr": 0.459,
+  "mid_black_frames": 0,
+  "duplicate_frames": 1,
+  "duplicate_pct": 0.1,
+  "unexpected_flashes": 0,
+  "audio_per_shot": {
+    "01_depart": {
+      "rms_db": -19.6,
+      "peak_db": -3.2
+    },
+    "02_decouverte": {
+      "rms_db": -18.2,
+      "peak_db": -2.3
+    },
+    "03_emerveillement": {
+      "rms_db": -18.2,
+      "peak_db": -2.8
+    },
+    "04_immersion": {
+      "rms_db": -18.3,
+      "peak_db": -2.0
+    },
+    "05_rencontre": {
+      "rms_db": -18.4,
+      "peak_db": -3.4
+    },
+    "06_butinage": {
+      "rms_db": -18.5,
+      "peak_db": -2.8
+    },
+    "07_contemplation": {
+      "rms_db": -18.9,
+      "peak_db": -3.5
+    }
+  },
+  "video_per_shot": {
+    "01_depart": {
+      "luma": 0.511,
+      "sat": 0.38,
+      "sharp": 322.6,
+      "motion": 4.27
+    },
+    "02_decouverte": {
+      "luma": 0.524,
+      "sat": 0.531,
+      "sharp": 277.8,
+      "motion": 5.38
+    },
+    "03_emerveillement": {
+      "luma": 0.552,
+      "sat": 0.58,
+      "sharp": 317.3,
+      "motion": 3.5
+    },
+    "04_immersion": {
+      "luma": 0.51,
+      "sat": 0.591,
+      "sharp": 300.2,
+      "motion": 4.87
+    },
+    "05_rencontre": {
+      "luma": 0.5,
+      "sat": 0.573,
+      "sharp": 359.9,
+      "motion": 3.62
+    },
+    "06_butinage": {
+      "luma": 0.575,
+      "sat": 0.552,
+      "sharp": 296.3,
+      "motion": 3.11
+    },
+    "07_contemplation": {
+      "luma": 0.474,
+      "sat": 0.464,
+      "sharp": 198.5,
+      "motion": 4.45
+    }
+  },
+  "cut_spikes": [
+    [
+      4.0,
+      31.5
+    ],
+    [
+      9.0,
+      32.5
+    ],
+    [
+      13.0,
+      32.0
+    ],
+    [
+      18.0,
+      32.5
+    ],
+    [
+      25.0,
+      35.2
+    ]
+  ],
+  "iframes": [
+    "0.000000,",
+    "4.000000",
+    "9.000000",
+    "13.000000",
+    "18.000000",
+    "26.300000",
+    "34.633333"
+  ]
+}

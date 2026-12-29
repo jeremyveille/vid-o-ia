@@ -1,0 +1,99 @@
+{
+  "file": "abeille-voyageuse\\production\\masters\\Pilote_Coquelicots_7Plans_1080p30_V5.mp4",
+  "size_mb": 105.06,
+  "duration_s": 35.0,
+  "width": 1920,
+  "height": 1080,
+  "r_frame_rate": "30/1",
+  "pix_fmt": "yuv420p",
+  "nb_frames": 1050,
+  "ebur128_i_lufs": null,
+  "ebur128_lra_lu": 1.4,
+  "ebur128_tp_dbfs": -2.0,
+  "clipped_samples": 0,
+  "mid_black_frames": 0,
+  "duplicate_frames": 1,
+  "duplicate_pct": 0.1,
+  "unexpected_flashes": 0,
+  "audio_per_shot": {
+    "01_depart": {
+      "rms_db": -19.6,
+      "peak_db": -3.2
+    },
+    "02_decouverte": {
+      "rms_db": -18.2,
+      "peak_db": -2.3
+    },
+    "03_emerveillement": {
+      "rms_db": -18.2,
+      "peak_db": -2.8
+    },
+    "04_immersion": {
+      "rms_db": -18.3,
+      "peak_db": -2.0
+    },
+    "05_rencontre": {
+      "rms_db": -18.4,
+      "peak_db": -3.4
+    },
+    "06_butinage": {
+      "rms_db": -18.5,
+      "peak_db": -2.8
+    },
+    "07_contemplation": {
+      "rms_db": -18.9,
+      "peak_db": -3.5
+    }
+  },
+  "video_per_shot": {
+    "01_depart": {
+      "mean_d": 4.141,
+      "p95_jerk": 0.285,
+      "max_jerk": 0.365,
+      "luma": 0.509,
+      "sharp": 327.7
+    },
+    "02_decouverte": {
+      "mean_d": 5.196,
+      "p95_jerk": 0.178,
+      "max_jerk": 0.205,
+      "luma": 0.522,
+      "sharp": 282.1
+    },
+    "03_emerveillement": {
+      "mean_d": 3.112,
+      "p95_jerk": 0.799,
+      "max_jerk": 1.247,
+      "luma": 0.55,
+      "sharp": 464.2
+    },
+    "04_immersion": {
+      "mean_d": 4.479,
+      "p95_jerk": 0.208,
+      "max_jerk": 0.398,
+      "luma": 0.507,
+      "sharp": 310.3
+    },
+    "05_rencontre": {
+      "mean_d": 2.126,
+      "p95_jerk": 0.339,
+      "max_jerk": 0.586,
+      "luma": 0.498,
+      "sharp": 350.3
+    },
+    "06_butinage": {
+      "mean_d": 2.884,
+      "p95_jerk": 0.198,
+      "max_jerk": 1.456,
+      "luma": 0.57,
+      "sharp": 290.2
+    },
+    "07_contemplation": {
+      "mean_d": 4.359,
+      "p95_jerk": 0.479,
+      "max_jerk": 1.271,
+      "luma": 0.469,
+      "sharp": 203.4
+    }
+  }
+}

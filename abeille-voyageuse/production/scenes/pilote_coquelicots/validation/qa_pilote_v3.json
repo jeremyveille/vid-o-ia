@@ -1,0 +1,27 @@
+{
+  "variant": "v3",
+  "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots\\renders\\pilote_coquelicots_v3.mp4",
+  "size_mb": 52.68,
+  "width": 1920,
+  "height": 1080,
+  "r_frame_rate": "30/1",
+  "pix_fmt": "yuv420p",
+  "nb_frames": 540,
+  "duration_s": 18.0,
+  "audio_sr": 48000,
+  "audio_ch": 2,
+  "mean_volume_db": -18.7,
+  "max_volume_db": -3.0,
+  "mid_black_frames": 0,
+  "duplicate_frame_pct": 0.19,
+  "unexpected_flashes": 0,
+  "shot_mean_luma": {
+    "01_approche": 0.554,
+    "02_revelation": 0.506,
+    "03_reaction": 0.554,
+    "04_immersion": 0.511,
+    "05_rencontre": 0.501,
+    "06_butinage": 0.53,
+    "07_contemplation": 0.442
+  }
+}
