@@ -1,0 +1,62 @@
+{
+  "timestamp": "2026-12-19T18:47:31",
+  "chapter": 6,
+  "original": {
+    "path": "C:\\Users\\jerem\\Downloads\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4",
+    "size_bytes": 573751787,
+    "duration_s": 275.988167,
+    "v_dur_s": 275.966797,
+    "a_dur_s": 275.988167,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "chapters": []
+  },
+  "replacement": {
+    "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_06_enhanced_2d_ghibli_30fps.mp4",
+    "size_bytes": 39648721,
+    "duration_s": 15.786667,
+    "v_dur_s": 15.766667,
+    "a_dur_s": 15.786667,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "chapters": []
+  },
+  "cut_start_s": 141.6133,
+  "cut_end_s": 157.4049,
+  "old_dur_s": 15.7916,
+  "new_dur_s": 15.7667,
+  "delta_s": -0.0249,
+  "outputs": {
+    "validation": {
+      "probe": {
+        "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\Validation_Integration_Ch06_1080p.mp4",
+        "size_bytes": 46069861,
+        "duration_s": 24.783,
+        "v_dur_s": 24.766667,
+        "a_dur_s": 24.783,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "vcodec": "h264",
+        "pix_fmt": "yuv420p",
+        "acodec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "chapters": []
+      },
+      "cmd": "ffmpeg -y -v warning -i C:\\Users\\jerem\\Downloads\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4 -i C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_06_enhanced_2d_ghibli_30fps.mp4 -filter_complex [0:v]trim=start=137.113300:end=141.613300,setpts=PTS-STARTPTS,fps=30,scale=1920:1080:flags=lanczos,setsar=1,format=yuv420p[v_pre];[1:v]setpts=PTS-STARTPTS,fps=30,scale=1920:1080:flags=lanczos,setsar=1,format=yuv420p[v_new];[0:v]trim=start=157.404900:end=161.904900,setpts=PTS-STARTPTS,fps=30,scale=1920:1080:flags=lanczos,setsar=1,format=yuv420p[v_post];[v_pre][v_new][v_post]concat=n=3:v=1:a=0[vout];[0:a]atrim=start=137.113300:end=141.613300,asetpts=PTS-STARTPTS,aresample=48000:async=1,aformat=sample_fmts=fltp:channel_layouts=stereo,afade=t=out:st=4.4750:d=0.025[a_pre];[1:a]atrim=start=0:end=15.766667,asetpts=PTS-STARTPTS,aresample=48000:async=1,aformat=sample_fmts=fltp:channel_layouts=stereo,afade=t=in:st=0:d=0.025,afade=t=out:st=15.7417:d=0.025[a_new];[0:a]atrim=start=157.404900:end=161.904900,asetpts=PTS-STARTPTS,aresample=48000:async=1,aformat=sample_fmts=fltp:channel_layouts=stereo,afade=t=in:st=0:d=0.025[a_post];[a_pre][a_new][a_post]concat=n=3:v=0:a=1,alimiter=limit=0.96[aout] -map [vout] -map [aout] -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p -r 30 -fps_mode cfr -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 320k -ar 48000 -ac 2 -metadata:s:v:0 language=fra -metadata:s:a:0 language=fra -movflags +faststart C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\Validation_Integration_Ch06_1080p.tmp.mp4"
+    }
+  }
+}

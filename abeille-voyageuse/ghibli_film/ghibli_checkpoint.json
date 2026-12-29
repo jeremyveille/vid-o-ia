@@ -1,7 +1,7 @@
 {
   "project": "L_Abeille_Voyageuse_Studio_Ghibli",
   "created_at": "2026-12-18T16:40:11",
-  "updated_at": "2026-12-18T23:39:22",
+  "updated_at": "2026-12-19T23:39:42",
   "stage": "init",
   "completed_items": {
     "ost": {
@@ -270,16 +270,83 @@
         "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4",
         "size_mb": 573.75
       }
+    },
+    "chapters_v3_30fps": {
+      "00_opening": {
+        "done_at": "2026-12-19T19:19:27",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\00_opening.mp4",
+        "size_mb": 141.94
+      },
+      "ch_01": {
+        "done_at": "2026-12-19T19:23:32",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_01.mp4",
+        "size_mb": 55.67
+      },
+      "ch_02": {
+        "done_at": "2026-12-19T19:27:16",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_02.mp4",
+        "size_mb": 43.32
+      },
+      "ch_03": {
+        "done_at": "2026-12-19T19:32:05",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_03.mp4",
+        "size_mb": 63.9
+      },
+      "ch_04": {
+        "done_at": "2026-12-19T19:34:56",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_04.mp4",
+        "size_mb": 38.32
+      },
+      "ch_05": {
+        "done_at": "2026-12-19T19:38:46",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_05.mp4",
+        "size_mb": 48.31
+      },
+      "ch_06": {
+        "done_at": "2026-12-19T19:38:52",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_06.mp4",
+        "source": "ch_06_enhanced_2d_ghibli_30fps"
+      },
+      "ch_07": {
+        "done_at": "2026-12-19T19:42:30",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_07.mp4",
+        "size_mb": 51.06
+      },
+      "ch_08": {
+        "done_at": "2026-12-19T19:45:39",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_08.mp4",
+        "size_mb": 43.39
+      },
+      "ch_09": {
+        "done_at": "2026-12-19T19:48:41",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_09.mp4",
+        "size_mb": 48.69
+      },
+      "ch_10": {
+        "done_at": "2026-12-19T19:52:22",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\ch_10.mp4",
+        "size_mb": 50.44
+      },
+      "11_ending": {
+        "done_at": "2026-12-19T20:03:00",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_v3_30fps\\11_ending.mp4",
+        "size_mb": 145.63
+      },
+      "FULL_GHIBLI_MASTER_V3": {
+        "done_at": "2026-12-19T20:03:09",
+        "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p_V3.mp4",
+        "size_mb": 767.44
+      }
     }
   },
   "notes": [],
-  "last_safe_save_reason": "Sauvegarde automatique finale 5 minutes avant l'extinction AutoShutdown21h (23h45) — Film Studio Ghibli V2 + Opening/Ending FR complets et préservés",
+  "last_safe_save_reason": "Sauvegarde automatique finale 23h39 (5 min avant AutoShutdown21h à 23h45) — Master V3 Studio Ghibli 30fps natif + Sound Design complet validé et préservé",
   "shutdown_guard": {
-    "now": "2026-12-18T23:39:22",
-    "shutdown_at": "2026-12-18T23:45:00",
-    "cutoff_at": "2026-12-18T23:40:00",
+    "now": "2026-12-19T23:39:42",
+    "shutdown_at": "2026-12-19T23:45:00",
+    "cutoff_at": "2026-12-19T23:40:00",
     "lead_minutes": 5,
-    "remaining_seconds": 37.9,
+    "remaining_seconds": 18.0,
     "remaining_hhmm": "00h00m",
     "source": "AutoShutdown21h (23:45:00)",
     "past_cutoff": false

@@ -1,0 +1,195 @@
+{
+  "timestamp": "2026-12-19T18:49:01",
+  "chapter": 6,
+  "original": {
+    "path": "C:\\Users\\jerem\\Downloads\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4",
+    "size_bytes": 573751787,
+    "duration_s": 275.988167,
+    "v_dur_s": 275.966797,
+    "a_dur_s": 275.988167,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24/1",
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "chapters": []
+  },
+  "replacement": {
+    "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_06_enhanced_2d_ghibli_30fps.mp4",
+    "size_bytes": 39648721,
+    "duration_s": 15.786667,
+    "v_dur_s": 15.766667,
+    "a_dur_s": 15.786667,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "chapters": []
+  },
+  "cut_start_s": 141.6133,
+  "cut_end_s": 157.4049,
+  "old_dur_s": 15.7916,
+  "new_dur_s": 15.7667,
+  "delta_s": -0.0249,
+  "outputs": {
+    "full_film": {
+      "probe": {
+        "path": "C:\\Users\\jerem\\Downloads\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p_V2.mp4",
+        "size_bytes": 522320110,
+        "duration_s": 276.016521,
+        "v_dur_s": 275.933333,
+        "a_dur_s": 276.016521,
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "vcodec": "h264",
+        "pix_fmt": "yuv420p",
+        "acodec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "chapters": [
+          {
+            "id": 0,
+            "time_base": "1/48000",
+            "start": 0,
+            "start_time": "0.000000",
+            "end": 2400000,
+            "end_time": "50.000000",
+            "tags": {
+              "title": "Opening — Envole-toi, Lili !"
+            }
+          },
+          {
+            "id": 1,
+            "time_base": "1/48000",
+            "start": 2400000,
+            "start_time": "50.000000",
+            "end": 3331440,
+            "end_time": "69.405000",
+            "tags": {
+              "title": "Chapitre 01 — La prairie de Lili"
+            }
+          },
+          {
+            "id": 2,
+            "time_base": "1/48000",
+            "start": 3331440,
+            "start_time": "69.405000",
+            "end": 4106448,
+            "end_time": "85.551000",
+            "tags": {
+              "title": "Chapitre 02 — Le grand départ"
+            }
+          },
+          {
+            "id": 3,
+            "time_base": "1/48000",
+            "start": 4106448,
+            "start_time": "85.551000",
+            "end": 5236464,
+            "end_time": "109.093000",
+            "tags": {
+              "title": "Chapitre 03 — La mer de coquelicots"
+            }
+          },
+          {
+            "id": 4,
+            "time_base": "1/48000",
+            "start": 5236464,
+            "start_time": "109.093000",
+            "end": 5893968,
+            "end_time": "122.791000",
+            "tags": {
+              "title": "Chapitre 04 — De nouvelles amies"
+            }
+          },
+          {
+            "id": 5,
+            "time_base": "1/48000",
+            "start": 5893968,
+            "start_time": "122.791000",
+            "end": 6797424,
+            "end_time": "141.613000",
+            "tags": {
+              "title": "Chapitre 05 — Les secrets du soleil"
+            }
+          },
+          {
+            "id": 6,
+            "time_base": "1/48000",
+            "start": 6797424,
+            "start_time": "141.613000",
+            "end": 7554240,
+            "end_time": "157.380000",
+            "tags": {
+              "title": "Chapitre 06 — Un cœur en or (Le pollen magique)"
+            }
+          },
+          {
+            "id": 7,
+            "time_base": "1/48000",
+            "start": 7554240,
+            "start_time": "157.380000",
+            "end": 8434224,
+            "end_time": "175.713000",
+            "tags": {
+              "title": "Chapitre 07 — Le papillon perdu"
+            }
+          },
+          {
+            "id": 8,
+            "time_base": "1/48000",
+            "start": 8434224,
+            "start_time": "175.713000",
+            "end": 9159600,
+            "end_time": "190.825000",
+            "tags": {
+              "title": "Chapitre 08 — Le secret des coquelicots"
+            }
+          },
+          {
+            "id": 9,
+            "time_base": "1/48000",
+            "start": 9159600,
+            "start_time": "190.825000",
+            "end": 10003392,
+            "end_time": "208.404000",
+            "tags": {
+              "title": "Chapitre 09 — Le voyage continue"
+            }
+          },
+          {
+            "id": 10,
+            "time_base": "1/48000",
+            "start": 10003392,
+            "start_time": "208.404000",
+            "end": 10845216,
+            "end_time": "225.942000",
+            "tags": {
+              "title": "Chapitre 10 — À bientôt Lili !"
+            }
+          },
+          {
+            "id": 11,
+            "time_base": "1/48000",
+            "start": 10845216,
+            "start_time": "225.942000",
+            "end": 13246224,
+            "end_time": "275.963000",
+            "tags": {
+              "title": "Ending — Sous les étoiles de la prairie"
+            }
+          }
+        ]
+      },
+      "cmd": "ffmpeg -y -v warning -i C:\\Users\\jerem\\Downloads\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4 -i C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\ghibli_film\\chapters_ghibli\\ch_06_enhanced_2d_ghibli_30fps.mp4 -i C:\\Users\\jerem\\AppData\\Local\\Temp\\tmpzw1bewzr.txt -map_metadata 2 -map_chapters 2 -filter_complex [0:v]trim=start=0.000000:end=141.613300,setpts=PTS-STARTPTS,fps=30,scale=1920:1080:flags=lanczos,setsar=1,format=yuv420p[v_pre];[1:v]setpts=PTS-STARTPTS,fps=30,scale=1920:1080:flags=lanczos,setsar=1,format=yuv420p[v_new];[0:v]trim=start=157.404900,setpts=PTS-STARTPTS,fps=30,scale=1920:1080:flags=lanczos,setsar=1,format=yuv420p[v_post];[v_pre][v_new][v_post]concat=n=3:v=1:a=0[vout];[0:a]atrim=start=0.000000:end=141.613300,asetpts=PTS-STARTPTS,aresample=48000:async=1,aformat=sample_fmts=fltp:channel_layouts=stereo,afade=t=out:st=141.5883:d=0.025[a_pre];[1:a]atrim=start=0:end=15.766667,asetpts=PTS-STARTPTS,aresample=48000:async=1,aformat=sample_fmts=fltp:channel_layouts=stereo,afade=t=in:st=0:d=0.025,afade=t=out:st=15.7417:d=0.025[a_new];[0:a]atrim=start=157.404900,asetpts=PTS-STARTPTS,aresample=48000:async=1,aformat=sample_fmts=fltp:channel_layouts=stereo,afade=t=in:st=0:d=0.025[a_post];[a_pre][a_new][a_post]concat=n=3:v=0:a=1,alimiter=limit=0.90[aout] -map [vout] -map [aout] -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p -r 30 -fps_mode cfr -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 320k -ar 48000 -ac 2 -metadata:s:v:0 language=fra -metadata:s:a:0 language=fra -movflags +faststart C:\\Users\\jerem\\Downloads\\L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p_V2.tmp.mp4"
+    }
+  }
+}
