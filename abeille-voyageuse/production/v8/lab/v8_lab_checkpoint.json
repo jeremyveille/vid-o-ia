@@ -1,0 +1,54 @@
+{
+  "schema_version": "v8_lab.1",
+  "code_hash": "d85e542965d86941",
+  "tests": {
+    "test_02_decollage_atterrissage": {
+      "status": "validated",
+      "code_hash": "d85e542965d86941",
+      "elapsed_s": 158.17,
+      "timestamp_utc": "2026-12-28T18:17:30Z"
+    },
+    "test_01_vol_naturel": {
+      "status": "validated",
+      "code_hash": "d85e542965d86941",
+      "elapsed_s": 171.19,
+      "timestamp_utc": "2026-12-28T18:17:43Z"
+    },
+    "test_03_expressions_visage": {
+      "status": "validated",
+      "code_hash": "d85e542965d86941",
+      "elapsed_s": 203.35,
+      "timestamp_utc": "2026-12-28T18:20:53Z"
+    },
+    "test_04_yeux_originaux": {
+      "status": "validated",
+      "code_hash": "d85e542965d86941",
+      "elapsed_s": 203.68,
+      "timestamp_utc": "2026-12-28T18:21:06Z"
+    },
+    "test_05_manipulation_panier": {
+      "status": "validated",
+      "code_hash": "d85e542965d86941",
+      "elapsed_s": 158.69,
+      "timestamp_utc": "2026-12-28T18:23:32Z"
+    },
+    "test_06_interaction_fleur": {
+      "status": "validated",
+      "code_hash": "d85e542965d86941",
+      "elapsed_s": 155.1,
+      "timestamp_utc": "2026-12-28T18:23:42Z"
+    },
+    "test_07_dialogue_lipsync": {
+      "status": "validated",
+      "code_hash": "d85e542965d86941",
+      "elapsed_s": 115.72,
+      "timestamp_utc": "2026-12-28T18:25:28Z"
+    },
+    "test_08_mouvements_secondaires": {
+      "status": "validated",
+      "code_hash": "d85e542965d86941",
+      "elapsed_s": 153.14,
+      "timestamp_utc": "2026-12-28T18:26:15Z"
+    }
+  }
+}

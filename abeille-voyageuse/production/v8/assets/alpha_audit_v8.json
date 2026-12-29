@@ -1,0 +1,354 @@
+{
+  "schema_version": "v8.0",
+  "build_summary": {
+    "repaired": {
+      "full_closed": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.63,
+        "white_fringe_px": 0,
+        "fg_pixels": 408087,
+        "passed": true
+      },
+      "full_blink": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.667,
+        "white_fringe_px": 0,
+        "fg_pixels": 408029,
+        "passed": true
+      }
+    },
+    "eyes": {
+      "three_quarter_r": {
+        "orientation": "three_quarter_r",
+        "eye_roi_norm": [
+          0.44,
+          0.4,
+          0.725,
+          0.519
+        ],
+        "eye_count": 2,
+        "eye_centers_px": [
+          [
+            710.8030612244899,
+            470.6928571428571
+          ],
+          [
+            529.430894308943,
+            478.9279379157428
+          ]
+        ],
+        "socket_pixels": 9592,
+        "max_gaze_shift_px": 3.5
+      },
+      "front": {
+        "orientation": "front",
+        "eye_roi_norm": [
+          0.32,
+          0.34,
+          0.68,
+          0.54
+        ],
+        "eye_count": 3,
+        "eye_centers_px": [
+          [
+            405.11515513126494,
+            450.47374701670645
+          ],
+          [
+            608.6945324044754,
+            450.23115896136795
+          ],
+          [
+            506.503645200486,
+            517.3924665856622
+          ]
+        ],
+        "socket_pixels": 12767,
+        "max_gaze_shift_px": 3.5
+      },
+      "three_quarter_l": {
+        "orientation": "three_quarter_l",
+        "eye_roi_norm": [
+          0.16,
+          0.34,
+          0.61,
+          0.54
+        ],
+        "eye_count": 3,
+        "eye_centers_px": [
+          [
+            295.2745774404967,
+            439.4415315626078
+          ],
+          [
+            452.70938705529363,
+            468.5782254607801
+          ],
+          [
+            349.2691500524659,
+            514.5561385099685
+          ]
+        ],
+        "socket_pixels": 9826,
+        "max_gaze_shift_px": 3.5
+      },
+      "profile_r": {
+        "orientation": "profile_r",
+        "eye_roi_norm": [
+          0.52,
+          0.33,
+          0.78,
+          0.53
+        ],
+        "eye_count": 2,
+        "eye_centers_px": [
+          [
+            717.45,
+            442.18186274509804
+          ],
+          [
+            768.6456456456457,
+            519.5775775775776
+          ]
+        ],
+        "socket_pixels": 5287,
+        "max_gaze_shift_px": 3.5
+      },
+      "profile_l": {
+        "orientation": "profile_l",
+        "eye_roi_norm": [
+          0.22,
+          0.33,
+          0.48,
+          0.53
+        ],
+        "eye_count": 2,
+        "eye_centers_px": [
+          [
+            329.1485559941824,
+            435.14814045293997
+          ],
+          [
+            314.42727272727274,
+            528.9579545454545
+          ]
+        ],
+        "socket_pixels": 5628,
+        "max_gaze_shift_px": 3.5
+      },
+      "high_angle": {
+        "orientation": "high_angle",
+        "eye_roi_norm": [
+          0.43,
+          0.47,
+          0.76,
+          0.588
+        ],
+        "eye_count": 2,
+        "eye_centers_px": [
+          [
+            521.4633183856503,
+            524.9045739910314
+          ],
+          [
+            709.8162601626017,
+            547.7472706155633
+          ]
+        ],
+        "socket_pixels": 9729,
+        "max_gaze_shift_px": 3.5
+      },
+      "low_angle": {
+        "orientation": "low_angle",
+        "eye_roi_norm": [
+          0.35,
+          0.3,
+          0.74,
+          0.5
+        ],
+        "eye_count": 3,
+        "eye_centers_px": [
+          [
+            375.47862232779096,
+            346.51543942992873
+          ],
+          [
+            557.2690995401276,
+            388.5703901498294
+          ],
+          [
+            670.00878477306,
+            460.99780380673496
+          ]
+        ],
+        "socket_pixels": 11840,
+        "max_gaze_shift_px": 3.5
+      }
+    },
+    "variants_rig": {
+      "fly": 8,
+      "forage_reach": 9,
+      "hold_lantern": 10,
+      "hug_poppy": 8,
+      "landing_prep": 9,
+      "laugh": 8,
+      "read_map": 9,
+      "sleep": 8,
+      "winter_bonnet": 9
+    }
+  },
+  "legacy_lili_sprites": {
+    "total_files": 278,
+    "deliverable_count": 257,
+    "intermediate_plate_count": 21,
+    "failure_count": 9,
+    "failures": [
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.082,
+        "white_fringe_px": 5,
+        "fg_pixels": 23106,
+        "passed": false,
+        "path": "production/pose_library/orientations/front/parts/wing_lo.png"
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.037,
+        "white_fringe_px": 8,
+        "fg_pixels": 5693,
+        "passed": false,
+        "path": "production/pose_library/orientations/profile_l/eyelids_open.png"
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.037,
+        "white_fringe_px": 8,
+        "fg_pixels": 5693,
+        "passed": false,
+        "path": "production/pose_library/orientations/profile_l/eyelids_wide.png"
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.0,
+        "white_fringe_px": 5,
+        "fg_pixels": 7868,
+        "passed": false,
+        "path": "production/pose_library/orientations/profile_l/parts/arm_l.png"
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.045,
+        "white_fringe_px": 8,
+        "fg_pixels": 7561,
+        "passed": false,
+        "path": "production/pose_library/orientations/three_quarter_back_l/parts/arm_l.png"
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.022,
+        "white_fringe_px": 7,
+        "fg_pixels": 12680,
+        "passed": false,
+        "path": "production/pose_library/orientations/three_quarter_back_r/parts/arm_r.png"
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.03,
+        "white_fringe_px": 7,
+        "fg_pixels": 13406,
+        "passed": false,
+        "path": "production/pose_library/orientations/three_quarter_back_r/parts/collar.png"
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 61.195,
+        "white_box_raw_pct": 61.195,
+        "white_fringe_px": 0,
+        "fg_pixels": 589824,
+        "passed": false,
+        "path": "production/pose_library/orientations/three_quarter_r/full_blink.png"
+      },
+      {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 59.598,
+        "white_box_raw_pct": 59.598,
+        "white_fringe_px": 0,
+        "fg_pixels": 589824,
+        "passed": false,
+        "path": "production/pose_library/orientations/three_quarter_r/full_closed.png"
+      }
+    ],
+    "intermediates": [
+      "assets/pilot_ch06/lili_canonical_sq_ref.png",
+      "assets/pilot_ch06/lili_pollen_edit_blink.png",
+      "assets/pilot_ch06/lili_pollen_edit_closed.png",
+      "assets/anime_2d/lili_fly_edit_blink.png",
+      "assets/anime_2d/lili_fly_edit_closed.png",
+      "assets/anime_2d/lili_fly_sq_ref.png",
+      "assets/anime_2d/lili_lantern_edit_blink.png",
+      "assets/anime_2d/lili_lantern_edit_closed.png",
+      "assets/anime_2d/lili_lantern_sq_ref.png",
+      "production/pose_library/_tmp/ref_fly_sq.png",
+      "production/pose_library/_tmp/ref_lantern_sq.png",
+      "production/pose_library/_tmp/ref_pollen_sq.png",
+      "production/pose_library/orientations/back/_base_white768.png",
+      "production/pose_library/orientations/front/_base_white768.png",
+      "production/pose_library/orientations/high_angle/_base_white768.png",
+      "production/pose_library/orientations/low_angle/_base_white768.png",
+      "production/pose_library/orientations/profile_l/_base_white768.png",
+      "production/pose_library/orientations/profile_r/_base_white768.png",
+      "production/pose_library/orientations/three_quarter_back_l/_base_white768.png",
+      "production/pose_library/orientations/three_quarter_back_r/_base_white768.png",
+      "production/pose_library/orientations/three_quarter_l/_base_white768.png"
+    ]
+  },
+  "secondary_cast_sprites": {
+    "total_files": 32,
+    "deliverable_count": 31,
+    "intermediate_plate_count": 1,
+    "failure_count": 0,
+    "failures": [],
+    "intermediates": [
+      "assets/anime_2d/butterfly_purple_edit_closed.png"
+    ]
+  },
+  "v8_assets": {
+    "total_files": 333,
+    "deliverable_count": 333,
+    "intermediate_plate_count": 0,
+    "failure_count": 0,
+    "failures": [],
+    "intermediates": []
+  }
+}

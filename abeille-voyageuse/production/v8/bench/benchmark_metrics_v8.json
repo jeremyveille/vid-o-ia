@@ -1,0 +1,50 @@
+{
+  "results": [
+    {
+      "tech": "Tech A (Articulated 13+ Parts + Spring1D)",
+      "mp4": "production\\v8\\bench\\tech_a_articulated.mp4",
+      "elapsed_s": 36.36,
+      "fps": 2.89,
+      "hat_max_diff": 0.0,
+      "eye_max_diff": 0.0
+    },
+    {
+      "tech": "Tech B (2D Mesh Cage Deformation Only)",
+      "mp4": "production\\v8\\bench\\tech_b_mesh_cage.mp4",
+      "elapsed_s": 5.31,
+      "fps": 19.78,
+      "hat_max_diff": 0.0,
+      "eye_max_diff": 0.0
+    },
+    {
+      "tech": "Tech C (Frame-by-Frame Pose Swaps On 2s)",
+      "mp4": "production\\v8\\bench\\tech_c_frame_by_frame.mp4",
+      "elapsed_s": 28.25,
+      "fps": 3.72,
+      "hat_max_diff": 0.0,
+      "eye_max_diff": 0.0
+    },
+    {
+      "tech": "Tech D (Hybrid: 13+ Parts + Soft-Mesh Cage + Pose Swaps)",
+      "mp4": "production\\v8\\bench\\tech_d_hybrid.mp4",
+      "elapsed_s": 39.98,
+      "fps": 2.63,
+      "hat_max_diff": 0.0,
+      "eye_max_diff": 0.0
+    },
+    {
+      "tech": "Tech E (Playwright Headless Canvas/WebGL2)",
+      "mp4": "production\\v8\\bench\\tech_e_hyperframes_webgl.mp4",
+      "elapsed_s": 54.9,
+      "fps": 1.91
+    }
+  ],
+  "pixel_lock": {
+    "orientation": "three_quarter_r",
+    "hat_max_diff": 0.0,
+    "eye_max_diff_on_visemes": 0.0,
+    "outer_eye_rim_diff": 0.0,
+    "eye_socket_ssim": 0.92769,
+    "passed": true
+  }
+}

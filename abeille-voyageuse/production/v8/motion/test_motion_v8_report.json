@@ -1,0 +1,409 @@
+{
+  "locomotion_12": {
+    "hover_natural": {
+      "frames": 90,
+      "max_jerk_px_f3": 0.02417,
+      "poses_used": [
+        "three_quarter_r"
+      ]
+    },
+    "fly_slow": {
+      "frames": 90,
+      "max_jerk_px_f3": 0.06918,
+      "poses_used": [
+        "fly",
+        "three_quarter_r"
+      ]
+    },
+    "fly_fast": {
+      "frames": 75,
+      "max_jerk_px_f3": 0.12397,
+      "poses_used": [
+        "fly"
+      ]
+    },
+    "takeoff": {
+      "frames": 60,
+      "max_jerk_px_f3": 0.2292,
+      "poses_used": [
+        "fly",
+        "three_quarter_r"
+      ]
+    },
+    "landing": {
+      "frames": 66,
+      "max_jerk_px_f3": 0.13218,
+      "poses_used": [
+        "landing_prep",
+        "three_quarter_r"
+      ]
+    },
+    "accelerate": {
+      "frames": 60,
+      "max_jerk_px_f3": 0.29504,
+      "poses_used": [
+        "fly",
+        "three_quarter_r"
+      ]
+    },
+    "brake": {
+      "frames": 54,
+      "max_jerk_px_f3": 0.30239,
+      "poses_used": [
+        "fly",
+        "three_quarter_r"
+      ]
+    },
+    "turn_bank": {
+      "frames": 72,
+      "max_jerk_px_f3": 0.14799,
+      "poses_used": [
+        "front",
+        "three_quarter_l",
+        "three_quarter_r"
+      ]
+    },
+    "walk": {
+      "frames": 90,
+      "max_jerk_px_f3": 0.8335,
+      "poses_used": [
+        "three_quarter_r"
+      ]
+    },
+    "run": {
+      "frames": 75,
+      "max_jerk_px_f3": 2.11621,
+      "poses_used": [
+        "three_quarter_r"
+      ]
+    },
+    "stumble_recover": {
+      "frames": 75,
+      "max_jerk_px_f3": 0.07791,
+      "poses_used": [
+        "three_quarter_r"
+      ]
+    },
+    "rest_idle": {
+      "frames": 90,
+      "max_jerk_px_f3": 0.00049,
+      "poses_used": [
+        "three_quarter_r"
+      ]
+    }
+  },
+  "actions_10": {
+    "forage": {
+      "frames": 96,
+      "max_jerk_px_f3": 0.01318
+    },
+    "grasp": {
+      "frames": 60,
+      "max_jerk_px_f3": 0.08362
+    },
+    "carry_basket": {
+      "frames": 90,
+      "max_jerk_px_f3": 0.05921
+    },
+    "deposit_pollen": {
+      "frames": 84,
+      "max_jerk_px_f3": 0.00616
+    },
+    "observe_flower": {
+      "frames": 90,
+      "max_jerk_px_f3": 0.00492
+    },
+    "smell_scent": {
+      "frames": 90,
+      "max_jerk_px_f3": 0.0037
+    },
+    "read_map": {
+      "frames": 96,
+      "max_jerk_px_f3": 0.0005
+    },
+    "handle_lantern": {
+      "frames": 96,
+      "max_jerk_px_f3": 0.04158
+    },
+    "greet_friends": {
+      "frames": 72,
+      "max_jerk_px_f3": 0.03273
+    },
+    "help_character": {
+      "frames": 84,
+      "max_jerk_px_f3": 0.0054
+    }
+  },
+  "emotions_12": {
+    "curiosity": {
+      "eyelid": "wide",
+      "head_tilt": 11.5,
+      "head_nod": -4.5,
+      "wing_hz": 6.8,
+      "breath_hz": 0.42,
+      "viseme": "smile"
+    },
+    "wonder": {
+      "eyelid": "wide",
+      "head_tilt": -6.0,
+      "head_nod": -9.5,
+      "wing_hz": 5.4,
+      "breath_hz": 0.28,
+      "viseme": "gasp"
+    },
+    "joy": {
+      "eyelid": "closed_happy",
+      "head_tilt": -7.5,
+      "head_nod": -5.0,
+      "wing_hz": 9.2,
+      "breath_hz": 0.52,
+      "viseme": "laugh"
+    },
+    "surprise": {
+      "eyelid": "wide",
+      "head_tilt": -3.0,
+      "head_nod": -11.0,
+      "wing_hz": 11.8,
+      "breath_hz": 0.68,
+      "viseme": "gasp"
+    },
+    "hesitation": {
+      "eyelid": "half",
+      "head_tilt": 5.5,
+      "head_nod": 4.5,
+      "wing_hz": 4.5,
+      "breath_hz": 0.46,
+      "viseme": "M_B_P"
+    },
+    "worry": {
+      "eyelid": "soft_concern",
+      "head_tilt": -8.5,
+      "head_nod": 8.0,
+      "wing_hz": 7.6,
+      "breath_hz": 0.62,
+      "viseme": "sad_o"
+    },
+    "compassion": {
+      "eyelid": "soft_concern",
+      "head_tilt": 9.0,
+      "head_nod": 6.5,
+      "wing_hz": 4.2,
+      "breath_hz": 0.34,
+      "viseme": "smile"
+    },
+    "sadness": {
+      "eyelid": "half",
+      "head_tilt": -4.5,
+      "head_nod": 14.0,
+      "wing_hz": 2.8,
+      "breath_hz": 0.22,
+      "viseme": "sad_o"
+    },
+    "fatigue": {
+      "eyelid": "sleep",
+      "head_tilt": 6.5,
+      "head_nod": 16.5,
+      "wing_hz": 2.6,
+      "breath_hz": 0.2,
+      "viseme": "O_U"
+    },
+    "relief": {
+      "eyelid": "closed_happy",
+      "head_tilt": -5.0,
+      "head_nod": -3.5,
+      "wing_hz": 3.8,
+      "breath_hz": 0.24,
+      "viseme": "smile"
+    },
+    "tenderness": {
+      "eyelid": "closed_happy",
+      "head_tilt": 12.5,
+      "head_nod": 5.0,
+      "wing_hz": 3.4,
+      "breath_hz": 0.3,
+      "viseme": "smile"
+    },
+    "determination": {
+      "eyelid": "open",
+      "head_tilt": -2.0,
+      "head_nod": -6.0,
+      "wing_hz": 10.4,
+      "breath_hz": 0.48,
+      "viseme": "M_B_P"
+    }
+  },
+  "micro_7": {
+    "blink_stds_s": [
+      0.5758,
+      0.7688,
+      1.0348,
+      0.8397
+    ],
+    "peak_lag_frames": {
+      "hat": 7,
+      "flower": 7,
+      "basket": 7
+    }
+  },
+  "scheduler_stagger": {
+    "beat_onsets": {
+      "gaze": 20,
+      "antennae": 21,
+      "head": 22,
+      "body": 25,
+      "arms": 26,
+      "wings": 27,
+      "accessories": 28
+    },
+    "head_lead_frames": 3,
+    "blink_stats": {
+      "blink_interval_std_s": 0.6478,
+      "blink_centers_s": [
+        0.9973,
+        1.6465,
+        2.1458,
+        4.2848,
+        5.1643
+      ],
+      "suppressed_mid_saccade": 10
+    },
+    "max_jerk_px_f3": 0.0051
+  },
+  "physics_and_secondary_cast": {
+    "petal_peak_dip_px": 13.381,
+    "basket_peak_tilt_deg": 12.517,
+    "basket_final_pollen_fill": 0.87,
+    "secondary_top_roi_diff": 0.0,
+    "eyeline_gaze": {
+      "eyeline_unit": [
+        0.9462,
+        -0.3237
+      ],
+      "gaze_norm": [
+        0.9462,
+        -0.3237
+      ],
+      "gaze_px": [
+        2.838,
+        -0.971
+      ],
+      "head_nod_deg": -2.59,
+      "head_turn_deg": 5.677,
+      "facing": 1.0
+    }
+  },
+  "rig_smoke_renders": {
+    "locomotion_takeoff": {
+      "pose_key": "three_quarter_r",
+      "basket_alpha_area": 33488,
+      "subject_bbox": [
+        718,
+        298,
+        1201,
+        781
+      ]
+    },
+    "locomotion_landing": {
+      "pose_key": "landing_prep",
+      "basket_alpha_area": 14642,
+      "subject_bbox": [
+        683,
+        263,
+        1237,
+        817
+      ]
+    },
+    "locomotion_turn_bank": {
+      "pose_key": "front",
+      "basket_alpha_area": 0,
+      "subject_bbox": [
+        699,
+        279,
+        1221,
+        801
+      ]
+    },
+    "action_forage": {
+      "pose_key": "forage_reach",
+      "basket_alpha_area": 20498,
+      "subject_bbox": [
+        690,
+        270,
+        1230,
+        810
+      ]
+    },
+    "action_read_map": {
+      "pose_key": "read_map",
+      "basket_alpha_area": 0,
+      "subject_bbox": [
+        700,
+        280,
+        1220,
+        800
+      ]
+    },
+    "action_handle_lantern": {
+      "pose_key": "hold_lantern",
+      "basket_alpha_area": 0,
+      "subject_bbox": [
+        699,
+        279,
+        1221,
+        801
+      ]
+    },
+    "action_smell_scent": {
+      "pose_key": "three_quarter_r",
+      "basket_alpha_area": 33488,
+      "subject_bbox": [
+        693,
+        273,
+        1227,
+        807
+      ]
+    },
+    "emotion_curiosity": {
+      "pose_key": "three_quarter_r",
+      "basket_alpha_area": 33488,
+      "subject_bbox": [
+        718,
+        298,
+        1201,
+        781
+      ]
+    },
+    "emotion_wonder": {
+      "pose_key": "three_quarter_r",
+      "basket_alpha_area": 33488,
+      "subject_bbox": [
+        718,
+        298,
+        1201,
+        781
+      ]
+    },
+    "emotion_sadness": {
+      "pose_key": "three_quarter_r",
+      "basket_alpha_area": 33488,
+      "subject_bbox": [
+        718,
+        298,
+        1201,
+        781
+      ]
+    },
+    "emotion_determination": {
+      "pose_key": "three_quarter_r",
+      "basket_alpha_area": 33488,
+      "subject_bbox": [
+        718,
+        298,
+        1201,
+        781
+      ]
+    }
+  },
+  "elapsed_s": 12.955,
+  "overall_pass": true
+}

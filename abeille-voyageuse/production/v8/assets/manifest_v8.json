@@ -1,0 +1,1741 @@
+{
+  "version": "8.0",
+  "scale_ref_px": 1024,
+  "repaired_full_sprites": {
+    "three_quarter_r/full_closed": "repaired/three_quarter_r/full_closed.png",
+    "three_quarter_r/full_blink": "repaired/three_quarter_r/full_blink.png"
+  },
+  "orientations": {
+    "three_quarter_r": {
+      "eyes_visible": true,
+      "canonical_eye_ref": "parts/three_quarter_r/full_clean.png",
+      "eye_roi_norm": [
+        0.44,
+        0.4,
+        0.725,
+        0.519
+      ],
+      "mouth_roi_norm": [
+        0.57,
+        0.525,
+        0.685,
+        0.598
+      ],
+      "z_order": [
+        "wing_lo",
+        "wing_up",
+        "leg_l",
+        "leg_r",
+        "torso",
+        "backpack",
+        "collar",
+        "arm_l",
+        "head",
+        "eyelids",
+        "mouth_visemes",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r",
+        "arm_r",
+        "basket"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/three_quarter_r/torso.png",
+          "pivot": [
+            510.5,
+            717.7
+          ]
+        },
+        "head": {
+          "file": "parts/three_quarter_r/head.png",
+          "pivot": [
+            542.6,
+            638.4
+          ]
+        },
+        "arm_l": {
+          "file": "parts/three_quarter_r/arm_l.png",
+          "pivot": [
+            398.1,
+            631.8
+          ]
+        },
+        "arm_r": {
+          "file": "parts/three_quarter_r/arm_r.png",
+          "pivot": [
+            639.0,
+            631.8
+          ]
+        },
+        "leg_l": {
+          "file": "parts/three_quarter_r/leg_l.png",
+          "pivot": [
+            446.3,
+            837.9
+          ]
+        },
+        "leg_r": {
+          "file": "parts/three_quarter_r/leg_r.png",
+          "pivot": [
+            574.7,
+            837.9
+          ]
+        },
+        "wing_up": {
+          "file": "parts/three_quarter_r/wing_up.png",
+          "pivot": [
+            382.0,
+            408.4
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/three_quarter_r/wing_lo.png",
+          "pivot": [
+            390.1,
+            563.0
+          ]
+        },
+        "ant_l": {
+          "file": "parts/three_quarter_r/ant_l.png",
+          "pivot": [
+            446.3,
+            253.8
+          ]
+        },
+        "ant_r": {
+          "file": "parts/three_quarter_r/ant_r.png",
+          "pivot": [
+            606.9,
+            236.6
+          ]
+        },
+        "hat": {
+          "file": "parts/three_quarter_r/hat.png",
+          "pivot": [
+            534.6,
+            313.9
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/three_quarter_r/hat_flower.png",
+          "pivot": [
+            398.1,
+            288.2
+          ]
+        },
+        "collar": {
+          "file": "parts/three_quarter_r/collar.png",
+          "pivot": [
+            534.6,
+            638.4
+          ]
+        },
+        "backpack": {
+          "file": "parts/three_quarter_r/backpack.png",
+          "pivot": [
+            261.6,
+            657.5
+          ]
+        },
+        "basket": {
+          "file": "parts/three_quarter_r/basket.png",
+          "pivot": [
+            558.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {
+        "open": "parts/three_quarter_r/eyelids_open.png",
+        "half": "parts/three_quarter_r/eyelids_half.png",
+        "closed_happy": "parts/three_quarter_r/eyelids_closed_happy.png",
+        "sleep": "parts/three_quarter_r/eyelids_sleep.png",
+        "wide": "parts/three_quarter_r/eyelids_wide.png"
+      },
+      "mouth_visemes": {
+        "closed": "parts/three_quarter_r/mouth_closed.png",
+        "gasp": "parts/three_quarter_r/mouth_gasp.png",
+        "talk": "parts/three_quarter_r/mouth_talk.png",
+        "laugh": "parts/three_quarter_r/mouth_laugh.png"
+      },
+      "eye_layers": {
+        "socket_mask": "eyes/three_quarter_r/eye_socket_mask.png",
+        "iris_highlight": "eyes/three_quarter_r/iris_highlight_patch.png",
+        "sclera_underpaint": "eyes/three_quarter_r/sclera_underpaint.png"
+      }
+    },
+    "front": {
+      "eyes_visible": true,
+      "canonical_eye_ref": "parts/front/full_clean.png",
+      "eye_roi_norm": [
+        0.32,
+        0.34,
+        0.68,
+        0.54
+      ],
+      "mouth_roi_norm": [
+        0.42,
+        0.5,
+        0.58,
+        0.63
+      ],
+      "z_order": [
+        "wing_lo",
+        "wing_up",
+        "backpack",
+        "leg_l",
+        "leg_r",
+        "torso",
+        "collar",
+        "arm_l",
+        "arm_r",
+        "basket",
+        "head",
+        "eyelids",
+        "mouth_visemes",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/front/torso.png",
+          "pivot": [
+            505.0,
+            711.1
+          ]
+        },
+        "head": {
+          "file": "parts/front/head.png",
+          "pivot": [
+            505.0,
+            670.6
+          ]
+        },
+        "arm_l": {
+          "file": "parts/front/arm_l.png",
+          "pivot": [
+            400.8,
+            627.3
+          ]
+        },
+        "arm_r": {
+          "file": "parts/front/arm_r.png",
+          "pivot": [
+            624.0,
+            627.3
+          ]
+        },
+        "leg_l": {
+          "file": "parts/front/leg_l.png",
+          "pivot": [
+            445.5,
+            828.4
+          ]
+        },
+        "leg_r": {
+          "file": "parts/front/leg_r.png",
+          "pivot": [
+            564.5,
+            828.4
+          ]
+        },
+        "wing_up": {
+          "file": "parts/front/wing_up.png",
+          "pivot": [
+            356.2,
+            409.4
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/front/wing_lo.png",
+          "pivot": [
+            371.1,
+            560.3
+          ]
+        },
+        "ant_l": {
+          "file": "parts/front/ant_l.png",
+          "pivot": [
+            445.5,
+            258.6
+          ]
+        },
+        "ant_r": {
+          "file": "parts/front/ant_r.png",
+          "pivot": [
+            594.3,
+            241.8
+          ]
+        },
+        "hat": {
+          "file": "parts/front/hat.png",
+          "pivot": [
+            505.0,
+            317.3
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/front/hat_flower.png",
+          "pivot": [
+            400.8,
+            292.1
+          ]
+        },
+        "collar": {
+          "file": "parts/front/collar.png",
+          "pivot": [
+            505.0,
+            670.6
+          ]
+        },
+        "backpack": {
+          "file": "parts/front/backpack.png",
+          "pivot": [
+            505.0,
+            627.3
+          ]
+        },
+        "basket": {
+          "file": "parts/front/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {
+        "open": "parts/front/eyelids_open.png",
+        "half": "parts/front/eyelids_half.png",
+        "closed_happy": "parts/front/eyelids_closed_happy.png",
+        "sleep": "parts/front/eyelids_sleep.png",
+        "wide": "parts/front/eyelids_wide.png"
+      },
+      "mouth_visemes": {
+        "closed": "parts/front/mouth_closed.png",
+        "gasp": "parts/front/mouth_gasp.png",
+        "talk": "parts/front/mouth_talk.png",
+        "laugh": "parts/front/mouth_laugh.png"
+      },
+      "eye_layers": {
+        "socket_mask": "eyes/front/eye_socket_mask.png",
+        "iris_highlight": "eyes/front/iris_highlight_patch.png",
+        "sclera_underpaint": "eyes/front/sclera_underpaint.png"
+      }
+    },
+    "three_quarter_l": {
+      "eyes_visible": true,
+      "canonical_eye_ref": "parts/three_quarter_l/full_clean.png",
+      "eye_roi_norm": [
+        0.16,
+        0.34,
+        0.61,
+        0.54
+      ],
+      "mouth_roi_norm": [
+        0.27,
+        0.5,
+        0.46,
+        0.63
+      ],
+      "z_order": [
+        "wing_lo",
+        "wing_up",
+        "leg_l",
+        "leg_r",
+        "torso",
+        "backpack",
+        "collar",
+        "arm_r",
+        "head",
+        "eyelids",
+        "mouth_visemes",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r",
+        "arm_l",
+        "basket"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/three_quarter_l/torso.png",
+          "pivot": [
+            530.5,
+            704.2
+          ]
+        },
+        "head": {
+          "file": "parts/three_quarter_l/head.png",
+          "pivot": [
+            501.9,
+            671.0
+          ]
+        },
+        "arm_l": {
+          "file": "parts/three_quarter_l/arm_l.png",
+          "pivot": [
+            430.4,
+            618.9
+          ]
+        },
+        "arm_r": {
+          "file": "parts/three_quarter_l/arm_r.png",
+          "pivot": [
+            644.9,
+            618.9
+          ]
+        },
+        "leg_l": {
+          "file": "parts/three_quarter_l/leg_l.png",
+          "pivot": [
+            473.3,
+            823.6
+          ]
+        },
+        "leg_r": {
+          "file": "parts/three_quarter_l/leg_r.png",
+          "pivot": [
+            587.7,
+            823.6
+          ]
+        },
+        "wing_up": {
+          "file": "parts/three_quarter_l/wing_up.png",
+          "pivot": [
+            644.9,
+            397.1
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/three_quarter_l/wing_lo.png",
+          "pivot": [
+            637.8,
+            550.7
+          ]
+        },
+        "ant_l": {
+          "file": "parts/three_quarter_l/ant_l.png",
+          "pivot": [
+            473.3,
+            243.6
+          ]
+        },
+        "ant_r": {
+          "file": "parts/three_quarter_l/ant_r.png",
+          "pivot": [
+            616.3,
+            226.5
+          ]
+        },
+        "hat": {
+          "file": "parts/three_quarter_l/hat.png",
+          "pivot": [
+            509.1,
+            303.3
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/three_quarter_l/hat_flower.png",
+          "pivot": [
+            630.6,
+            277.7
+          ]
+        },
+        "collar": {
+          "file": "parts/three_quarter_l/collar.png",
+          "pivot": [
+            509.1,
+            671.0
+          ]
+        },
+        "backpack": {
+          "file": "parts/three_quarter_l/backpack.png",
+          "pivot": [
+            723.5,
+            644.5
+          ]
+        },
+        "basket": {
+          "file": "parts/three_quarter_l/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {
+        "open": "parts/three_quarter_l/eyelids_open.png",
+        "half": "parts/three_quarter_l/eyelids_half.png",
+        "closed_happy": "parts/three_quarter_l/eyelids_closed_happy.png",
+        "sleep": "parts/three_quarter_l/eyelids_sleep.png",
+        "wide": "parts/three_quarter_l/eyelids_wide.png"
+      },
+      "mouth_visemes": {
+        "closed": "parts/three_quarter_l/mouth_closed.png",
+        "gasp": "parts/three_quarter_l/mouth_gasp.png",
+        "talk": "parts/three_quarter_l/mouth_talk.png",
+        "laugh": "parts/three_quarter_l/mouth_laugh.png"
+      },
+      "eye_layers": {
+        "socket_mask": "eyes/three_quarter_l/eye_socket_mask.png",
+        "iris_highlight": "eyes/three_quarter_l/iris_highlight_patch.png",
+        "sclera_underpaint": "eyes/three_quarter_l/sclera_underpaint.png"
+      }
+    },
+    "profile_r": {
+      "eyes_visible": true,
+      "canonical_eye_ref": "parts/profile_r/full_clean.png",
+      "eye_roi_norm": [
+        0.52,
+        0.33,
+        0.78,
+        0.53
+      ],
+      "mouth_roi_norm": [
+        0.62,
+        0.49,
+        0.8,
+        0.62
+      ],
+      "z_order": [
+        "wing_lo",
+        "wing_up",
+        "leg_l",
+        "leg_r",
+        "torso",
+        "backpack",
+        "collar",
+        "arm_l",
+        "head",
+        "eyelids",
+        "mouth_visemes",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r",
+        "arm_r",
+        "basket"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/profile_r/torso.png",
+          "pivot": [
+            493.5,
+            707.3
+          ]
+        },
+        "head": {
+          "file": "parts/profile_r/head.png",
+          "pivot": [
+            525.0,
+            661.2
+          ]
+        },
+        "arm_l": {
+          "file": "parts/profile_r/arm_l.png",
+          "pivot": [
+            383.3,
+            620.5
+          ]
+        },
+        "arm_r": {
+          "file": "parts/profile_r/arm_r.png",
+          "pivot": [
+            619.4,
+            620.5
+          ]
+        },
+        "leg_l": {
+          "file": "parts/profile_r/leg_l.png",
+          "pivot": [
+            430.5,
+            828.8
+          ]
+        },
+        "leg_r": {
+          "file": "parts/profile_r/leg_r.png",
+          "pivot": [
+            556.5,
+            828.8
+          ]
+        },
+        "wing_up": {
+          "file": "parts/profile_r/wing_up.png",
+          "pivot": [
+            367.6,
+            394.8
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/profile_r/wing_lo.png",
+          "pivot": [
+            375.4,
+            551.1
+          ]
+        },
+        "ant_l": {
+          "file": "parts/profile_r/ant_l.png",
+          "pivot": [
+            430.5,
+            238.6
+          ]
+        },
+        "ant_r": {
+          "file": "parts/profile_r/ant_r.png",
+          "pivot": [
+            587.9,
+            221.2
+          ]
+        },
+        "hat": {
+          "file": "parts/profile_r/hat.png",
+          "pivot": [
+            517.1,
+            299.4
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/profile_r/hat_flower.png",
+          "pivot": [
+            383.3,
+            273.3
+          ]
+        },
+        "collar": {
+          "file": "parts/profile_r/collar.png",
+          "pivot": [
+            517.1,
+            661.2
+          ]
+        },
+        "backpack": {
+          "file": "parts/profile_r/backpack.png",
+          "pivot": [
+            281.0,
+            646.6
+          ]
+        },
+        "basket": {
+          "file": "parts/profile_r/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {
+        "open": "parts/profile_r/eyelids_open.png",
+        "half": "parts/profile_r/eyelids_half.png",
+        "closed_happy": "parts/profile_r/eyelids_closed_happy.png",
+        "sleep": "parts/profile_r/eyelids_sleep.png",
+        "wide": "parts/profile_r/eyelids_wide.png"
+      },
+      "mouth_visemes": {
+        "closed": "parts/profile_r/mouth_closed.png",
+        "gasp": "parts/profile_r/mouth_gasp.png",
+        "talk": "parts/profile_r/mouth_talk.png",
+        "laugh": "parts/profile_r/mouth_laugh.png"
+      },
+      "eye_layers": {
+        "socket_mask": "eyes/profile_r/eye_socket_mask.png",
+        "iris_highlight": "eyes/profile_r/iris_highlight_patch.png",
+        "sclera_underpaint": "eyes/profile_r/sclera_underpaint.png"
+      }
+    },
+    "profile_l": {
+      "eyes_visible": true,
+      "canonical_eye_ref": "parts/profile_l/full_clean.png",
+      "eye_roi_norm": [
+        0.22,
+        0.33,
+        0.48,
+        0.53
+      ],
+      "mouth_roi_norm": [
+        0.23,
+        0.49,
+        0.38,
+        0.62
+      ],
+      "z_order": [
+        "wing_lo",
+        "wing_up",
+        "leg_l",
+        "leg_r",
+        "torso",
+        "backpack",
+        "collar",
+        "arm_r",
+        "head",
+        "eyelids",
+        "mouth_visemes",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r",
+        "arm_l",
+        "basket"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/profile_l/torso.png",
+          "pivot": [
+            513.5,
+            708.6
+          ]
+        },
+        "head": {
+          "file": "parts/profile_l/head.png",
+          "pivot": [
+            483.2,
+            660.4
+          ]
+        },
+        "arm_l": {
+          "file": "parts/profile_l/arm_l.png",
+          "pivot": [
+            407.5,
+            624.6
+          ]
+        },
+        "arm_r": {
+          "file": "parts/profile_l/arm_r.png",
+          "pivot": [
+            634.6,
+            624.6
+          ]
+        },
+        "leg_l": {
+          "file": "parts/profile_l/leg_l.png",
+          "pivot": [
+            452.9,
+            826.2
+          ]
+        },
+        "leg_r": {
+          "file": "parts/profile_l/leg_r.png",
+          "pivot": [
+            574.1,
+            826.2
+          ]
+        },
+        "wing_up": {
+          "file": "parts/profile_l/wing_up.png",
+          "pivot": [
+            634.6,
+            406.2
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/profile_l/wing_lo.png",
+          "pivot": [
+            627.0,
+            557.4
+          ]
+        },
+        "ant_l": {
+          "file": "parts/profile_l/ant_l.png",
+          "pivot": [
+            452.9,
+            255.0
+          ]
+        },
+        "ant_r": {
+          "file": "parts/profile_l/ant_r.png",
+          "pivot": [
+            604.3,
+            238.2
+          ]
+        },
+        "hat": {
+          "file": "parts/profile_l/hat.png",
+          "pivot": [
+            490.8,
+            313.8
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/profile_l/hat_flower.png",
+          "pivot": [
+            619.5,
+            288.6
+          ]
+        },
+        "collar": {
+          "file": "parts/profile_l/collar.png",
+          "pivot": [
+            490.8,
+            660.4
+          ]
+        },
+        "backpack": {
+          "file": "parts/profile_l/backpack.png",
+          "pivot": [
+            717.9,
+            649.8
+          ]
+        },
+        "basket": {
+          "file": "parts/profile_l/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {
+        "open": "parts/profile_l/eyelids_open.png",
+        "half": "parts/profile_l/eyelids_half.png",
+        "closed_happy": "parts/profile_l/eyelids_closed_happy.png",
+        "sleep": "parts/profile_l/eyelids_sleep.png",
+        "wide": "parts/profile_l/eyelids_wide.png"
+      },
+      "mouth_visemes": {
+        "closed": "parts/profile_l/mouth_closed.png",
+        "gasp": "parts/profile_l/mouth_gasp.png",
+        "talk": "parts/profile_l/mouth_talk.png",
+        "laugh": "parts/profile_l/mouth_laugh.png"
+      },
+      "eye_layers": {
+        "socket_mask": "eyes/profile_l/eye_socket_mask.png",
+        "iris_highlight": "eyes/profile_l/iris_highlight_patch.png",
+        "sclera_underpaint": "eyes/profile_l/sclera_underpaint.png"
+      }
+    },
+    "three_quarter_back_r": {
+      "eyes_visible": false,
+      "canonical_eye_ref": "parts/three_quarter_back_r/full_clean.png",
+      "eye_roi_norm": null,
+      "mouth_roi_norm": null,
+      "z_order": [
+        "arm_r",
+        "leg_l",
+        "leg_r",
+        "head",
+        "collar",
+        "torso",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r",
+        "arm_l",
+        "basket",
+        "backpack",
+        "wing_lo",
+        "wing_up"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/three_quarter_back_r/torso.png",
+          "pivot": [
+            500.0,
+            717.3
+          ]
+        },
+        "head": {
+          "file": "parts/three_quarter_back_r/head.png",
+          "pivot": [
+            525.6,
+            582.1
+          ]
+        },
+        "arm_l": {
+          "file": "parts/three_quarter_back_r/arm_l.png",
+          "pivot": [
+            410.4,
+            630.1
+          ]
+        },
+        "arm_r": {
+          "file": "parts/three_quarter_back_r/arm_r.png",
+          "pivot": [
+            602.4,
+            630.1
+          ]
+        },
+        "leg_l": {
+          "file": "parts/three_quarter_back_r/leg_l.png",
+          "pivot": [
+            448.8,
+            839.4
+          ]
+        },
+        "leg_r": {
+          "file": "parts/three_quarter_back_r/leg_r.png",
+          "pivot": [
+            551.2,
+            839.4
+          ]
+        },
+        "wing_up": {
+          "file": "parts/three_quarter_back_r/wing_up.png",
+          "pivot": [
+            397.6,
+            403.4
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/three_quarter_back_r/wing_lo.png",
+          "pivot": [
+            404.0,
+            560.3
+          ]
+        },
+        "ant_l": {
+          "file": "parts/three_quarter_back_r/ant_l.png",
+          "pivot": [
+            448.8,
+            246.4
+          ]
+        },
+        "ant_r": {
+          "file": "parts/three_quarter_back_r/ant_r.png",
+          "pivot": [
+            576.8,
+            229.0
+          ]
+        },
+        "hat": {
+          "file": "parts/three_quarter_back_r/hat.png",
+          "pivot": [
+            519.2,
+            307.4
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/three_quarter_back_r/hat_flower.png",
+          "pivot": [
+            410.4,
+            281.3
+          ]
+        },
+        "collar": {
+          "file": "parts/three_quarter_back_r/collar.png",
+          "pivot": [
+            519.2,
+            582.1
+          ]
+        },
+        "backpack": {
+          "file": "parts/three_quarter_back_r/backpack.png",
+          "pivot": [
+            455.2,
+            630.1
+          ]
+        },
+        "basket": {
+          "file": "parts/three_quarter_back_r/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {},
+      "mouth_visemes": {}
+    },
+    "three_quarter_back_l": {
+      "eyes_visible": false,
+      "canonical_eye_ref": "parts/three_quarter_back_l/full_clean.png",
+      "eye_roi_norm": null,
+      "mouth_roi_norm": null,
+      "z_order": [
+        "arm_l",
+        "leg_l",
+        "leg_r",
+        "head",
+        "collar",
+        "torso",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r",
+        "arm_r",
+        "basket",
+        "backpack",
+        "wing_lo",
+        "wing_up"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/three_quarter_back_l/torso.png",
+          "pivot": [
+            518.0,
+            712.4
+          ]
+        },
+        "head": {
+          "file": "parts/three_quarter_back_l/head.png",
+          "pivot": [
+            489.3,
+            578.4
+          ]
+        },
+        "arm_l": {
+          "file": "parts/three_quarter_back_l/arm_l.png",
+          "pivot": [
+            417.5,
+            626.0
+          ]
+        },
+        "arm_r": {
+          "file": "parts/three_quarter_back_l/arm_r.png",
+          "pivot": [
+            632.9,
+            626.0
+          ]
+        },
+        "leg_l": {
+          "file": "parts/three_quarter_back_l/leg_l.png",
+          "pivot": [
+            460.6,
+            833.3
+          ]
+        },
+        "leg_r": {
+          "file": "parts/three_quarter_back_l/leg_r.png",
+          "pivot": [
+            575.4,
+            833.3
+          ]
+        },
+        "wing_up": {
+          "file": "parts/three_quarter_back_l/wing_up.png",
+          "pivot": [
+            632.9,
+            401.3
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/three_quarter_back_l/wing_lo.png",
+          "pivot": [
+            625.7,
+            556.8
+          ]
+        },
+        "ant_l": {
+          "file": "parts/three_quarter_back_l/ant_l.png",
+          "pivot": [
+            460.6,
+            245.8
+          ]
+        },
+        "ant_r": {
+          "file": "parts/three_quarter_back_l/ant_r.png",
+          "pivot": [
+            604.2,
+            228.5
+          ]
+        },
+        "hat": {
+          "file": "parts/three_quarter_back_l/hat.png",
+          "pivot": [
+            496.5,
+            306.3
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/three_quarter_back_l/hat_flower.png",
+          "pivot": [
+            618.5,
+            280.4
+          ]
+        },
+        "collar": {
+          "file": "parts/three_quarter_back_l/collar.png",
+          "pivot": [
+            496.5,
+            578.4
+          ]
+        },
+        "backpack": {
+          "file": "parts/three_quarter_back_l/backpack.png",
+          "pivot": [
+            568.3,
+            626.0
+          ]
+        },
+        "basket": {
+          "file": "parts/three_quarter_back_l/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {},
+      "mouth_visemes": {}
+    },
+    "back": {
+      "eyes_visible": false,
+      "canonical_eye_ref": "parts/back/full_clean.png",
+      "eye_roi_norm": null,
+      "mouth_roi_norm": null,
+      "z_order": [
+        "arm_l",
+        "arm_r",
+        "leg_l",
+        "leg_r",
+        "head",
+        "collar",
+        "torso",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r",
+        "basket",
+        "backpack",
+        "wing_lo",
+        "wing_up"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/back/torso.png",
+          "pivot": [
+            507.5,
+            706.0
+          ]
+        },
+        "head": {
+          "file": "parts/back/head.png",
+          "pivot": [
+            507.5,
+            578.5
+          ]
+        },
+        "arm_l": {
+          "file": "parts/back/arm_l.png",
+          "pivot": [
+            403.8,
+            623.7
+          ]
+        },
+        "arm_r": {
+          "file": "parts/back/arm_r.png",
+          "pivot": [
+            626.1,
+            623.7
+          ]
+        },
+        "leg_l": {
+          "file": "parts/back/leg_l.png",
+          "pivot": [
+            448.2,
+            821.2
+          ]
+        },
+        "leg_r": {
+          "file": "parts/back/leg_r.png",
+          "pivot": [
+            566.8,
+            821.2
+          ]
+        },
+        "wing_up": {
+          "file": "parts/back/wing_up.png",
+          "pivot": [
+            359.3,
+            409.7
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/back/wing_lo.png",
+          "pivot": [
+            374.1,
+            557.9
+          ]
+        },
+        "ant_l": {
+          "file": "parts/back/ant_l.png",
+          "pivot": [
+            448.2,
+            261.6
+          ]
+        },
+        "ant_r": {
+          "file": "parts/back/ant_r.png",
+          "pivot": [
+            596.4,
+            245.1
+          ]
+        },
+        "hat": {
+          "file": "parts/back/hat.png",
+          "pivot": [
+            507.5,
+            319.2
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/back/hat_flower.png",
+          "pivot": [
+            403.8,
+            294.5
+          ]
+        },
+        "collar": {
+          "file": "parts/back/collar.png",
+          "pivot": [
+            507.5,
+            578.5
+          ]
+        },
+        "backpack": {
+          "file": "parts/back/backpack.png",
+          "pivot": [
+            507.5,
+            623.7
+          ]
+        },
+        "basket": {
+          "file": "parts/back/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {},
+      "mouth_visemes": {}
+    },
+    "high_angle": {
+      "eyes_visible": true,
+      "canonical_eye_ref": "parts/high_angle/full_clean.png",
+      "eye_roi_norm": [
+        0.43,
+        0.47,
+        0.76,
+        0.588
+      ],
+      "mouth_roi_norm": [
+        0.55,
+        0.592,
+        0.66,
+        0.642
+      ],
+      "z_order": [
+        "wing_lo",
+        "wing_up",
+        "backpack",
+        "leg_l",
+        "leg_r",
+        "torso",
+        "collar",
+        "arm_l",
+        "arm_r",
+        "basket",
+        "head",
+        "eyelids",
+        "mouth_visemes",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/high_angle/torso.png",
+          "pivot": [
+            539.5,
+            628.0
+          ]
+        },
+        "head": {
+          "file": "parts/high_angle/head.png",
+          "pivot": [
+            539.5,
+            678.9
+          ]
+        },
+        "arm_l": {
+          "file": "parts/high_angle/arm_l.png",
+          "pivot": [
+            428.5,
+            558.4
+          ]
+        },
+        "arm_r": {
+          "file": "parts/high_angle/arm_r.png",
+          "pivot": [
+            666.4,
+            558.4
+          ]
+        },
+        "leg_l": {
+          "file": "parts/high_angle/leg_l.png",
+          "pivot": [
+            476.1,
+            725.5
+          ]
+        },
+        "leg_r": {
+          "file": "parts/high_angle/leg_r.png",
+          "pivot": [
+            602.9,
+            725.5
+          ]
+        },
+        "wing_up": {
+          "file": "parts/high_angle/wing_up.png",
+          "pivot": [
+            380.9,
+            377.5
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/high_angle/wing_lo.png",
+          "pivot": [
+            396.8,
+            502.8
+          ]
+        },
+        "ant_l": {
+          "file": "parts/high_angle/ant_l.png",
+          "pivot": [
+            476.1,
+            252.2
+          ]
+        },
+        "ant_r": {
+          "file": "parts/high_angle/ant_r.png",
+          "pivot": [
+            634.7,
+            238.3
+          ]
+        },
+        "hat": {
+          "file": "parts/high_angle/hat.png",
+          "pivot": [
+            539.5,
+            300.9
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/high_angle/hat_flower.png",
+          "pivot": [
+            428.5,
+            280.0
+          ]
+        },
+        "collar": {
+          "file": "parts/high_angle/collar.png",
+          "pivot": [
+            539.5,
+            678.9
+          ]
+        },
+        "backpack": {
+          "file": "parts/high_angle/backpack.png",
+          "pivot": [
+            539.5,
+            558.4
+          ]
+        },
+        "basket": {
+          "file": "parts/high_angle/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {
+        "open": "parts/high_angle/eyelids_open.png",
+        "half": "parts/high_angle/eyelids_half.png",
+        "closed_happy": "parts/high_angle/eyelids_closed_happy.png",
+        "sleep": "parts/high_angle/eyelids_sleep.png",
+        "wide": "parts/high_angle/eyelids_wide.png"
+      },
+      "mouth_visemes": {
+        "closed": "parts/high_angle/mouth_closed.png",
+        "gasp": "parts/high_angle/mouth_gasp.png",
+        "talk": "parts/high_angle/mouth_talk.png",
+        "laugh": "parts/high_angle/mouth_laugh.png"
+      },
+      "eye_layers": {
+        "socket_mask": "eyes/high_angle/eye_socket_mask.png",
+        "iris_highlight": "eyes/high_angle/iris_highlight_patch.png",
+        "sclera_underpaint": "eyes/high_angle/sclera_underpaint.png"
+      }
+    },
+    "low_angle": {
+      "eyes_visible": true,
+      "canonical_eye_ref": "parts/low_angle/full_clean.png",
+      "eye_roi_norm": [
+        0.35,
+        0.3,
+        0.74,
+        0.5
+      ],
+      "mouth_roi_norm": [
+        0.46,
+        0.46,
+        0.64,
+        0.59
+      ],
+      "z_order": [
+        "wing_lo",
+        "wing_up",
+        "backpack",
+        "leg_l",
+        "leg_r",
+        "torso",
+        "collar",
+        "arm_l",
+        "arm_r",
+        "basket",
+        "head",
+        "eyelids",
+        "mouth_visemes",
+        "hat",
+        "hat_flower",
+        "ant_l",
+        "ant_r"
+      ],
+      "parts": {
+        "torso": {
+          "file": "parts/low_angle/torso.png",
+          "pivot": [
+            511.0,
+            709.7
+          ]
+        },
+        "head": {
+          "file": "parts/low_angle/head.png",
+          "pivot": [
+            511.0,
+            631.5
+          ]
+        },
+        "arm_l": {
+          "file": "parts/low_angle/arm_l.png",
+          "pivot": [
+            400.1,
+            619.2
+          ]
+        },
+        "arm_r": {
+          "file": "parts/low_angle/arm_r.png",
+          "pivot": [
+            637.7,
+            619.2
+          ]
+        },
+        "leg_l": {
+          "file": "parts/low_angle/leg_l.png",
+          "pivot": [
+            447.6,
+            836.4
+          ]
+        },
+        "leg_r": {
+          "file": "parts/low_angle/leg_r.png",
+          "pivot": [
+            574.4,
+            836.4
+          ]
+        },
+        "wing_up": {
+          "file": "parts/low_angle/wing_up.png",
+          "pivot": [
+            352.6,
+            383.9
+          ]
+        },
+        "wing_lo": {
+          "file": "parts/low_angle/wing_lo.png",
+          "pivot": [
+            368.4,
+            546.8
+          ]
+        },
+        "ant_l": {
+          "file": "parts/low_angle/ant_l.png",
+          "pivot": [
+            447.6,
+            221.0
+          ]
+        },
+        "ant_r": {
+          "file": "parts/low_angle/ant_r.png",
+          "pivot": [
+            606.0,
+            202.9
+          ]
+        },
+        "hat": {
+          "file": "parts/low_angle/hat.png",
+          "pivot": [
+            511.0,
+            284.4
+          ]
+        },
+        "hat_flower": {
+          "file": "parts/low_angle/hat_flower.png",
+          "pivot": [
+            400.1,
+            257.2
+          ]
+        },
+        "collar": {
+          "file": "parts/low_angle/collar.png",
+          "pivot": [
+            511.0,
+            631.5
+          ]
+        },
+        "backpack": {
+          "file": "parts/low_angle/backpack.png",
+          "pivot": [
+            511.0,
+            619.2
+          ]
+        },
+        "basket": {
+          "file": "parts/low_angle/basket.png",
+          "pivot": [
+            550.0,
+            743.0
+          ]
+        }
+      },
+      "eyelids": {
+        "open": "parts/low_angle/eyelids_open.png",
+        "half": "parts/low_angle/eyelids_half.png",
+        "closed_happy": "parts/low_angle/eyelids_closed_happy.png",
+        "sleep": "parts/low_angle/eyelids_sleep.png",
+        "wide": "parts/low_angle/eyelids_wide.png"
+      },
+      "mouth_visemes": {
+        "closed": "parts/low_angle/mouth_closed.png",
+        "gasp": "parts/low_angle/mouth_gasp.png",
+        "talk": "parts/low_angle/mouth_talk.png",
+        "laugh": "parts/low_angle/mouth_laugh.png"
+      },
+      "eye_layers": {
+        "socket_mask": "eyes/low_angle/eye_socket_mask.png",
+        "iris_highlight": "eyes/low_angle/iris_highlight_patch.png",
+        "sclera_underpaint": "eyes/low_angle/sclera_underpaint.png"
+      }
+    }
+  },
+  "variants_rig": {
+    "fly": {
+      "dir": "variants_rig\\fly",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.718,
+        "white_fringe_px": 0,
+        "fg_pixels": 430880,
+        "passed": true
+      }
+    },
+    "forage_reach": {
+      "dir": "variants_rig\\forage_reach",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png",
+        "basket.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.806,
+        "white_fringe_px": 0,
+        "fg_pixels": 384908,
+        "passed": true
+      }
+    },
+    "hold_lantern": {
+      "dir": "variants_rig\\hold_lantern",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png",
+        "prop_lantern.png",
+        "body_core_no_lantern.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 2.408,
+        "white_fringe_px": 0,
+        "fg_pixels": 458037,
+        "passed": true
+      }
+    },
+    "hug_poppy": {
+      "dir": "variants_rig\\hug_poppy",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.55,
+        "white_fringe_px": 0,
+        "fg_pixels": 392643,
+        "passed": true
+      }
+    },
+    "landing_prep": {
+      "dir": "variants_rig\\landing_prep",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png",
+        "basket.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.592,
+        "white_fringe_px": 0,
+        "fg_pixels": 338923,
+        "passed": true
+      }
+    },
+    "laugh": {
+      "dir": "variants_rig\\laugh",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.747,
+        "white_fringe_px": 0,
+        "fg_pixels": 395527,
+        "passed": true
+      }
+    },
+    "read_map": {
+      "dir": "variants_rig\\read_map",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png",
+        "prop_map.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.818,
+        "white_fringe_px": 0,
+        "fg_pixels": 428941,
+        "passed": true
+      }
+    },
+    "sleep": {
+      "dir": "variants_rig\\sleep",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.564,
+        "white_fringe_px": 0,
+        "fg_pixels": 410125,
+        "passed": true
+      }
+    },
+    "winter_bonnet": {
+      "dir": "variants_rig\\winter_bonnet",
+      "files": [
+        "body_core.png",
+        "wing_up.png",
+        "wing_lo.png",
+        "ant_l.png",
+        "ant_r.png",
+        "hat_flower.png",
+        "backpack.png",
+        "hat.png",
+        "collar.png"
+      ],
+      "audit": {
+        "width": 1024,
+        "height": 1024,
+        "corner_alpha": 0,
+        "white_opaque_box_pct": 0.0,
+        "white_box_raw_pct": 0.715,
+        "white_fringe_px": 0,
+        "fg_pixels": 403173,
+        "passed": true
+      }
+    }
+  }
+}

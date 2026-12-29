@@ -1,0 +1,75 @@
+{
+  "schema_version": "v8.0",
+  "timestamp_utc": "2026-12-28T13:07:48.566533+00:00",
+  "os": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "cpu": {
+    "logical_cores": 24,
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "architecture": "AMD64"
+  },
+  "ram": {
+    "total_physical_gb": 47.77,
+    "available_physical_gb": 30.3,
+    "conservative_working_budget_gb": 16.0,
+    "recommended_cpu_workers": 5,
+    "source": "GlobalMemoryStatusEx"
+  },
+  "gpu": {
+    "name": "AMD Radeon RX 6700 XT",
+    "architecture": "RDNA 2",
+    "dedicated_vram_gb": 11.98,
+    "shared_gpu_memory_gb": 16.0,
+    "active_dedicated_vram_budget_gb": 9.98,
+    "lowvram_offload_threshold_gb": 2.5,
+    "treat_shared_as_fast_vram": false,
+    "all_adapters": [
+      {
+        "name": "AMD Radeon RX 6700 XT",
+        "dedicated_vram_gb": 11.98
+      },
+      {
+        "name": "Intel(R) Iris(R) Xe Graphics",
+        "dedicated_vram_gb": 2.0
+      },
+      {
+        "name": "Intel(R) UHD Graphics 770",
+        "dedicated_vram_gb": 2.0
+      }
+    ],
+    "source": "windows_registry"
+  },
+  "comfyui": {
+    "online": false,
+    "url": "http://127.0.0.1:8188",
+    "system_stats": null
+  },
+  "tools": {
+    "python_version": "3.12.10",
+    "python_executable": "C:\\Users\\jerem\\vidéo ia\\.venv\\Scripts\\python.exe",
+    "ffmpeg": "ffmpeg version 9.0.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+    "node": "v22.12.0",
+    "npm": "C:\\Program Files\\nodejs\\npm.CMD",
+    "hyperframes": "C:\\Users\\jerem\\AppData\\Roaming\\npm\\hyperframes.CMD",
+    "packages": {
+      "opencv-python": null,
+      "numpy": "2.5.5",
+      "pillow": "13.0.0",
+      "onnxruntime": "1.32.0",
+      "playwright": "1.66.0",
+      "edge-tts": "7.4.2"
+    }
+  },
+  "runtime_policy": {
+    "max_dedicated_vram_gb": 9.98,
+    "max_working_ram_gb": 16.0,
+    "cpu_render_workers": 5,
+    "stop_comfyui_before_cpu_render": true,
+    "zero_paid_cloud_calls": true
+  }
+}

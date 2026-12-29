@@ -1,0 +1,22 @@
+{
+  "orientation": "profile_r",
+  "eye_roi_norm": [
+    0.52,
+    0.33,
+    0.78,
+    0.53
+  ],
+  "eye_count": 2,
+  "eye_centers_px": [
+    [
+      717.45,
+      442.18186274509804
+    ],
+    [
+      768.6456456456457,
+      519.5775775775776
+    ]
+  ],
+  "socket_pixels": 5287,
+  "max_gaze_shift_px": 3.5
+}
