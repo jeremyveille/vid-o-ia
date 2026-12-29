@@ -1,0 +1,907 @@
+{
+  "schema_version": "6.0",
+  "project": "L'Abeille Voyageuse",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "cadence_mode": "CFR_30_with_decoupled_On2s_On3s_acting",
+    "video_codec": "h264",
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "loudness_target_lufs": -16.0,
+    "true_peak_max_dbtp": -1.0,
+    "subtitles_burned_in": false
+  },
+  "canonical_source": "C:\\Users\\jerem\\Downloads\\l'Abeille Voyageuse....pdf",
+  "pilote_v6_integration": {
+    "policy": "ZERO_DUPLICATION",
+    "scene_05_source": "abeille-voyageuse/production/scenes/pilote_coquelicots_v6/handoff/sc_05_raw.mp4",
+    "scene_05_plans": ["01_depart", "02_decouverte", "03_emerveillement", "04_immersion"],
+    "scene_06_source": "abeille-voyageuse/production/scenes/pilote_coquelicots_v6/handoff/sc_06_raw.mp4",
+    "scene_06_plans": ["05_rencontre", "06_butinage", "07_contemplation"],
+    "timings_file": "abeille-voyageuse/production/scenes/pilote_coquelicots_v6/handoff/handoff_timings.json"
+  },
+  "scenes": [
+    {
+      "scene_id": "sc_01",
+      "scene_number": 1,
+      "title": "Ouverture, Prairie & Ruches de Lili",
+      "bd_pages": ["p.1", "p.2", "p.3"],
+      "target_duration_s": 34.0,
+      "source_mode": "v6_render",
+      "location": "Grande prairie sauvage et clairière des ruches en bois dans la lavande",
+      "time_of_day": "Aube dorée vers matin clair",
+      "lighting": "Rayons rasants dorés d'aube dissipant la brume bleutée, lumière fraîche et nacrée sur la rosée",
+      "palette_mood": ["#7EB8E2", "#F6C84C", "#6EA64B", "#DCEBF7"],
+      "camera_shots": [
+        {"shot": "01_titre_aube", "framing": "Grand plan d'ensemble panoramique 24mm", "movement": "Descente de grue lente sur la vallée aux ruches avec ouverture musicale", "duration_s": 12.0},
+        {"shot": "02_ruches_matin", "framing": "Plan moyen 35mm", "movement": "Travelling doux G->D entre les ruches en bois et la lavande", "duration_s": 11.0},
+        {"shot": "03_reve_lili", "framing": "Plan rapproché 50mm", "movement": "Léger push-in vers Lili observant l'horizon avec son amie abeille", "duration_s": 11.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front", "back"],
+      "lili_variants": ["fly", "default"],
+      "acting_beats": [
+        "Vol matinal joyeux au-dessus de la vallée avec boucle de présentation",
+        "Butinage léger près des ruches avec abeille amie (échelle 0.62)",
+        "Regard rêveur vers les collines lointaines (plan de dos puis retournement 3/4 enthousiaste)"
+      ],
+      "secondary_cast": [
+        {"id": "bee_friend", "asset": "assets/anime_2d/bee_friend_hd.png", "scale_vs_lili": 0.62},
+        {"id": "butterfly_orange", "asset": "assets/anime_2d/butterfly_orange_hd.png", "scale_vs_lili": 0.58}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_opening_dawn.png",
+        "ghibli_film/keyframes/ghibli_bg_01.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Dans une grande prairie baignée de lumière dorée, nichée parmi la lavande et les fleurs sauvages, vivait Lili, une petite abeille curieuse au cœur rempli de rêves.", "asset": "assets/audio/multivoice/ch_01_seg_01_narratrice.mp3", "v6_tts_id": "tts_s01_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "existing_or_upgrade"},
+        {"speaker": "Narratrice", "text": "Chaque matin, en regardant par-delà les collines, Lili rêvait de découvrir le vaste monde et toutes ses fleurs.", "asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/04_narratrice_conte_prairie_qwen3_vd.wav", "v6_tts_id": "tts_s01_narratrice_2", "engine": "Qwen3-TTS-1.7B-VD", "status": "validated_plus_line"}
+      ],
+      "audio_assets": {
+        "bgm": "abeille-voyageuse/ghibli_film/audio/ost/opening_final_48k.wav",
+        "ambience": ["assets/audio/sfx_breeze.mp3", "assets/audio/sfx_buzz.mp3"],
+        "foley": ["morning_birdsong", "soft_wing_flutter", "lavender_rustle"]
+      },
+      "continuity_notes": "Établit l'échelle de Lili (1.00), son chapeau de paille à fleur rose, sac à dos marron et sa direction d'exploration naturelle gauche->droite. Transition en fondu enchaîné doux vers l'intérieur de la maison-ruche (Scène 02)."
+    },
+    {
+      "scene_id": "sc_02",
+      "scene_number": 2,
+      "title": "Préparation & Porte « À l'aventure ! »",
+      "bd_pages": ["p.2", "p.4"],
+      "target_duration_s": 24.0,
+      "source_mode": "v6_render",
+      "location": "Intérieur boisé de la maison-ruche puis seuil de la porte en bois « À l'aventure ! »",
+      "time_of_day": "Matin ensoleillé (8h30)",
+      "lighting": "Rayons obliques chaleureux traversant la fenêtre cintrée sur le bois doré, poussières lumineuses",
+      "palette_mood": ["#DFB062", "#7B4E2D", "#F6C84C", "#FFE373"],
+      "camera_shots": [
+        {"shot": "01_atelier_sac", "framing": "Plan moyen intérieur 35mm", "movement": "Panoramique doux de la table (carte, miel, chapeau) vers Lili", "duration_s": 13.0},
+        {"shot": "02_seuil_aventure", "framing": "Plan large contre-plongée légère 28mm", "movement": "Lili franchit la porte fleurie et s'élance G->D", "duration_s": 11.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front", "three_quarter_back_r"],
+      "lili_variants": ["read_map", "default", "fly"],
+      "acting_beats": [
+        "Lili ajuste son chapeau de paille fleuri et boucle son sac à dos marron",
+        "Inspecte sa minuscule carte froissée et vérifie son petit pot de miel",
+        "Anticipation de décollage sur le seuil sous la pancarte « À l'aventure ! », puis impulsion joyeuse"
+      ],
+      "secondary_cast": [
+        {"id": "bee_friend", "asset": "assets/anime_2d/bee_friend_hd.png", "scale_vs_lili": 0.62}
+      ],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s04_atelier_depart.png",
+        "ghibli_film/keyframes/ghibli_bg_01.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Lili", "text": "Aujourd'hui, je pars à l'aventure !", "asset": null, "v6_tts_id": "tts_s02_lili_depart", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Avec son chapeau de paille fleuri, son petit sac à dos, sa carte froissée et un pot de miel doré, Lili franchit la porte du grand départ.", "asset": "assets/audio/multivoice/ch_02_seg_01_narratrice.mp3", "v6_tts_id": "tts_s02_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["assets/audio/sfx_breeze.mp3"],
+        "foley": ["parchment_crinkle", "leather_strap_clasp", "door_creak_soft", "takeoff_wing_flare"]
+      },
+      "continuity_notes": "Lili récupère officiellement ses 3 accessoires permanents/contextuels : chapeau fleuri, sac à dos cuir marron, carte froissée et pot de miel rangés dans le sac. Sortie cadre droite -> entrée cadre gauche Scène 03."
+    },
+    {
+      "scene_id": "sc_03",
+      "scene_number": 3,
+      "title": "Envol sur les Collines Dorées",
+      "bd_pages": ["p.4"],
+      "target_duration_s": 22.0,
+      "source_mode": "v6_render",
+      "location": "Collines dorées et rivière scintillante vues du ciel",
+      "time_of_day": "Milieu de matinée (10h00)",
+      "lighting": "Soleil clair haut dans le ciel azur, reflets cristallins sur la rivière sinueuse",
+      "palette_mood": ["#7EB8E2", "#6EA64B", "#F6C84C", "#FFE373"],
+      "camera_shots": [
+        {"shot": "01_vol_collines", "framing": "Grand plan d'ensemble 24mm", "movement": "Travelling latéral G->D multiplan 7 couches accompagnant l'arc de vol", "duration_s": 12.0},
+        {"shot": "02_riviere_reflets", "framing": "Plan moyen aérien 35mm plongée douce", "movement": "Lili rase la rivière scintillante en soulevant de petits tourbillons de vent", "duration_s": 10.0}
+      ],
+      "lili_orientations": ["profile_r", "three_quarter_r", "high_angle"],
+      "lili_variants": ["fly"],
+      "acting_beats": [
+        "Vol rapide en courbes sinusoïdales amples avec battements d'ailes à 6 phases",
+        "Virage incliné (bank_turn) au-dessus d'un méandre lumineux",
+        "Élan joyeux vers l'odeur d'un jardin caché"
+      ],
+      "secondary_cast": [
+        {"id": "oiseau_bleu", "asset": "production/scenes/new_plates/sprite_oiseau_bleu_closed.png", "scale_vs_lili": 0.90}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_02.png",
+        "ghibli_film/depth_maps/ghibli_bg_02_depth.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Elle traversa des collines dorées et survola des rivières brillantes où la lumière dansait sur l'eau.", "asset": null, "v6_tts_id": "tts_s03_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["assets/audio/sfx_breeze.mp3", "river_shimmer_loop"],
+        "foley": ["wing_flutter_cruise", "distant_birds"]
+      },
+      "continuity_notes": "Maintient la direction G->D vers l'aventure. Reflets d'eau animés par multiplane_v6.py. Transition fluide vers les jardins parfumés (Scène 04)."
+    },
+    {
+      "scene_id": "sc_04",
+      "scene_number": 4,
+      "title": "Jardins Parfumés & Ancienne Fontaine",
+      "bd_pages": ["p.4"],
+      "target_duration_s": 22.0,
+      "source_mode": "v6_render",
+      "location": "Jardins parfumés avec arches fleuries et ancienne fontaine en pierre moussue",
+      "time_of_day": "Fin de matinée (11h15)",
+      "lighting": "Lumière printanière filtrée à travers les feuillages, étincelles d'eau sur la pierre moussue",
+      "palette_mood": ["#6EA64B", "#7EB8E2", "#EA8CA8", "#DCEBF7"],
+      "camera_shots": [
+        {"shot": "01_arche_fontaine", "framing": "Plan d'ensemble 28mm", "movement": "Approche lente vers la fontaine moussue et ses arcs-en-ciel d'eau", "duration_s": 12.0},
+        {"shot": "02_jeu_papillon", "framing": "Plan rapproché 50mm", "movement": "Lili tournoie avec le papillon orange autour des fleurs de lavande", "duration_s": 10.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "three_quarter_l", "profile_r"],
+      "lili_variants": ["fly", "default"],
+      "acting_beats": [
+        "Lili freine près de l'eau claire et admire son reflet / les gouttelettes",
+        "Bavardage joueur silencieux avec le papillon orange",
+        "Hume le parfum porté par la brise venant de la droite -> cap vers les coquelicots"
+      ],
+      "secondary_cast": [
+        {"id": "butterfly_orange", "asset": "assets/anime_2d/butterfly_orange_hd.png", "scale_vs_lili": 0.58}
+      ],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s06_fontaine_jardin.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Puis elle découvrit des jardins parfumés, rafraîchis par le chant cristallin d'une ancienne fontaine.", "asset": null, "v6_tts_id": "tts_s04_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Oh, quelle fraîcheur ! Et ce parfum là-bas... qu'est-ce que cela peut bien être ?", "asset": null, "v6_tts_id": "tts_s04_lili_curiosite", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["fountain_water_trickle", "assets/audio/sfx_breeze.mp3"],
+        "foley": ["wing_hover_soft", "water_splash_tiny"]
+      },
+      "continuity_notes": "Prépare l'émerveillement de la Scène 05 : Lili part vers la crête droite en suivant le parfum des coquelicots. Coupure propre sans fondu noir vers sc_05_raw.mp4."
+    },
+    {
+      "scene_id": "sc_05",
+      "scene_number": 5,
+      "title": "Découverte & Immersion Coquelicots (Pilote V6 P1–P4)",
+      "bd_pages": ["p.5"],
+      "target_duration_s": 18.0,
+      "source_mode": "pilote_v6_handoff",
+      "pilote_handoff": {
+        "video_file": "production/scenes/pilote_coquelicots_v6/handoff/sc_05_raw.mp4",
+        "plans": ["01_depart", "02_decouverte", "03_emerveillement", "04_immersion"],
+        "zero_duplication": true
+      },
+      "location": "Crête dorée ouvrant sur l'immense champ de coquelicots rouges",
+      "time_of_day": "Midi lumineux (12h30)",
+      "lighting": "Soleil zénithal doux traversant les pétales rouges translucides en contre-jour chaud",
+      "palette_mood": ["#D93B30", "#F6C84C", "#6EA64B", "#7EB8E2"],
+      "camera_shots": [
+        {"shot": "01_depart", "framing": "Plan large 28mm", "movement": "Travelling latéral G->D + push-in 1.03->1.07", "duration_s": 4.0},
+        {"shot": "02_decouverte", "framing": "Grand plan d'ensemble plongée 24mm", "movement": "Descente de grue + fondu enchaîné soyeux vers la mer rouge", "duration_s": 5.0},
+        {"shot": "03_emerveillement", "framing": "Gros plan macro 85mm bokeh", "movement": "Push-in intime sur le visage émerveillé de Lili", "duration_s": 4.0},
+        {"shot": "04_immersion", "framing": "Contre-plongée ras des fleurs 35mm", "movement": "Slalom en S entre tiges articulées 7 couches", "duration_s": 5.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front", "low_angle"],
+      "lili_variants": ["fly", "pollen"],
+      "acting_beats": [
+        "Approche en vol au-dessus de la vallée dorée",
+        "Freinage devant la mer rouge magique de coquelicots ondulants",
+        "Réaction macro « Oh… ! » bouche bée, antennes dressées, clignement authentique",
+        "Immersion en courbe S entre les tiges hautes avec abeille amie et papillons"
+      ],
+      "secondary_cast": [
+        {"id": "bee_friend", "asset": "assets/anime_2d/bee_friend_hd.png", "scale_vs_lili": 0.62},
+        {"id": "butterfly_orange", "asset": "assets/anime_2d/butterfly_orange_hd.png", "scale_vs_lili": 0.58}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_02.png",
+        "ghibli_film/keyframes/ghibli_bg_03.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Lili", "text": "Oh… !", "asset": "production/scenes/pilote_coquelicots_v4/audio/lili_oh_gasp_qwen3_48k.wav", "v6_tts_id": "pilot_oh_gasp", "engine": "Qwen3-TTS-1.7B-VD", "status": "existing_validated"}
+      ],
+      "audio_assets": {
+        "bgm": "production/scenes/pilote_coquelicots_v6/handoff/stem_bgm_v6.wav",
+        "ambience": ["production/scenes/pilote_coquelicots_v6/handoff/stem_sfx_amb_v6.wav"],
+        "foley": ["celesta_sparkle", "petal_wind_sweep"]
+      },
+      "continuity_notes": "Intégration DIRECTE de Pilote V6 Plans 1–4 sans aucune duplication ailleurs dans le film. Raccord direct à la fin du plan 4 vers sc_06_raw.mp4 (Plan 5 rencontre)."
+    },
+    {
+      "scene_id": "sc_06",
+      "scene_number": 6,
+      "title": "Rencontre, Butinage & Envol Coquelicots (Pilote V6 P5–P7)",
+      "bd_pages": ["p.6"],
+      "target_duration_s": 17.0,
+      "source_mode": "pilote_v6_handoff",
+      "pilote_handoff": {
+        "video_file": "production/scenes/pilote_coquelicots_v6/handoff/sc_06_raw.mp4",
+        "plans": ["05_rencontre", "06_butinage", "07_contemplation"],
+        "zero_duplication": true
+      },
+      "location": "Cœur du champ de coquelicots géants face à l'horizon doré",
+      "time_of_day": "Après-midi doré (14h00)",
+      "lighting": "Lumière chaude caressant les corolles écarlates, pluie de pollen scintillant",
+      "palette_mood": ["#D93B30", "#FFE373", "#F6C84C", "#F29F58"],
+      "camera_shots": [
+        {"shot": "05_rencontre", "framing": "Plan moyen rapproché 50mm", "movement": "Caméra posée et stable face au dialogue Lili <-> coquelicots", "duration_s": 7.0},
+        {"shot": "06_butinage", "framing": "Plan rapproché plongée 50mm", "movement": "Léger push-in pendant l'atterrissage, flexion du pétale et récolte du pollen", "duration_s": 6.0},
+        {"shot": "07_contemplation", "framing": "Plan large horizon 28mm", "movement": "Pull-back contemplatif laissant respirer la prairie après l'envol", "duration_s": 4.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "profile_r", "three_quarter_back_r"],
+      "lili_variants": ["pollen", "landing_prep", "forage_reach", "fly"],
+      "acting_beats": [
+        "Dialogue complice avec les coquelicots rieurs (« Oh... vous êtes encore plus beaux que dans mes rêves ! »)",
+        "Séquence validée au Test 5s : freinage, préparation des pattes, pose avec flexion élastique du pétale, récolte physique de pollen dans le panier, redressement satisfait",
+        "Envol serein vers la suite de la prairie ; le champ respire 1 s"
+      ],
+      "secondary_cast": [
+        {"id": "poppies_chorus", "asset": "assets/anime_2d/bg_03_poppies_talk.png", "scale_vs_lili": 2.1}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_03.png",
+        "ghibli_film/keyframes/ghibli_bg_03_open.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Lili", "text": "Oh... vous êtes encore plus beaux que dans mes rêves !", "asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/02_lili_coquelicots_emerveillement_qwen3_vd.wav", "v6_tts_id": "pilot_lili_poppies", "engine": "Qwen3-TTS-1.7B-VD", "status": "existing_validated"},
+        {"speaker": "Coquelicots", "text": "Bienvenue dans notre champ doré, petite abeille !", "asset": "production/scenes/pilote_coquelicots_v4/audio/fleurs_bienvenue_48k.wav", "v6_tts_id": "pilot_fleurs_bienvenue", "engine": "ChatterBox-23L-v3", "status": "existing_validated"}
+      ],
+      "audio_assets": {
+        "bgm": "production/scenes/pilote_coquelicots_v6/handoff/stem_bgm_v6.wav",
+        "ambience": ["production/scenes/pilote_coquelicots_v6/handoff/stem_sfx_amb_v6.wav"],
+        "foley": ["petal_flex_soft", "pollen_scoop_chime", "panier_fill_rustle"]
+      },
+      "continuity_notes": "Intégration DIRECTE de Pilote V6 Plans 5–7 sans fondu noir final bloquant (`sc_06_raw.mp4`). Le panier de pollen de Lili est désormais visiblement rempli d'or pour les scènes suivantes."
+    },
+    {
+      "scene_id": "sc_07",
+      "scene_number": 7,
+      "title": "Les Tulipes Ballerines Rigolotes",
+      "bd_pages": ["p.7"],
+      "target_duration_s": 28.0,
+      "source_mode": "v6_render",
+      "location": "Sentier fleuri bordé de grandes tulipes multicolores dansantes",
+      "time_of_day": "Début d'après-midi (14h45)",
+      "lighting": "Soleil joyeux, couleurs vives aquarellées (rose, jaune, rouge, violet), ombre douce des tiges",
+      "palette_mood": ["#EA8CA8", "#F6C84C", "#D93B30", "#6EA64B"],
+      "camera_shots": [
+        {"shot": "01_rencontre_tulipes", "framing": "Plan moyen 35mm", "movement": "Léger balancement caméra suivant la danse des tulipes", "duration_s": 14.0},
+        {"shot": "02_fou_rire_lili", "framing": "Plan rapproché 50mm", "movement": "Lili éclate de rire en se tenant les côtes avec rebonds comiques On 2s", "duration_s": 14.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front"],
+      "lili_variants": ["laugh", "default"],
+      "acting_beats": [
+        "Les trois tulipes multicolores se penchent en rythme de danseuse classique",
+        "Jeu de bouche synchronisé sur les blagues des tulipes",
+        "Lili bascule en arrière en riant (« Ahahah ! Quelle histoire drôlissime ! »), antennes vibrant de joie"
+      ],
+      "secondary_cast": [
+        {"id": "tulipes", "asset": "production/scenes/new_plates/sprite_tulipes_closed.png", "scale_vs_lili": 1.8}
+      ],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s10_tulipes_ballerines.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Plus loin, elle rencontra des tulipes multicolores qui racontaient des histoires rigolotes.", "asset": null, "v6_tts_id": "tts_s07_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Tulipe 1", "text": "Il était une fois une tulipe qui voulait devenir ballerine...", "asset": null, "v6_tts_id": "tts_s07_tulipe_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Tulipe 2", "text": "Et elle dansait même sous la pluie ! Hihi !", "asset": null, "v6_tts_id": "tts_s07_tulipe_2", "engine": "ChatterBox-23L-v3", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Ahahah ! Quelle histoire drôlissime !", "asset": null, "v6_tts_id": "tts_s07_lili_rire", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["assets/audio/sfx_breeze.mp3"],
+        "foley": ["playful_pizzicato_accent", "petal_sway_dance"]
+      },
+      "continuity_notes": "Premier sommet comique du film : contraste net avec la solennité des coquelicots. Sortie vers la droite vers les marguerites voisines."
+    },
+    {
+      "scene_id": "sc_08",
+      "scene_number": 8,
+      "title": "Les Marguerites Timides",
+      "bd_pages": ["p.7"],
+      "target_duration_s": 24.0,
+      "source_mode": "v6_render",
+      "location": "Clairière claire peuplée de marguerites blanches et rosées",
+      "time_of_day": "Après-midi lumineux (15h15)",
+      "lighting": "Lumière douce et tendre, halo pastel léger autour des pétales blancs",
+      "palette_mood": ["#F4E9CF", "#EA8CA8", "#6EA64B", "#7EB8E2"],
+      "camera_shots": [
+        {"shot": "01_compliment_lili", "framing": "Plan moyen rapproché 50mm", "movement": "Lili s'incline avec bienveillance devant les marguerites intimidées", "duration_s": 12.0},
+        {"shot": "02_rougissement", "framing": "Plan rapproché 65mm", "movement": "Les marguerites rougissent doucement et sourient timidement", "duration_s": 12.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front"],
+      "lili_variants": ["default", "pollen"],
+      "acting_beats": [
+        "Lili joint gentiment ses petites pattes devant son cœur en complimentant les marguerites",
+        "Les marguerites oscillent timidement et rougissent de bonheur"
+      ],
+      "secondary_cast": [
+        {"id": "marguerites", "asset": "production/scenes/new_plates/sprite_marguerites_closed.png", "scale_vs_lili": 1.7}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_04.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Puis des marguerites timides qui aimaient les compliments.", "asset": null, "v6_tts_id": "tts_s08_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Vous êtes toutes magnifiques !", "asset": null, "v6_tts_id": "tts_s08_lili_compliment", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Marguerite 1", "text": "Oh... merci ! Tu es si gentille...", "asset": null, "v6_tts_id": "tts_s08_marguerite_timide", "engine": "ChatterBox-23L-v3", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Lili se fait des amies partout où elle passe.", "asset": null, "v6_tts_id": "tts_s08_narratrice_2", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["assets/audio/sfx_breeze.mp3"],
+        "foley": ["gentle_harp_gliss", "soft_blush_chime"]
+      },
+      "continuity_notes": "Pose la gentillesse naturelle de Lili avant qu'elle ne retrouve des marguerites fatiguées plus tard en Scène 14."
+    },
+    {
+      "scene_id": "sc_09",
+      "scene_number": 9,
+      "title": "Les Roses Confiture",
+      "bd_pages": ["p.8"],
+      "target_duration_s": 22.0,
+      "source_mode": "v6_render",
+      "location": "Roseraie veloutée perlée de rosée avec pot « Confiture de roses »",
+      "time_of_day": "Après-midi chaud (15h45)",
+      "lighting": "Soleil caressant les pétales roses et carmin, reflets ambrés sur le bocal en verre",
+      "palette_mood": ["#EA8CA8", "#C95D63", "#F6C84C", "#6EA64B"],
+      "camera_shots": [
+        {"shot": "01_roseraie_pot", "framing": "Plan moyen 35mm", "movement": "Travelling lent passant près du pot Confiture de roses vers les grandes roses", "duration_s": 11.0},
+        {"shot": "02_parfum_roses", "framing": "Plan rapproché 50mm", "movement": "Lili ferme les yeux avec délice en respirant le parfum sucré", "duration_s": 11.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "profile_r"],
+      "lili_variants": ["default", "pollen"],
+      "acting_beats": [
+        "Lili s'approche d'une rose perlée de rosée en penchant la tête avec gourmandise",
+        "Inspire profondément (thorax qui se gonfle, yeux heureux fermés, petit battement d'ailes ravi)"
+      ],
+      "secondary_cast": [
+        {"id": "roses", "asset": "production/scenes/new_plates/sprite_roses_closed.png", "scale_vs_lili": 1.9}
+      ],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s12_roses_confiture.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Des roses élégantes qui sentaient la confiture sucrée.", "asset": null, "v6_tts_id": "tts_s09_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Wouah ! Vous sentez si bon ! Comme de la confiture ! Un parfum si doux, si sucré... j'adore !", "asset": null, "v6_tts_id": "tts_s09_lili_roses", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["assets/audio/sfx_breeze.mp3"],
+        "foley": ["gentle_inhale_sfx", "glass_jar_shimmer"]
+      },
+      "continuity_notes": "Transitions douces vers le géant majestueux de la même page 8 : le Vieux Tournesol."
+    },
+    {
+      "scene_id": "sc_10",
+      "scene_number": 10,
+      "title": "La Sagesse du Vieux Tournesol",
+      "bd_pages": ["p.8"],
+      "target_duration_s": 32.0,
+      "source_mode": "v6_render",
+      "location": "Clairière dorée face au Vieux Tournesol géant à lunettes et moustache blanche",
+      "time_of_day": "Fin d'après-midi dorée (16h30)",
+      "lighting": "Rayons solaires obliques majestueux auréolant la couronne jaune du Vieux Tournesol",
+      "palette_mood": ["#F6C84C", "#FFE373", "#7B4E2D", "#4A7C3A"],
+      "camera_shots": [
+        {"shot": "01_rencontre_tournesol", "framing": "Plan moyen contre-plongée 35mm", "movement": "Lili lève la tête avec respect vers le grand tournesol", "duration_s": 10.0},
+        {"shot": "02_lecon_soleil", "framing": "Plan rapproché alterné 50mm", "movement": "Le Vieux Tournesol parle avec chaleur et lève sa feuille-main", "duration_s": 22.0}
+      ],
+      "lili_orientations": ["low_angle", "three_quarter_r"],
+      "lili_variants": ["default"],
+      "acting_beats": [
+        "Lili écoute attentivement en contre-plongée (orientation low_angle), antennes inclinées vers l'orateur",
+        "Hochements de tête compréhensifs (On 2s) tandis que le Vieux Tournesol sourit et explique les secrets du soleil"
+      ],
+      "secondary_cast": [
+        {"id": "vieux_tournesol", "asset": "assets/anime_2d/bg_05_tournesol_talk.png", "scale_vs_lili": 4.5}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_05.png",
+        "ghibli_film/keyframes/ghibli_bg_05_open.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Et même un vieux tournesol géant qui connaissait tous les secrets du soleil.", "asset": null, "v6_tts_id": "tts_s10_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Vieux Tournesol", "text": "Bienvenue, petite abeille ! Tu veux connaître les secrets du soleil ?", "asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/03_vieux_tournesol_sagesse_qwen3_vd.wav", "v6_tts_id": "tts_s10_tournesol_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "validated_or_extended"},
+        {"speaker": "Vieux Tournesol", "text": "Le soleil donne la vie, la chaleur, la lumière... Il réveille chaque fleur et chaque cœur. Regarde bien chaque matin, et tu comprendras ses petits miracles.", "asset": null, "v6_tts_id": "tts_s10_tournesol_2", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["assets/audio/sfx_breeze.mp3"],
+        "foley": ["warm_cello_swell", "wise_chime"]
+      },
+      "continuity_notes": "Ancrage philosophique du film : explique pourquoi le pollen + le soleil réveilleront les fleurs fatiguées aux Scènes 13–14."
+    },
+    {
+      "scene_id": "sc_11",
+      "scene_number": 11,
+      "title": "Belles Découvertes : Cascade & Carte",
+      "bd_pages": ["p.8"],
+      "target_duration_s": 22.0,
+      "source_mode": "v6_render",
+      "location": "Clairière secrète avec grande cascade argentée et arc-en-ciel de brume",
+      "time_of_day": "Après-midi lumineux",
+      "lighting": "Brume irisée scintillant devant la cascade fraîche sous le couvert forestier",
+      "palette_mood": ["#7EB8E2", "#DCEBF7", "#4A7C3A", "#F6C84C"],
+      "camera_shots": [
+        {"shot": "01_vol_bouquet", "framing": "Plan moyen 35mm", "movement": "Lili survole le sous-bois fleuri en consultant sa carte froissée", "duration_s": 10.0},
+        {"shot": "02_cascade_carte", "framing": "Plan large 28mm", "movement": "Travelling vertical doux révélant la cascade argentée derrière Lili", "duration_s": 12.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "profile_l", "back"],
+      "lili_variants": ["read_map", "fly"],
+      "acting_beats": [
+        "Lili tient sa petite carte froissée des deux pattes en vol stationnaire",
+        "Compare le dessin de la cascade sur sa carte avec la vraie cascade scintillante"
+      ],
+      "secondary_cast": [],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s14a_cascade_carte.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Chaque jour apportait une nouvelle aventure... et de belles découvertes.", "asset": null, "v6_tts_id": "tts_s11_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Regardons ma carte... Oh ! Une cascade secrète !", "asset": null, "v6_tts_id": "tts_s11_lili_carte", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["waterfall_mist_ambience", "assets/audio/sfx_breeze.mp3"],
+        "foley": ["map_rustle", "water_sparkle"]
+      },
+      "continuity_notes": "Pose la carte comme fil rouge visuel avant la Scène 12 (pique-nique) et la Scène 18 (nuit étoilée)."
+    },
+    {
+      "scene_id": "sc_12",
+      "scene_number": 12,
+      "title": "Nouveaux Amis & Pique-Nique",
+      "bd_pages": ["p.2", "p.8"],
+      "target_duration_s": 26.0,
+      "source_mode": "v6_render",
+      "location": "Prairie ensoleillée avec nappe à carreaux rouges, théière, pâtisseries et pot de miel",
+      "time_of_day": "Goûter doré (17h00)",
+      "lighting": "Lumière d'or chaleureuse et conviviale, ombre douce sous les fleurs",
+      "palette_mood": ["#D93B30", "#F6C84C", "#F4E9CF", "#6EA64B"],
+      "camera_shots": [
+        {"shot": "01_amis_prairie", "framing": "Plan moyen 35mm", "movement": "Arrivée du lapin blanc, de l'oiseau bleu, du poussin et de la coccinelle", "duration_s": 12.0},
+        {"shot": "02_piquenique_the", "framing": "Plan d'ensemble convivial 40mm", "movement": "Lili partage le thé et le miel autour de la nappe à carreaux", "duration_s": 14.0}
+      ],
+      "lili_orientations": ["front", "three_quarter_r"],
+      "lili_variants": ["default", "laugh"],
+      "acting_beats": [
+        "Lili salue joyeusement ses nouveaux amis (lapin, oiseau bleu, poussin, coccinelle)",
+        "Rires partagés autour de la tasse de thé et du pot de miel"
+      ],
+      "secondary_cast": [
+        {"id": "lapin", "asset": "production/scenes/new_plates/sprite_lapin_closed.png", "scale_vs_lili": 1.5},
+        {"id": "oiseau_bleu", "asset": "production/scenes/new_plates/sprite_oiseau_bleu_closed.png", "scale_vs_lili": 0.9},
+        {"id": "poussin", "asset": "production/scenes/new_plates/sprite_poussin_closed.png", "scale_vs_lili": 0.75},
+        {"id": "coccinelle", "asset": "production/scenes/new_plates/sprite_coccinelle.png", "scale_vs_lili": 0.3}
+      ],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s14b_piquenique_amis.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "De nouveaux amis... et des moments de bonheur ! Avec son cœur curieux et son âme joyeuse, Lili l'abeille voyageuse continue d'explorer le monde des fleurs.", "asset": null, "v6_tts_id": "tts_s12_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Je rencontre de nouveaux amis ! Chaque voyage remplit mon cœur de bonheur !", "asset": null, "v6_tts_id": "tts_s12_lili_amis", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["meadow_birds_happy", "assets/audio/sfx_breeze.mp3"],
+        "foley": ["teacup_clink", "giggle_friends"]
+      },
+      "continuity_notes": "Unifie les scènes amicales des pages 2 et 8 en une rencontre chaleureuse mémorable. Lili repart ensuite avec son panier de pollen doré vers la prairie au bord du ruisseau."
+    },
+    {
+      "scene_id": "sc_13",
+      "scene_number": 13,
+      "title": "La Fleur Rose Fatiguée",
+      "bd_pages": ["p.9"],
+      "target_duration_s": 26.0,
+      "source_mode": "v6_render",
+      "location": "Bord de ruisseau calme avec grande fleur rose fanée aux pétales retombants",
+      "time_of_day": "Fin d'après-midi douce",
+      "lighting": "Lumière plus feutrée au début puis éclat doré magique lors du saupoudrage du pollen",
+      "palette_mood": ["#EA8CA8", "#FFE373", "#6EA64B", "#7EB8E2"],
+      "camera_shots": [
+        {"shot": "01_fleur_fatiguee", "framing": "Plan moyen 40mm", "movement": "Lili découvre la fleur rose affaissée et s'approche avec compassion", "duration_s": 12.0},
+        {"shot": "02_pollen_magique", "framing": "Plan rapproché 50mm", "movement": "Lili penche son panier et verse un flot d'or scintillant ; la fleur se redresse", "duration_s": 14.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "profile_r"],
+      "lili_variants": ["pollen", "forage_reach"],
+      "acting_beats": [
+        "Expression d'inquiétude et de tendresse (concern -> compassion) en découvrant la fleur fanée",
+        "Geste généreux du bras puisant et versant du pollen brillant du panier vers la fleur rose",
+        "Épanouissement de la fleur rose (`bg_s15_fleur_rose_fatiguee` -> `bg_s15_fleur_rose_eveillee` + sprite réveillé)"
+      ],
+      "secondary_cast": [
+        {"id": "fleur_rose", "asset": "production/scenes/new_plates/sprite_fleur_rose_closed.png", "scale_vs_lili": 1.8}
+      ],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s15_fleur_rose_fatiguee.png",
+        "production/scenes/new_plates/bg_s15_fleur_rose_eveillee.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Parfois, Lili aidait les fleurs fatiguées à retrouver leur pollen.", "asset": null, "v6_tts_id": "tts_s13_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Fleur rose", "text": "Je suis si fatiguée... Je n'ai plus de pollen...", "asset": null, "v6_tts_id": "tts_s13_fleur_fatiguee", "engine": "ChatterBox-23L-v3", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Ne t'inquiète pas, je vais t'aider !", "asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/01_lili_pollen_magique_qwen3_vd.wav", "v6_tts_id": "tts_s13_lili_aide", "engine": "Qwen3-TTS-1.7B-VD", "status": "validated_existing"},
+        {"speaker": "Fleur rose", "text": "Merci Lili ! Tu es si gentille !", "asset": null, "v6_tts_id": "tts_s13_fleur_merci", "engine": "ChatterBox-23L-v3", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["brook_gentle_loop", "assets/audio/sfx_breeze.mp3"],
+        "foley": ["magic_pollen_chime", "petal_lift_whoosh"]
+      },
+      "continuity_notes": "Comble l'absence historique de la fleur rose sur la page 9. Enchaînement direct le long du même ruisseau vers les marguerites fatiguées (Scène 14)."
+    },
+    {
+      "scene_id": "sc_14",
+      "scene_number": 14,
+      "title": "Le Réveil des Marguerites",
+      "bd_pages": ["p.9"],
+      "target_duration_s": 24.0,
+      "source_mode": "v6_render",
+      "location": "Prairie en bord de ruisseau avec marguerite blanche fanée et fleur rose rayonnante",
+      "time_of_day": "Fin d'après-midi lumineuse",
+      "lighting": "Pluie d'or chaleureuse réveillant la prairie et le ruisseau scintillant",
+      "palette_mood": ["#F4E9CF", "#FFE373", "#EA8CA8", "#6EA64B"],
+      "camera_shots": [
+        {"shot": "01_marguerite_fanee", "framing": "Plan moyen 40mm", "movement": "Lili saupoudre la marguerite blanche épuisée de pollen doré", "duration_s": 11.0},
+        {"shot": "02_prairie_rayonnante", "framing": "Plan d'ensemble 35mm", "movement": "Les fleurs resplendissantes remercient Lili en vol stationnaire joyeux", "duration_s": 13.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front"],
+      "lili_variants": ["pollen", "fly"],
+      "acting_beats": [
+        "Lili saupoudre la marguerite blanche qui se redresse avec énergie",
+        "Vol joyeux au-dessus des deux amies épanouies, sourire radieux"
+      ],
+      "secondary_cast": [
+        {"id": "marguerites_tired", "asset": "assets/pilot_ch06/shot3_flowers_tired.png", "scale_vs_lili": 1.8},
+        {"id": "marguerites_awake", "asset": "assets/pilot_ch06/shot3_flowers_awake.png", "scale_vs_lili": 1.8}
+      ],
+      "background_layers": [
+        "assets/pilot_ch06/shot1_meadow_tired.png",
+        "assets/pilot_ch06/shot4_bg_clean.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Marguerite", "text": "Je n'ai plus de forces...", "asset": null, "v6_tts_id": "tts_s14_marg_fanee", "engine": "ChatterBox-23L-v3", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Un peu de pollen magique et hop ! Tu vas revivre ! Voilà ! Tout le monde est plein d'énergie !", "asset": "assets/audio/multivoice/ch_06_seg_02_lili.mp3", "v6_tts_id": "tts_s14_lili_pollen", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Fleurs", "text": "Quelle énergie ! Merci Lili, petite abeille au grand cœur !", "asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/05_fleurs_merci_chatterbox23l_v3.wav", "v6_tts_id": "tts_s14_fleurs_merci", "engine": "ChatterBox-23L-v3", "status": "validated_existing"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["brook_gentle_loop", "assets/audio/sfx_breeze.mp3"],
+        "foley": ["pollen_shower_sparkles", "joyful_harp_arpeggio"]
+      },
+      "continuity_notes": "Utilise le rig V6 complet sur `shot4_bg_clean.png` et `shot3_flowers_*` pour une cohérence parfaite avec la Scène 13."
+    },
+    {
+      "scene_id": "sc_15",
+      "scene_number": 15,
+      "title": "Le Papillon Violet Perdu",
+      "bd_pages": ["p.10"],
+      "target_duration_s": 28.0,
+      "source_mode": "v6_render",
+      "location": "Sentier fleuri menant à la prairie des papillons",
+      "time_of_day": "Pré-coucher de soleil (18h15)",
+      "lighting": "Lumière ambrée douce de fin d'après-midi, reflets dorés dans les yeux",
+      "palette_mood": ["#9B72CF", "#F6C84C", "#EA8CA8", "#F29F58"],
+      "camera_shots": [
+        {"shot": "01_papillon_larmes", "framing": "Plan moyen 40mm", "movement": "Lili console le petit papillon violet en pleurs", "duration_s": 10.0},
+        {"shot": "02_fleur_guide", "framing": "Plan d'ensemble travelling G->D 35mm", "movement": "Lili vole devant en tenant une fleur blanche pour le guider", "duration_s": 9.0},
+        {"shot": "03_retrouvailles", "framing": "Plan large 28mm", "movement": "Ouverture sur la vallée des papillons multicolores", "duration_s": 9.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "profile_r", "three_quarter_l"],
+      "lili_variants": ["default", "fly"],
+      "acting_beats": [
+        "Expression de compassion douce, main tendue vers le papillon violet en larmes",
+        "Vol guide en tenant une fleur-balise blanche, regards fréquents en arrière pour rassurer le papillon",
+        "Joie partagée lors des retrouvailles avec les autres papillons"
+      ],
+      "secondary_cast": [
+        {"id": "butterfly_purple", "asset": "assets/anime_2d/butterfly_purple_hd_talk.png", "scale_vs_lili": 0.78},
+        {"id": "butterfly_orange", "asset": "assets/anime_2d/butterfly_orange_hd.png", "scale_vs_lili": 0.58}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_07.png",
+        "ghibli_film/keyframes/ghibli_bg_01.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Parfois, elle guidait des papillons perdus.", "asset": null, "v6_tts_id": "tts_s15_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Papillon violet", "text": "Je suis perdu... Je ne retrouve plus ma prairie...", "asset": "assets/audio/multivoice/ch_07_seg_03_papillon.mp3", "v6_tts_id": "tts_s15_papillon_perdu", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Ne t'inquiète pas, je connais le chemin ! Suis-moi ! On y est presque ! Tu vois ! Ta prairie est là-bas !", "asset": null, "v6_tts_id": "tts_s15_lili_guide", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Papillon violet", "text": "Merci Lili ! Tu es la meilleure !", "asset": null, "v6_tts_id": "tts_s15_papillon_merci", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["assets/audio/sfx_breeze.mp3"],
+        "foley": ["gentle_butterfly_flutter", "warm_reunion_chime"]
+      },
+      "continuity_notes": "Séparé proprement du coucher de soleil (Scène 16) afin que l'émotion des retrouvailles respire avant la contemplation du soir."
+    },
+    {
+      "scene_id": "sc_16",
+      "scene_number": 16,
+      "title": "Coucher de Soleil & Goutte de Miel",
+      "bd_pages": ["p.10"],
+      "target_duration_s": 24.0,
+      "source_mode": "v6_render",
+      "location": "Grand pétale rose velouté au sommet d'une colline dominant la rivière dorée",
+      "time_of_day": "Coucher de soleil (19h30)",
+      "lighting": "Ciel ambre, corail et lilas embrasant l'horizon, halo doré sur le pot de miel",
+      "palette_mood": ["#F29F58", "#C95D63", "#EA8CA8", "#FFD066"],
+      "camera_shots": [
+        {"shot": "01_dos_horizon", "framing": "Plan moyen par-dessus l'épaule 40mm", "movement": "Lili assise de dos sur le grand pétale rose face au soleil couchant", "duration_s": 8.0},
+        {"shot": "02_goutte_miel", "framing": "Plan rapproché 50mm", "movement": "Lili tient son petit pot de miel doré et savoure une goutte avec délice", "duration_s": 8.0},
+        {"shot": "03_brise_soir", "framing": "Gros plan serein 65mm", "movement": "Lili ferme doucement les yeux en respirant la brise du soir", "duration_s": 8.0}
+      ],
+      "lili_orientations": ["back", "three_quarter_r", "front"],
+      "lili_variants": ["default", "sleep"],
+      "acting_beats": [
+        "Orientation canonique DOS (`back`, `eyes_visible: false`) assise paisiblement sur le pétale face au soleil couchant",
+        "Transition en 3/4 tenant le petit pot de miel ambré",
+        "Yeux doucement fermés de plénitude (`sleep`/sérénité) au vent du soir"
+      ],
+      "secondary_cast": [],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s18_coucher_soleil_petale.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Et certains soirs, elle observait le coucher du soleil...", "asset": null, "v6_tts_id": "tts_s16_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Mmm... qu'elle est douce, cette goutte de miel...", "asset": null, "v6_tts_id": "tts_s16_lili_miel", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Elle respirait le parfum des fleurs, sentait la brise du soir, et son cœur se remplissait de bonheur. Demain, une autre aventure l'attend.", "asset": null, "v6_tts_id": "tts_s16_narratrice_2", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["evening_breeze_soft", "distant_crickets_subtle"],
+        "foley": ["honey_jar_open", "serene_sigh"]
+      },
+      "continuity_notes": "Premier grand moment de pose DE DOS sur pétale rose (fidèle à BD p. 10 case 4). Prépare la lumière crépusculaire dorée de la Scène 17."
+    },
+    {
+      "scene_id": "sc_17",
+      "scene_number": 17,
+      "title": "Le Secret des Coquelicots",
+      "bd_pages": ["p.11"],
+      "target_duration_s": 32.0,
+      "source_mode": "v6_render",
+      "location": "Champ de coquelicots au crépuscule puis arc-en-ciel doré",
+      "time_of_day": "Crépuscule doré & éclaircie arc-en-ciel (19h50)",
+      "lighting": "Soleil bas rougeoyant, rayons dorés, arc-en-ciel irisé puis lueur intime au creux des pétales",
+      "palette_mood": ["#D93B30", "#F29F58", "#FFE373", "#7EB8E2"],
+      "camera_shots": [
+        {"shot": "01_calin_coquelicot", "framing": "Plan moyen rapproché 50mm", "movement": "Lili enlace tendrement un grand coquelicot rouge (hug_poppy)", "duration_s": 9.0},
+        {"shot": "02_fragile_coccinelle", "framing": "Plan rapproché 65mm", "movement": "Coccinelle sur un coquelicot incliné dans le vent doux", "duration_s": 7.0},
+        {"shot": "03_arc_en_ciel_coeur", "framing": "Plan moyen dynamique 35mm", "movement": "Vol devant l'arc-en-ciel (« coloré ») puis blottie au cœur (« merveilleux »)", "duration_s": 8.0},
+        {"shot": "04_promesse_or", "framing": "Plan large horizon 28mm", "movement": "Lili s'élance avec un pétale en cœur et une traînée dorée", "duration_s": 8.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front", "three_quarter_l"],
+      "lili_variants": ["hug_poppy", "fly", "sleep"],
+      "acting_beats": [
+        "Câlin tendre contre les pétales rouges (`hug_poppy`, yeux fermés de tendresse)",
+        "Observation émue d'une coccinelle sur une tige fragile",
+        "Vol léger devant l'arc-en-ciel, puis moment blotti au creux d'un coquelicot, puis tenant un pétale en forme de cœur"
+      ],
+      "secondary_cast": [
+        {"id": "coccinelle", "asset": "production/scenes/new_plates/sprite_coccinelle.png", "scale_vs_lili": 0.3}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_08.png",
+        "ghibli_film/keyframes/ghibli_bg_03.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Lili", "text": "Il y a quelque chose de magique chez vous... Je crois que vous êtes mes fleurs préférées !", "asset": null, "v6_tts_id": "tts_s17_lili_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Ils lui rappelaient que le monde était fragile, coloré, et merveilleux. Chaque coquelicot est un petit cœur qui bat pour la beauté du monde.", "asset": null, "v6_tts_id": "tts_s17_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Lili l'abeille voyageuse garde dans son cœur la magie des coquelicots et la promesse de revenir.", "asset": null, "v6_tts_id": "tts_s17_narratrice_2", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["evening_breeze_soft"],
+        "foley": ["emotional_strings_swell", "celesta_heart_chime"]
+      },
+      "continuity_notes": "Sommet émotionnel de la deuxième moitié du film : relie les coquelicots du Pilote V6 à la promesse poétique de fin de journée."
+    },
+    {
+      "scene_id": "sc_18",
+      "scene_number": 18,
+      "title": "Nuit Étoilée, Lanterne & 3 Médaillons",
+      "bd_pages": ["p.12"],
+      "target_duration_s": 34.0,
+      "source_mode": "v6_render",
+      "location": "Rivière étoilée de nuit, ciel de pleine lune et nature morte aux trésors",
+      "time_of_day": "Nuit étoilée et pleine lune (22h00)",
+      "lighting": "Indigo velours nocturne, étoile filante argentée, halo chaud ambré de la lanterne",
+      "palette_mood": ["#1F2D59", "#FFD066", "#DCEBF7", "#DFB062"],
+      "camera_shots": [
+        {"shot": "01_vol_carte_crepuscule", "framing": "Plan large 28mm", "movement": "Lili regarde sa carte en volant sous les premières étoiles", "duration_s": 7.0},
+        {"shot": "02_dos_riviere_lune", "framing": "Plan moyen 40mm", "movement": "Assise de dos sur le pétale rose face à la rivière éclairée par la lune et une étoile filante", "duration_s": 9.0},
+        {"shot": "03_trois_medaillons", "framing": "Plan onirique 50mm", "movement": "Apparition successive des 3 médaillons lumineux (tournesols, muguet+papillon bleu, cerisiers+roses)", "duration_s": 9.0},
+        {"shot": "04_nature_morte_lanterne", "framing": "Plan rapproché puis large 35mm", "movement": "Nature morte (chapeau, carte, Miel de fleurs) suivie de l'envol à la lanterne dorée", "duration_s": 9.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "back", "front", "three_quarter_l"],
+      "lili_variants": ["read_map", "hold_lantern"],
+      "acting_beats": [
+        "Vol crépusculaire avec carte froissée",
+        "Contemplation silencieuse de dos sous la lune et l'étoile filante",
+        "Émerveillement devant les 3 médaillons de rêve lumineux",
+        "Balancement physique pendulaire de la lanterne dorée tenue en patte (`hold_lantern`)"
+      ],
+      "secondary_cast": [],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_09.png",
+        "production/scenes/new_plates/medallion_tournesols.png",
+        "production/scenes/new_plates/medallion_muguet_papillon.png",
+        "production/scenes/new_plates/medallion_cerisiers_roses.png",
+        "production/scenes/new_plates/still_p12_chapeau_carte_miel.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Lili", "text": "Le monde est immense... et chaque fleur possède une histoire.", "asset": null, "v6_tts_id": "tts_s18_lili_monde", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Demain, elle s'envolera vers de nouveaux champs, de nouveaux parfums, de nouvelles rencontres. Elle emportera toujours avec elle sa petite carte, son chapeau fleuri, un brin de courage, un cœur curieux et l'envie de découvrir la beauté du monde.", "asset": null, "v6_tts_id": "tts_s18_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Car pour Lili l'abeille voyageuse, chaque jour est le début d'un rêve.", "asset": null, "v6_tts_id": "tts_s18_narratrice_2", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["night_crickets_gentle", "night_brook_soft"],
+        "foley": ["lantern_swing_creak_tiny", "shooting_star_chime", "medallion_shimmer"]
+      },
+      "continuity_notes": "Respecte intégralement BD p. 12 : les 3 médaillons lumineux, la nature morte (chapeau + carte + pot Miel de fleurs), et la lanterne dorée oscillante."
+    },
+    {
+      "scene_id": "sc_19",
+      "scene_number": 19,
+      "title": "Les Aventures aux Quatre Saisons",
+      "bd_pages": ["p.13"],
+      "target_duration_s": 36.0,
+      "source_mode": "v6_render",
+      "location": "Montagne enneigée puis cycle des 4 saisons (printemps, été, automne, hiver) et retour aux coquelicots",
+      "time_of_day": "Cycle saisonnier complet du matin clair au crépuscule",
+      "lighting": "Pastel printemps -> Soleil turquoise été -> Or cuivré automne -> Bleu-or neigeux hiver -> Coucher rouge",
+      "palette_mood": ["#EA8CA8", "#7EB8E2", "#D97B38", "#DCEBF7"],
+      "camera_shots": [
+        {"shot": "01_printemps_ete", "framing": "Plans moyens enchaînés 35mm", "movement": "Cerisiers en fleurs au printemps puis plage estivale avec glace posée sur une fleur", "duration_s": 12.0},
+        {"shot": "02_automne_hiver", "framing": "Plans moyens 35mm", "movement": "Feuilles d'automne avec écureuil et champignons puis hiver enneigé avec bonnet bleu et bonhomme de neige", "duration_s": 14.0},
+        {"shot": "03_coquelicots_bzzz", "framing": "Plan large couchant 28mm", "movement": "Vent doux dans les coquelicots et dernier petit « Bzzz... » au crépuscule", "duration_s": 10.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front", "three_quarter_l"],
+      "lili_variants": ["fly", "default", "winter_bonnet"],
+      "acting_beats": [
+        "Vol vif sous les pétales de cerisiers printaniers",
+        "Dégustation joyeuse d'une glace posée sur une fleur rose face à la mer d'été",
+        "Exploration parmi les feuilles rousses et champignons avec l'écureuil d'automne",
+        "Changement vestimentaire canonique unique en hiver : bonnet bleu de laine et écharpe assortie (`winter_bonnet`, visage/yeux/rayures 100% verrouillés) près du bonhomme de neige",
+        "Retour au chapeau de paille fleuri au coucher de soleil dans les coquelicots (« Bzzz... »)"
+      ],
+      "secondary_cast": [
+        {"id": "ecureuil", "asset": "production/scenes/new_plates/sprite_ecureuil_closed.png", "scale_vs_lili": 1.4}
+      ],
+      "background_layers": [
+        "production/scenes/new_plates/bg_s21a_printemps_cerisiers.png",
+        "production/scenes/new_plates/bg_s21b_ete_plage_fleurs.png",
+        "production/scenes/new_plates/prop_p13_glace_fleur.png",
+        "production/scenes/new_plates/bg_s21c_automne_champignons.png",
+        "production/scenes/new_plates/prop_p13_ecureuil_champignons.png",
+        "production/scenes/new_plates/bg_s21d_hiver_neige_bonhomme.png",
+        "ghibli_film/keyframes/ghibli_bg_03.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Depuis ce jour, la petite abeille voyageuse continua de parcourir le monde, apportant joie, pollen et sourires partout où elle passait.", "asset": null, "v6_tts_id": "tts_s19_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Au printemps, en été, en automne, en hiver... Et quand le vent souffle doucement dans les champs de coquelicots, on peut parfois entendre le léger bourdonnement de Lili, l'abeille voyageuse.", "asset": null, "v6_tts_id": "tts_s19_narratrice_2", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "Bzzz...", "asset": null, "v6_tts_id": "tts_s19_lili_bzzz", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "assets/audio/bgm_meadow.mp3",
+        "ambience": ["ocean_waves_soft", "autumn_leaves_rustle", "winter_wind_soft"],
+        "foley": ["snow_sparkle", "assets/audio/sfx_buzz.mp3"]
+      },
+      "continuity_notes": "Scène entièrement nouvelle absente de V3. Respecte la règle stricte : le chapeau de paille n'est remplacé par le bonnet bleu en laine que pendant la séquence hiver (p. 13), puis restauré immédiatement pour le plan final dans les coquelicots."
+    },
+    {
+      "scene_id": "sc_20",
+      "scene_number": 20,
+      "title": "Épilogue & Morale Finale",
+      "bd_pages": ["p.14"],
+      "target_duration_s": 30.0,
+      "source_mode": "v6_render",
+      "location": "Vallée dorée au coucher de soleil entre coquelicots, marguerites et papillons",
+      "time_of_day": "Coucher de soleil apaisé (20h15)",
+      "lighting": "Or lumineux sur l'eau et les pétales, traînée dorée dessinant un cœur dans le ciel",
+      "palette_mood": ["#F6C84C", "#F29F58", "#D93B30", "#EA8CA8"],
+      "camera_shots": [
+        {"shot": "01_coeur_or", "framing": "Plan large 28mm", "movement": "Lili trace un cœur de pollen doré devant le soleil couchant", "duration_s": 14.0},
+        {"shot": "02_morale_adieu", "framing": "Plan moyen 45mm", "movement": "Lili s'adresse avec tendresse au spectateur et s'envole vers l'horizon", "duration_s": 16.0}
+      ],
+      "lili_orientations": ["three_quarter_r", "front", "back"],
+      "lili_variants": ["fly", "default"],
+      "acting_beats": [
+        "Vol gracieux en boucle dessinant un cœur lumineux dans le ciel doré (fidèle à BD p. 14)",
+        "Pose tendre face caméra, sourire radieux et salut de la petite patte (« À bientôt pour de nouvelles aventures ! »)"
+      ],
+      "secondary_cast": [
+        {"id": "butterfly_orange", "asset": "assets/anime_2d/butterfly_orange_hd.png", "scale_vs_lili": 0.58},
+        {"id": "butterfly_purple", "asset": "assets/anime_2d/butterfly_purple_hd_talk.png", "scale_vs_lili": 0.78}
+      ],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_10.png"
+      ],
+      "dialogue_lines": [
+        {"speaker": "Narratrice", "text": "Lili a parcouru des prairies, rencontré des fleurs merveilleuses, partagé des rires et du pollen doré. Elle a appris que la beauté du monde se cache dans chaque petite chose et dans chaque cœur qui aime.", "asset": null, "v6_tts_id": "tts_s20_narratrice_1", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Narratrice", "text": "Merci d'avoir suivi les aventures de Lili ! Continue de rêver, continue d'explorer, et garde ton cœur ouvert aux merveilles de la vie ! N'oublie jamais : sois curieux, sois gentil, et fais toujours fleurir la joie !", "asset": null, "v6_tts_id": "tts_s20_narratrice_2", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"},
+        {"speaker": "Lili", "text": "À bientôt pour de nouvelles aventures !", "asset": null, "v6_tts_id": "tts_s20_lili_au_revoir", "engine": "Qwen3-TTS-1.7B-VD", "status": "to_generate"}
+      ],
+      "audio_assets": {
+        "bgm": "abeille-voyageuse/ghibli_film/audio/ost/ending_final_48k.wav",
+        "ambience": ["evening_breeze_soft"],
+        "foley": ["golden_heart_sparkle", "warm_harp_finale"]
+      },
+      "continuity_notes": "Transition musicale douce en Fa majeur (84 BPM) vers le générique officiel."
+    },
+    {
+      "scene_id": "credits_final",
+      "scene_number": 21,
+      "title": "Générique Officiel Cinématographique",
+      "bd_pages": ["p.15"],
+      "target_duration_s": 28.0,
+      "source_mode": "v6_render",
+      "location": "Ciel crépusculaire étoilé puis parchemin crème officiel de la BD p. 15",
+      "time_of_day": "Nuit apaisée",
+      "lighting": "Douce lueur stellaire et lumière chaude sur l'illustration canonique p. 15",
+      "palette_mood": ["#1F2D59", "#F4E9CF", "#F6C84C", "#EA8CA8"],
+      "camera_shots": [
+        {"shot": "01_generique_defilement", "framing": "Cadre cinématographique 16:9", "movement": "Défilement typographique soyeux avec illustration canonique de Lili p. 15", "duration_s": 28.0}
+      ],
+      "lili_orientations": ["three_quarter_r"],
+      "lili_variants": ["default"],
+      "acting_beats": [
+        "Illustration canonique officielle de la BD p. 15 (Lili saluant avec chapeau fleuri, sac cuir, collerette, rayures, ailes translucides)",
+        "Animation subtile d'étoiles scintillantes et clignement doux sans aucune altération typographique"
+      ],
+      "secondary_cast": [],
+      "background_layers": [
+        "ghibli_film/keyframes/ghibli_bg_09.png",
+        "production/scenes/new_plates/still_p15_lili_generique.png"
+      ],
+      "verbatim_credits_p15": [
+        "... Texte intégral et inédit ...",
+        "Illustrations de Jérémy V.",
+        "Couverture de P. SWILLE.V",
+        "IA",
+        "Anjou Édition Pour Les Nuls",
+        "http://anjou-edition-pour-les-nuls.ags49.fr",
+        "Dépôt légal du : 6 juillet 2020",
+        "à : 92 INPI - Courbevoie - France",
+        "(Publication destinée à la jeunesse)."
+      ],
+      "dialogue_lines": [],
+      "audio_assets": {
+        "bgm": "abeille-voyageuse/ghibli_film/audio/ost/ending_final_48k.wav",
+        "ambience": [],
+        "foley": []
+      },
+      "continuity_notes": "Affiche mot pour mot les mentions légales et crédits officiels de la page 15 de la BD, plus les crédits du studio local (animation 2D V6 & voix locales). Fondu noir final propre après tenue musicale."
+    }
+  ]
+}

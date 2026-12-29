@@ -1,0 +1,178 @@
+[
+  {
+    "scene": 1,
+    "title": "Ouverture & monde",
+    "pdf_pages": "p.1",
+    "duration_target": "20s (50s OST)",
+    "ref_asset": "ghibli_film/keyframes/ghibli_opening_dawn.png",
+    "status": "VALIDÉ V3"
+  },
+  {
+    "scene": 2,
+    "title": "Réveil de la prairie",
+    "pdf_pages": "p.2-3",
+    "duration_target": "30s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_01.png",
+    "status": "ENRICHI V3"
+  },
+  {
+    "scene": 3,
+    "title": "Ruches & rêves",
+    "pdf_pages": "p.3",
+    "duration_target": "30s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_01.png",
+    "status": "À ÉTENDRE"
+  },
+  {
+    "scene": 4,
+    "title": "Préparation & carte",
+    "pdf_pages": "p.4",
+    "duration_target": "35s",
+    "ref_asset": "assets/actors/lili_pollen.png",
+    "status": "NOUVEAU DÉCOR"
+  },
+  {
+    "scene": 5,
+    "title": "Collines dorées",
+    "pdf_pages": "p.4",
+    "duration_target": "30s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_02.png",
+    "status": "ENRICHI V3"
+  },
+  {
+    "scene": 6,
+    "title": "Rivières & fontaine",
+    "pdf_pages": "p.4",
+    "duration_target": "30s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_02.png",
+    "status": "NOUVEAU DÉCOR"
+  },
+  {
+    "scene": 7,
+    "title": "Découverte coquelicots",
+    "pdf_pages": "p.5",
+    "duration_target": "40s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_03.png",
+    "status": "PILOTE 7 PLANS"
+  },
+  {
+    "scene": 8,
+    "title": "Rencontre coquelicots",
+    "pdf_pages": "p.6",
+    "duration_target": "35s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_03_open.png",
+    "status": "PILOTE 7 PLANS"
+  },
+  {
+    "scene": 9,
+    "title": "Butinage & pluie d'or",
+    "pdf_pages": "p.6",
+    "duration_target": "30s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_03.png",
+    "status": "À ÉTENDRE"
+  },
+  {
+    "scene": 10,
+    "title": "Tulipes ballerines",
+    "pdf_pages": "p.7",
+    "duration_target": "40s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_04.png",
+    "status": "NOUVEAU DÉCOR"
+  },
+  {
+    "scene": 11,
+    "title": "Marguerites timides",
+    "pdf_pages": "p.7",
+    "duration_target": "35s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_04.png",
+    "status": "À ÉTENDRE"
+  },
+  {
+    "scene": 12,
+    "title": "Roses confiture",
+    "pdf_pages": "p.8",
+    "duration_target": "30s",
+    "ref_asset": null,
+    "status": "À GÉNÉRER"
+  },
+  {
+    "scene": 13,
+    "title": "Vieux Tournesol",
+    "pdf_pages": "p.8",
+    "duration_target": "50s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_05.png",
+    "status": "VOIX QWEN3"
+  },
+  {
+    "scene": 14,
+    "title": "Amis & pique-nique",
+    "pdf_pages": "p.2,8",
+    "duration_target": "40s",
+    "ref_asset": null,
+    "status": "À GÉNÉRER"
+  },
+  {
+    "scene": 15,
+    "title": "Fleurs fatiguées (rose)",
+    "pdf_pages": "p.9",
+    "duration_target": "45s",
+    "ref_asset": "assets/pilot_ch06/shot1_meadow_tired.png",
+    "status": "À ÉTENDRE"
+  },
+  {
+    "scene": 16,
+    "title": "Réveil marguerites",
+    "pdf_pages": "p.9",
+    "duration_target": "35s",
+    "ref_asset": "assets/pilot_ch06/shot3_flowers_awake.png",
+    "status": "VALIDÉ V3"
+  },
+  {
+    "scene": 17,
+    "title": "Papillon perdu",
+    "pdf_pages": "p.10",
+    "duration_target": "45s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_07.png",
+    "status": "À SCINDER"
+  },
+  {
+    "scene": 18,
+    "title": "Coucher soleil & miel",
+    "pdf_pages": "p.10",
+    "duration_target": "40s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_07.png",
+    "status": "NOUVEAU PLAN"
+  },
+  {
+    "scene": 19,
+    "title": "Secret coquelicots",
+    "pdf_pages": "p.11",
+    "duration_target": "50s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_08.png",
+    "status": "ARC-EN-CIEL"
+  },
+  {
+    "scene": 20,
+    "title": "Nuit étoilée & rêves",
+    "pdf_pages": "p.12",
+    "duration_target": "40s",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_09.png",
+    "status": "3 MÉDAILLONS"
+  },
+  {
+    "scene": 21,
+    "title": "Quatre saisons",
+    "pdf_pages": "p.13",
+    "duration_target": "50s",
+    "ref_asset": null,
+    "status": "4 DÉCORS À GÉN."
+  },
+  {
+    "scene": 22,
+    "title": "Morale & générique",
+    "pdf_pages": "p.14-15",
+    "duration_target": "40s (50s OST)",
+    "ref_asset": "ghibli_film/keyframes/ghibli_bg_10.png",
+    "status": "CRÉDITS P.15"
+  }
+]
