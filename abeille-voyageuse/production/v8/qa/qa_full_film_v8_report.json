@@ -1,0 +1,454 @@
+{
+  "timestamp_utc": "2026-12-28T21:02:47Z",
+  "overall_pass": true,
+  "checkpoint_exists": true,
+  "scenes_all_pass": true,
+  "scenes": {
+    "sc_01": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 34.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 1020,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_02": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 24.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 720,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_03": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 22.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 660,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_04": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 22.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 660,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_05": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 13.5,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 405,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_06": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 21.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 630,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_07": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 28.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 840,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_08": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 24.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 720,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_09": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 22.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 660,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_10": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 32.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 960,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_11": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 22.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 660,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_12": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 26.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 780,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_13": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 26.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 780,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_14": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 24.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 720,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_15": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 28.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 840,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_16": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 26.2667,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 788,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_17": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 32.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 960,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_18": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 38.8,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 1164,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_19": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 36.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 1080,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "sc_20": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 37.9667,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 1139,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": 1,
+        "freeze_violations": []
+      }
+    },
+    "credits_final": {
+      "pass": true,
+      "stream_ok": true,
+      "checkpoint_ok": true,
+      "lipsync_ok": true,
+      "burned_sub_ok": true,
+      "duration_s": 28.0,
+      "av_duration_diff_s": 0.0,
+      "decode_ok": true,
+      "scan": {
+        "frames_decoded": 840,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "flash_details": [],
+        "max_consec_freeze_frames": null,
+        "freeze_violations": []
+      }
+    }
+  },
+  "sc05_sc06_non_duplication": {
+    "pass": true,
+    "max_cross_scene_hist_ssim": 0.4897,
+    "max_pair_sec": [
+      8,
+      16
+    ],
+    "sc05_samples": 13,
+    "sc06_samples": 21
+  },
+  "master_v8": {
+    "pass": true,
+    "exists": true,
+    "probe": {
+      "duration_s": 567.5333,
+      "faststart": true,
+      "video": {
+        "codec_name": "h264",
+        "profile": "High",
+        "level": 41,
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "nb_frames": 17026,
+        "duration_s": 567.5333
+      },
+      "audio_streams_count": 1,
+      "subtitle_streams_count": 0,
+      "audio": {
+        "codec_name": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "language": "fra",
+        "duration_s": 567.5333
+      },
+      "av_duration_diff_s": 0.0,
+      "chapters_count": 21
+    },
+    "decode_ok": true,
+    "decode_err": "",
+    "loudness": {
+      "integrated_lufs": -16.0,
+      "lra_lu": 7.7,
+      "true_peak_dbtp": -1.4
+    },
+    "scan": {
+      "frames_decoded": 17026,
+      "mid_black_frames": 0,
+      "unexpected_flashes": 0,
+      "flash_details": [],
+      "max_consec_freeze_frames": null,
+      "freeze_violations": []
+    },
+    "sheets": [
+      "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\qa\\full_film_v8_part1.jpg",
+      "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\qa\\full_film_v8_part2.jpg"
+    ]
+  },
+  "comparison_v6_vs_v8": {
+    "pass": true,
+    "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\Comparatif_Film_V6_vs_V8_1080p30.mp4",
+    "duration_s": 40.0,
+    "decode_ok": true
+  },
+  "rapport_qa_final_v8_ok": true
+}

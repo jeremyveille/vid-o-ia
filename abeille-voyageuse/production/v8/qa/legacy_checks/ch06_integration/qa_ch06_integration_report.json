@@ -1,0 +1,168 @@
+{
+  "all_pass": true,
+  "checks": {
+    "resolution_1080p": true,
+    "fps_30_cfr": true,
+    "codec_h264_yuv420p": true,
+    "audio_aac_48k_stereo": true,
+    "audio_bitrate_near_320k": true,
+    "lang_fra": true,
+    "zero_decode_errors": true,
+    "no_clipping": true,
+    "chapters_ok": true
+  },
+  "meta": {
+    "size_bytes": 767440776,
+    "size_mb": 767.44,
+    "duration_s": 275.957,
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "30/1",
+    "avg_frame_rate": "3972000/132449",
+    "nb_frames": 8275,
+    "vcodec": "h264",
+    "pix_fmt": "yuv420p",
+    "color_space": "bt709",
+    "v_bitrate_kbps": 21944.0,
+    "acodec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "a_bitrate_kbps": 296.9,
+    "audio_lang": "fra",
+    "chapters_count": 12,
+    "chapters": [
+      {
+        "id": 0,
+        "start_s": 0.0,
+        "end_s": 50.0,
+        "title": "Opening — Envole-toi, Lili !"
+      },
+      {
+        "id": 1,
+        "start_s": 50.0,
+        "end_s": 69.4,
+        "title": "Chapitre 01 — La prairie de Lili"
+      },
+      {
+        "id": 2,
+        "start_s": 69.4,
+        "end_s": 85.533,
+        "title": "Chapitre 02 — Le grand départ"
+      },
+      {
+        "id": 3,
+        "start_s": 85.533,
+        "end_s": 109.066,
+        "title": "Chapitre 03 — La mer de coquelicots"
+      },
+      {
+        "id": 4,
+        "start_s": 109.066,
+        "end_s": 122.765,
+        "title": "Chapitre 04 — De nouvelles amies"
+      },
+      {
+        "id": 5,
+        "start_s": 122.765,
+        "end_s": 141.587,
+        "title": "Chapitre 05 — Les secrets du soleil"
+      },
+      {
+        "id": 6,
+        "start_s": 141.587,
+        "end_s": 157.374,
+        "title": "Chapitre 06 — Un cœur en or (Le pollen magique)"
+      },
+      {
+        "id": 7,
+        "start_s": 157.374,
+        "end_s": 175.707,
+        "title": "Chapitre 07 — Le papillon perdu"
+      },
+      {
+        "id": 8,
+        "start_s": 175.707,
+        "end_s": 190.807,
+        "title": "Chapitre 08 — Le secret des coquelicots"
+      },
+      {
+        "id": 9,
+        "start_s": 190.807,
+        "end_s": 208.402,
+        "title": "Chapitre 09 — Le voyage continue"
+      },
+      {
+        "id": 10,
+        "start_s": 208.402,
+        "end_s": 225.935,
+        "title": "Chapitre 10 — À bientôt Lili !"
+      },
+      {
+        "id": 11,
+        "start_s": 225.935,
+        "end_s": 275.935,
+        "title": "Ending — Sous les étoiles de la prairie"
+      }
+    ]
+  },
+  "decode_loudness": {
+    "decode_rc": 0,
+    "decode_errors": "",
+    "mean_volume_db": -16.1,
+    "max_volume_db": -1.1
+  },
+  "visual": {
+    "sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\qa\\legacy_checks\\ch06_integration\\ch06_integration_sheet.jpg",
+    "sheet_kb": 126.2,
+    "color_stats": {
+      "Ch05 END (-1.2s)": {
+        "mean_rgb": [
+          0.568,
+          0.559,
+          0.338
+        ],
+        "mean_val": 0.636
+      },
+      "Ch06 Shot1 (+2.0s)": {
+        "mean_rgb": [
+          0.539,
+          0.597,
+          0.334
+        ],
+        "mean_val": 0.635
+      },
+      "Ch06 Shot2 (+6.6s)": {
+        "mean_rgb": [
+          0.63,
+          0.62,
+          0.401
+        ],
+        "mean_val": 0.69
+      },
+      "Ch06 Shot3 (+10.5s)": {
+        "mean_rgb": [
+          0.594,
+          0.607,
+          0.283
+        ],
+        "mean_val": 0.69
+      },
+      "Ch06 Shot4 (+13.8s)": {
+        "mean_rgb": [
+          0.597,
+          0.558,
+          0.318
+        ],
+        "mean_val": 0.665
+      },
+      "Ch07 START (+1.5s)": {
+        "mean_rgb": [
+          0.649,
+          0.516,
+          0.294
+        ],
+        "mean_val": 0.669
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "scene_id": "sc_13",
+  "n_frames": 780,
+  "duration_s": 26.0,
+  "av_diff_s": 0.0,
+  "hard_cuts": [],
+  "smoothed_cuts": [],
+  "fade_windows": [],
+  "intentional_holds": [],
+  "subtitles_burned_in": false,
+  "has_dialogue": true,
+  "lip_sync_lag_frames": 0,
+  "viseme_active_coverage": 0.9663,
+  "silent_mouth_closed_ratio": 1.0,
+  "blink_times_s": [
+    0.8282,
+    3.6117,
+    4.4494,
+    4.8948,
+    6.9308,
+    9.7612,
+    11.5333,
+    12.0432,
+    12.6991,
+    14.293,
+    15.0898,
+    16.24,
+    17.492,
+    20.0919,
+    24.1667
+  ],
+  "blink_interval_std_s": 1.0405
+}

@@ -1,0 +1,281 @@
+{
+  "timestamp_utc": "2026-12-28T20:59:14Z",
+  "overall_pass": true,
+  "baseline_hashes": {
+    "pass": true,
+    "file_count": 205,
+    "verified_count": 205,
+    "missing": [],
+    "size_mismatch": [],
+    "hash_mismatch": [],
+    "mtime_changed_count": 0,
+    "git_head_match": true,
+    "git_status_branch": "## main...origin/main",
+    "git_modified_preserved": []
+  },
+  "masters_and_audio": {
+    "pass": true,
+    "masters": {
+      "V6": {
+        "pass": true,
+        "size_bytes": 1786956045,
+        "expected_bytes": 1786956045,
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "audio_sample_rate": "48000",
+        "chapters": 21,
+        "duration_s": 568.933
+      },
+      "V6_Partage": {
+        "pass": true,
+        "size_bytes": 336812216,
+        "expected_bytes": 336812216,
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "audio_sample_rate": "48000",
+        "chapters": 21,
+        "duration_s": 568.933
+      },
+      "V7": {
+        "pass": true,
+        "size_bytes": 715928635,
+        "expected_bytes": 715928635,
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "audio_sample_rate": "48000",
+        "chapters": 21,
+        "duration_s": 565.055
+      }
+    },
+    "voices_50_wavs": {
+      "pass": true,
+      "count": 50,
+      "manifest_exists": true,
+      "bad_wavs": []
+    },
+    "tts_5_wavs": {
+      "pass": true,
+      "count": 5,
+      "files": [
+        {
+          "file": "01_lili_pollen_magique_qwen3_vd.wav",
+          "exists": true,
+          "sample_rate": 48000,
+          "channels": 1,
+          "duration_s": 4.377
+        },
+        {
+          "file": "02_lili_coquelicots_emerveillement_qwen3_vd.wav",
+          "exists": true,
+          "sample_rate": 48000,
+          "channels": 1,
+          "duration_s": 2.777
+        },
+        {
+          "file": "03_vieux_tournesol_sagesse_qwen3_vd.wav",
+          "exists": true,
+          "sample_rate": 48000,
+          "channels": 1,
+          "duration_s": 11.977
+        },
+        {
+          "file": "04_narratrice_conte_prairie_qwen3_vd.wav",
+          "exists": true,
+          "sample_rate": 48000,
+          "channels": 1,
+          "duration_s": 6.697
+        },
+        {
+          "file": "05_fleurs_merci_chatterbox23l_v3.wav",
+          "exists": true,
+          "sample_rate": 48000,
+          "channels": 1,
+          "duration_s": 2.64
+        }
+      ]
+    }
+  },
+  "stdout_qa": {
+    "qa_ch06_pilot": {
+      "script": "scripts/qa_ch06_pilot.py",
+      "returncode": 0,
+      "pass": true,
+      "elapsed_s": 3.34,
+      "stdout_tail": [
+        "  [QA Shot 4] CLEAN GHIBLI-LOCKED pair (old bee removed, 2 daisy mouths grafted): closed-vs-talk=0.31",
+        "  [PASS] Shot 4 clean pair: top_bg_diff=0.0000/255, mouth_delta=0.679",
+        "",
+        "=== 4. AUDIO & TIMINGS QA ===",
+        "  [PASS] Ch06 timings (15.811s, 4 segments) & all 3 audio assets verified.",
+        "",
+        "=== 5. RENDERED VIDEO QA ===",
+        "  Video: 1920x1080 30/1fps codec=h264 pix_fmt=yuv420p dur=15.80s",
+        "  Audio: aac 48000Hz ch=2 bitrate=195991",
+        "  Frames=474, mid_black_frames=0",
+        "  Shot 2 frame-to-frame delta: mean=3.65, max=7.32",
+        "  Shot 4 frame-to-frame delta: mean=3.98, max=9.48",
+        "  [PASS] Zero unexpected black frames, zero background flicker!",
+        "",
+        "SUMMARY: 10/10 canonical assets ready, 0 missing."
+      ],
+      "stderr_tail": []
+    },
+    "qa_full_film_2d": {
+      "script": "scripts/qa_full_film_2d.py",
+      "returncode": 0,
+      "pass": true,
+      "elapsed_s": 22.43,
+      "stdout_tail": [
+        "  [PASS] ch_02.mp4 (Le grand départ             ): 16.13s | 14.73 MB | 1080p30 + AAC 48kHz",
+        "  [PASS] ch_03.mp4 (La mer de coquelicots       ): 23.53s | 19.36 MB | 1080p30 + AAC 48kHz",
+        "  [PASS] ch_04.mp4 (De nouvelles amies          ): 13.70s | 11.56 MB | 1080p30 + AAC 48kHz",
+        "  [PASS] ch_05.mp4 (Les secrets du soleil       ): 18.82s | 14.26 MB | 1080p30 + AAC 48kHz",
+        "  [PASS] ch_06.mp4 (Un cœur en or               ): 15.80s | 16.24 MB | 1080p30 + AAC 48kHz",
+        "  [PASS] ch_07.mp4 (Le papillon perdu           ): 18.33s | 15.99 MB | 1080p30 + AAC 48kHz",
+        "  [PASS] ch_08.mp4 (Le secret des coquelicots   ): 15.10s | 12.55 MB | 1080p30 + AAC 48kHz",
+        "  [PASS] ch_09.mp4 (Le voyage continue          ): 17.59s | 16.60 MB | 1080p30 + AAC 48kHz",
+        "  [PASS] ch_10.mp4 (À bientôt Lili !            ): 17.53s | 15.82 MB | 1080p30 + AAC 48kHz",
+        "",
+        "=== 3. FULL ASSEMBLED FILM QA ===",
+        "  [PASS] L_Abeille_Voyageuse_Film_Complet_2D_Moderne_1080p.mp4: 175.97s (2.93 min) | 153.54 MB | 1920x1080 | 176s sampled OK",
+        "  [PASS] Audio loudness: mean=-16.6 dB, max_peak=-0.3 dB",
+        "",
+        "ALL FULL-FILM QA CHECKS PASSED 100%!"
+      ],
+      "stderr_tail": []
+    }
+  },
+  "redirected_qa": {
+    "qa_v6_suite_preservation": {
+      "pass": true,
+      "verified_count": 205,
+      "baseline_file_count": 205,
+      "redirected_report": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\qa\\legacy_checks\\v6_preservation\\qa_preservation_report.json"
+    },
+    "qa_ch06_integration": {
+      "pass": true,
+      "returncode": 0,
+      "checks": {
+        "resolution_1080p": true,
+        "fps_30_cfr": true,
+        "codec_h264_yuv420p": true,
+        "audio_aac_48k_stereo": true,
+        "audio_bitrate_near_320k": true,
+        "lang_fra": true,
+        "zero_decode_errors": true,
+        "no_clipping": true,
+        "chapters_ok": true
+      },
+      "redirected_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\qa\\legacy_checks\\ch06_integration\\ch06_integration_sheet.jpg"
+    },
+    "qa_compare_v6_v7": {
+      "pass": true,
+      "returncode": 0,
+      "redirected_dir": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\qa\\legacy_checks\\v7_compare",
+      "probe": {
+        "size_mb": 44.89,
+        "format_dur_s": 32.0,
+        "v_codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_fps": "30/1",
+        "avg_fps": "30/1",
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "nb_frames": 960,
+        "v_dur_s": 32.0,
+        "a_codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "a_dur_s": 32.0,
+        "av_diff_s": 0.0
+      },
+      "loudness": {
+        "integrated_lufs": -16.0,
+        "lra_lu": 8.3,
+        "true_peak_dbfs": -1.0
+      },
+      "scan": {
+        "frames_decoded": 960,
+        "luma_mean": 0.522,
+        "diff_mean": 1.667,
+        "diff_p95": 2.543,
+        "diff_max": 50.556,
+        "mid_black_frames": 0,
+        "unexpected_flashes": 0,
+        "max_dup_run": 0
+      }
+    },
+    "qa_full_film_v7": {
+      "pass": true,
+      "returncode": 0,
+      "redirected_dir": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\qa\\legacy_checks\\v7_full_film",
+      "probe": {
+        "size_mb": 715.93,
+        "format_dur_s": 565.0547,
+        "v_codec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_fps": "30/1",
+        "avg_fps": "30/1",
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "nb_frames": 16951,
+        "v_dur_s": 565.0333,
+        "a_codec": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "a_dur_s": 565.0547,
+        "av_diff_s": 0.02133,
+        "chapters_count": 21
+      },
+      "loudness": {
+        "integrated_lufs": -16.0,
+        "lra_lu": 9.7,
+        "true_peak_dbfs": -0.9
+      },
+      "decode_ok": true
+    }
+  },
+  "protected_trees_zero_mutations": {
+    "pass": true,
+    "trees": {
+      "production_v6": {
+        "untouched": true,
+        "added": [],
+        "removed": [],
+        "modified": []
+      },
+      "production_v7": {
+        "untouched": true,
+        "added": [],
+        "removed": [],
+        "modified": []
+      },
+      "production_masters": {
+        "untouched": true,
+        "added": [],
+        "removed": [],
+        "modified": []
+      },
+      "production_pose_library": {
+        "untouched": true,
+        "added": [],
+        "removed": [],
+        "modified": []
+      },
+      "assets": {
+        "untouched": true,
+        "added": [],
+        "removed": [],
+        "modified": []
+      }
+    }
+  }
+}

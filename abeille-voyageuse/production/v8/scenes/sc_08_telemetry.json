@@ -1,0 +1,29 @@
+{
+  "scene_id": "sc_08",
+  "n_frames": 720,
+  "duration_s": 24.0,
+  "av_diff_s": 0.0,
+  "hard_cuts": [],
+  "smoothed_cuts": [],
+  "fade_windows": [],
+  "intentional_holds": [],
+  "subtitles_burned_in": false,
+  "has_dialogue": true,
+  "lip_sync_lag_frames": 1,
+  "viseme_active_coverage": 0.92,
+  "silent_mouth_closed_ratio": 1.0,
+  "blink_times_s": [
+    0.4652,
+    0.9907,
+    1.6121,
+    2.2953,
+    5.8485,
+    9.4998,
+    11.1543,
+    15.3043,
+    18.1174,
+    18.9713,
+    23.1213
+  ],
+  "blink_interval_std_s": 1.4691
+}

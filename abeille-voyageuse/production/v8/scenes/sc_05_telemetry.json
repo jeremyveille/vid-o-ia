@@ -1,0 +1,21 @@
+{
+  "scene_id": "sc_05",
+  "source": "pilot_poppy_v8_handoff_sc05",
+  "n_frames": 405,
+  "duration_s": 13.5,
+  "av_diff_s": 0.0,
+  "hard_cuts": [],
+  "smoothed_cuts": [
+    90,
+    156,
+    231,
+    336
+  ],
+  "fade_windows": [],
+  "intentional_holds": [],
+  "subtitles_burned_in": false,
+  "has_dialogue": true,
+  "lip_sync_lag_frames": 0,
+  "viseme_active_coverage": 1.0,
+  "silent_mouth_closed_ratio": 1.0
+}

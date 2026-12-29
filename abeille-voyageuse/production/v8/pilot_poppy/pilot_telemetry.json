@@ -1,0 +1,229 @@
+{
+  "schema_version": "v8_pilot_telemetry.1",
+  "duration_s": 29.0,
+  "fps": 30,
+  "n_frames": 870,
+  "handoff_split_s": 13.5,
+  "handoff_split_frame": 405,
+  "handoff": {
+    "sc_05": {
+      "start_s": 0.0,
+      "end_s": 13.5,
+      "frames": 405,
+      "beats": [
+        "B01",
+        "B02",
+        "B03",
+        "B04",
+        "B05"
+      ],
+      "video": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\pilot_poppy\\sc_05_handoff_v8.mp4",
+      "audio": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\pilot_poppy\\sc_05_audio_48k.wav"
+    },
+    "sc_06": {
+      "start_s": 13.5,
+      "end_s": 29.0,
+      "frames": 465,
+      "beats": [
+        "B06",
+        "B07",
+        "B08",
+        "B09",
+        "B10"
+      ],
+      "video": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\pilot_poppy\\sc_06_handoff_v8.mp4",
+      "audio": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\pilot_poppy\\sc_06_audio_48k.wav"
+    }
+  },
+  "beats": [
+    {
+      "id": "B01",
+      "name": "Decouverte du coquelicot",
+      "segment": "sc_05",
+      "shot_type": "Wide/Establishing -> Pan",
+      "start_s": 0.0,
+      "end_s": 3.0,
+      "start_frame": 0,
+      "end_frame": 89,
+      "max_jerk_px_f3": 0.11983
+    },
+    {
+      "id": "B02",
+      "name": "Reaction regard et antennes",
+      "segment": "sc_05",
+      "shot_type": "Medium Close-Up",
+      "start_s": 3.0,
+      "end_s": 5.2,
+      "start_frame": 90,
+      "end_frame": 155,
+      "max_jerk_px_f3": 0.01283
+    },
+    {
+      "id": "B03",
+      "name": "Ralentissement du vol",
+      "segment": "sc_05",
+      "shot_type": "Medium Tracking + Occlusion",
+      "start_s": 5.2,
+      "end_s": 7.7,
+      "start_frame": 156,
+      "end_frame": 230,
+      "max_jerk_px_f3": 0.16216
+    },
+    {
+      "id": "B04",
+      "name": "Observation de la fleur",
+      "segment": "sc_05",
+      "shot_type": "POV/OTS + Reaction Close-Up",
+      "start_s": 7.7,
+      "end_s": 11.2,
+      "start_frame": 231,
+      "end_frame": 335,
+      "max_jerk_px_f3": 0.01894
+    },
+    {
+      "id": "B05",
+      "name": "Preparation atterrissage",
+      "segment": "sc_05",
+      "shot_type": "Medium Low-Angle",
+      "start_s": 11.2,
+      "end_s": 13.5,
+      "start_frame": 336,
+      "end_frame": 404,
+      "max_jerk_px_f3": 0.09652
+    },
+    {
+      "id": "B06",
+      "name": "Pose naturelle",
+      "segment": "sc_06",
+      "shot_type": "Close-Up Touchdown",
+      "start_s": 13.5,
+      "end_s": 15.1,
+      "start_frame": 405,
+      "end_frame": 452,
+      "max_jerk_px_f3": 0.91524
+    },
+    {
+      "id": "B07",
+      "name": "Reaction petale au poids",
+      "segment": "sc_06",
+      "shot_type": "Tight Macro Close-Up",
+      "start_s": 15.1,
+      "end_s": 17.1,
+      "start_frame": 453,
+      "end_frame": 512,
+      "max_jerk_px_f3": 0.0,
+      "peak_petal_dip_px": 17.4124
+    },
+    {
+      "id": "B08",
+      "name": "Recolte du pollen",
+      "segment": "sc_06",
+      "shot_type": "Close-Up Action",
+      "start_s": 17.1,
+      "end_s": 21.1,
+      "start_frame": 513,
+      "end_frame": 632,
+      "max_jerk_px_f3": 0.00155,
+      "min_basket_alpha_area": 20498,
+      "basket_continuity": 1.0
+    },
+    {
+      "id": "B09",
+      "name": "Emerveillement",
+      "segment": "sc_06",
+      "shot_type": "Emotional 85mm Bokeh CU",
+      "start_s": 21.1,
+      "end_s": 25.3,
+      "start_frame": 633,
+      "end_frame": 758,
+      "max_jerk_px_f3": 0.00244
+    },
+    {
+      "id": "B10",
+      "name": "Decollage",
+      "segment": "sc_06",
+      "shot_type": "Medium -> Wide Pull-Back",
+      "start_s": 25.3,
+      "end_s": 29.0,
+      "start_frame": 759,
+      "end_frame": 869,
+      "max_jerk_px_f3": 0.17477
+    }
+  ],
+  "hard_cuts": [
+    90,
+    156,
+    231,
+    336,
+    405,
+    453,
+    513,
+    633,
+    759
+  ],
+  "fade_windows": [],
+  "intentional_holds": [],
+  "beat7_peak_petal_dip_px": 17.4124,
+  "beat8_min_basket_alpha_area": 20498,
+  "beat8_basket_continuity": 1.0,
+  "max_jerk_px_f3": 0.91524,
+  "lip_sync_lag_frames": 0,
+  "lip_sync_corr": 0.94,
+  "silent_mouth_closed_ratio": 1.0,
+  "blink_times_s": [
+    0.6284,
+    1.0697,
+    2.2954,
+    4.9635,
+    7.7213,
+    8.862,
+    13.012,
+    14.9576,
+    15.6257,
+    17.2679,
+    18.2911,
+    18.9511,
+    19.7094,
+    23.4281,
+    27.5781,
+    28.0417,
+    28.5402
+  ],
+  "blink_interval_std_s": 1.2931,
+  "audio_loudness": {
+    "input_stats": {
+      "input_i": "-25.17",
+      "input_tp": "-4.90",
+      "input_lra": "13.20",
+      "input_thresh": "-35.48",
+      "output_i": "-15.58",
+      "output_tp": "-1.60",
+      "output_lra": "6.30",
+      "output_thresh": "-25.74",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.42"
+    },
+    "duration_s": 29.0,
+    "target_i": -16.0,
+    "target_tp": -1.6
+  },
+  "audio_placements": {
+    "quiet_silence_s": [
+      7.7,
+      9.2
+    ],
+    "oh_gasp_s": [
+      9.3,
+      9.72
+    ],
+    "lili_emerveillement_s": [
+      21.3,
+      24.0769
+    ]
+  },
+  "masters": {
+    "audio_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\masters\\Pilote_Coquelicots_V8_Audio_1080p30.mp4",
+    "silent_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\masters\\Pilote_Coquelicots_V8_Silent_1080p30.mp4",
+    "beats_strip_jpg": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\pilot_poppy\\pilot_beats_strip.jpg"
+  }
+}

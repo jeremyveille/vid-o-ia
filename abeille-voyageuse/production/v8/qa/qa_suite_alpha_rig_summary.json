@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-28T20:53:52Z",
+  "mode": "alpha_rig",
+  "overall_pass": true,
+  "results": [
+    {
+      "module": "qa_alpha_rig_v8",
+      "status": "PASS",
+      "pass": true,
+      "returncode": 0
+    }
+  ]
+}

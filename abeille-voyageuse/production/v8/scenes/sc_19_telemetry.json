@@ -1,0 +1,40 @@
+{
+  "scene_id": "sc_19",
+  "n_frames": 1080,
+  "duration_s": 36.0,
+  "av_diff_s": 0.0,
+  "hard_cuts": [],
+  "smoothed_cuts": [
+    238,
+    475,
+    713,
+    928
+  ],
+  "fade_windows": [],
+  "intentional_holds": [],
+  "subtitles_burned_in": false,
+  "has_dialogue": true,
+  "lip_sync_lag_frames": 1,
+  "viseme_active_coverage": 0.9733,
+  "silent_mouth_closed_ratio": 1.0,
+  "blink_times_s": [
+    0.5418,
+    2.9154,
+    5.7642,
+    8.5572,
+    9.1675,
+    12.3152,
+    16.4652,
+    19.0333,
+    20.9591,
+    22.2426,
+    23.1759,
+    26.7494,
+    27.5439,
+    31.6939,
+    32.5787,
+    33.4894,
+    35.2714
+  ],
+  "blink_interval_std_s": 1.17
+}

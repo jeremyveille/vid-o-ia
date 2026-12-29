@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-28T20:57:30Z",
+  "mode": "pilot",
+  "overall_pass": true,
+  "results": [
+    {
+      "module": "qa_pilot_v8",
+      "status": "PASS",
+      "pass": true,
+      "returncode": 0
+    }
+  ]
+}

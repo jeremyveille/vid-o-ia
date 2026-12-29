@@ -1,0 +1,23 @@
+{
+  "scene_id": "sc_06",
+  "source": "pilot_poppy_v8_handoff_sc06_plus_5.5s_fleurs_bienvenue_extension",
+  "n_frames": 630,
+  "duration_s": 21.0,
+  "av_diff_s": 0.0,
+  "hard_cuts": [],
+  "smoothed_cuts": [
+    48,
+    108,
+    228,
+    354,
+    485,
+    519
+  ],
+  "fade_windows": [],
+  "intentional_holds": [],
+  "subtitles_burned_in": false,
+  "has_dialogue": true,
+  "lip_sync_lag_frames": 0,
+  "viseme_active_coverage": 0.98,
+  "silent_mouth_closed_ratio": 1.0
+}

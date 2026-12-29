@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2026-12-28T20:53:27Z",
+  "mode": "preservation",
+  "overall_pass": true,
+  "results": [
+    {
+      "module": "verify_baselines_readonly_v8",
+      "status": "PASS",
+      "pass": true,
+      "returncode": 0
+    }
+  ]
+}

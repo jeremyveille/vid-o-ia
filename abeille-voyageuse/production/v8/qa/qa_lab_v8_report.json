@@ -1,0 +1,1010 @@
+{
+  "timestamp_utc": "2026-12-28T20:57:18Z",
+  "overall_pass": true,
+  "tests_all_pass": true,
+  "global_blink": {
+    "pass": true,
+    "interval_count": 24,
+    "blink_interval_std_s": 0.6411
+  },
+  "lab_inspector": {
+    "pass": true,
+    "exists": true,
+    "playwright": {
+      "pass": true,
+      "page_errors": [],
+      "console_errors": [],
+      "controls_count": 17,
+      "tests_referenced": 8
+    },
+    "hyperframes": {
+      "detected": false
+    }
+  },
+  "tests": {
+    "test_01_vol_naturel": {
+      "pass": true,
+      "strip": {
+        "pass": true,
+        "size": [
+          1926,
+          1028
+        ],
+        "kb": 634.8
+      },
+      "clips": {
+        "normal": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 150,
+            "duration_s": 5.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 150,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 2.129,
+            "diff_p95": 3.068
+          }
+        },
+        "slowmo_025x": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 600,
+            "duration_s": 20.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 600,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": null,
+            "freeze_violations": [],
+            "diff_mean": 0.579,
+            "diff_p95": 3.007
+          }
+        },
+        "loop": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 466,
+            "duration_s": 15.5333,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 466,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 2.147,
+            "diff_p95": 3.137
+          }
+        }
+      },
+      "max_jerk_px_f3": 0.1343,
+      "jerk_ok": true,
+      "blink_intervals_s": [
+        1.829,
+        0.956,
+        0.649,
+        0.446
+      ],
+      "blink_interval_std_s": 0.5278,
+      "blink_ok": true,
+      "visual_blink_check": {
+        "pass": true,
+        "median_eye_max_diff": 210.67,
+        "median_eye_px_changed": 1634.5,
+        "samples": [
+          {
+            "blink_s": 0.733,
+            "eye_max_diff": 182.33,
+            "eye_px_changed": 1227
+          },
+          {
+            "blink_s": 2.562,
+            "eye_max_diff": 234.0,
+            "eye_px_changed": 1460
+          },
+          {
+            "blink_s": 3.518,
+            "eye_max_diff": 215.0,
+            "eye_px_changed": 1809
+          },
+          {
+            "blink_s": 4.167,
+            "eye_max_diff": 206.33,
+            "eye_px_changed": 2039
+          }
+        ],
+        "checked": true
+      },
+      "special_checks": {}
+    },
+    "test_02_decollage_atterrissage": {
+      "pass": true,
+      "strip": {
+        "pass": true,
+        "size": [
+          1926,
+          1028
+        ],
+        "kb": 639.0
+      },
+      "clips": {
+        "normal": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 150,
+            "duration_s": 5.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 150,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.988,
+            "diff_p95": 2.649
+          }
+        },
+        "slowmo_025x": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 600,
+            "duration_s": 20.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 600,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": null,
+            "freeze_violations": [],
+            "diff_mean": 0.537,
+            "diff_p95": 2.617
+          }
+        },
+        "loop": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 466,
+            "duration_s": 15.5333,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 466,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 2.021,
+            "diff_p95": 2.775
+          }
+        }
+      },
+      "max_jerk_px_f3": 0.1215,
+      "jerk_ok": true,
+      "blink_intervals_s": [
+        1.53,
+        0.634,
+        2.246
+      ],
+      "blink_interval_std_s": 0.6597,
+      "blink_ok": true,
+      "visual_blink_check": {
+        "pass": true,
+        "median_eye_max_diff": 171.67,
+        "median_eye_px_changed": 1182.0,
+        "samples": [
+          {
+            "blink_s": 0.286,
+            "eye_max_diff": 171.33,
+            "eye_px_changed": 1303
+          },
+          {
+            "blink_s": 1.816,
+            "eye_max_diff": 172.0,
+            "eye_px_changed": 1174
+          },
+          {
+            "blink_s": 2.45,
+            "eye_max_diff": 172.67,
+            "eye_px_changed": 1072
+          },
+          {
+            "blink_s": 4.696,
+            "eye_max_diff": 171.0,
+            "eye_px_changed": 1190
+          }
+        ],
+        "checked": true
+      },
+      "special_checks": {}
+    },
+    "test_03_expressions_visage": {
+      "pass": true,
+      "strip": {
+        "pass": true,
+        "size": [
+          1926,
+          1028
+        ],
+        "kb": 386.8
+      },
+      "clips": {
+        "normal": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 168,
+            "duration_s": 5.6,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 168,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.872,
+            "diff_p95": 3.765
+          }
+        },
+        "slowmo_025x": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 672,
+            "duration_s": 22.4,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 672,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": null,
+            "freeze_violations": [],
+            "diff_mean": 0.531,
+            "diff_p95": 2.261
+          }
+        },
+        "loop": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 520,
+            "duration_s": 17.3333,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 520,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.871,
+            "diff_p95": 3.8
+          }
+        }
+      },
+      "max_jerk_px_f3": 0.012,
+      "jerk_ok": true,
+      "blink_intervals_s": [
+        1.215,
+        2.175
+      ],
+      "blink_interval_std_s": 0.4799,
+      "blink_ok": true,
+      "visual_blink_check": {
+        "pass": true,
+        "median_eye_max_diff": 174.33,
+        "median_eye_px_changed": 1688.0,
+        "samples": [
+          {
+            "blink_s": 0.381,
+            "eye_max_diff": 180.33,
+            "eye_px_changed": 2802
+          },
+          {
+            "blink_s": 1.595,
+            "eye_max_diff": 166.0,
+            "eye_px_changed": 1688
+          },
+          {
+            "blink_s": 3.77,
+            "eye_max_diff": 174.33,
+            "eye_px_changed": 1223
+          }
+        ],
+        "checked": true
+      },
+      "special_checks": {}
+    },
+    "test_04_yeux_originaux": {
+      "pass": true,
+      "strip": {
+        "pass": true,
+        "size": [
+          1926,
+          1028
+        ],
+        "kb": 466.0
+      },
+      "clips": {
+        "normal": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 150,
+            "duration_s": 5.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 150,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.456,
+            "diff_p95": 3.082
+          }
+        },
+        "slowmo_025x": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 600,
+            "duration_s": 20.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 600,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": null,
+            "freeze_violations": [],
+            "diff_mean": 0.426,
+            "diff_p95": 2.408
+          }
+        },
+        "loop": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 466,
+            "duration_s": 15.5333,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 466,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.446,
+            "diff_p95": 3.15
+          }
+        }
+      },
+      "max_jerk_px_f3": 0.0003,
+      "jerk_ok": true,
+      "blink_intervals_s": [
+        0.416,
+        0.697,
+        1.534
+      ],
+      "blink_interval_std_s": 0.4748,
+      "blink_ok": true,
+      "visual_blink_check": {
+        "checked": false,
+        "pass": true
+      },
+      "special_checks": {
+        "pass": true,
+        "hat_max_diff": 0.0,
+        "eye_max_diff_on_visemes": 0.0,
+        "outer_eye_rim_diff": 0.0,
+        "eye_socket_ssim": 0.92815
+      }
+    },
+    "test_05_manipulation_panier": {
+      "pass": true,
+      "strip": {
+        "pass": true,
+        "size": [
+          1926,
+          1028
+        ],
+        "kb": 640.3
+      },
+      "clips": {
+        "normal": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 150,
+            "duration_s": 5.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 150,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 2.155,
+            "diff_p95": 2.975
+          }
+        },
+        "slowmo_025x": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 600,
+            "duration_s": 20.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 600,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": null,
+            "freeze_violations": [],
+            "diff_mean": 0.58,
+            "diff_p95": 2.832
+          }
+        },
+        "loop": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 466,
+            "duration_s": 15.5333,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 466,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 2.184,
+            "diff_p95": 3.009
+          }
+        }
+      },
+      "max_jerk_px_f3": 0.0911,
+      "jerk_ok": true,
+      "blink_intervals_s": [
+        0.931,
+        2.66,
+        0.636
+      ],
+      "blink_interval_std_s": 0.8928,
+      "blink_ok": true,
+      "visual_blink_check": {
+        "pass": true,
+        "median_eye_max_diff": 175.83,
+        "median_eye_px_changed": 1273.5,
+        "samples": [
+          {
+            "blink_s": 0.326,
+            "eye_max_diff": 174.33,
+            "eye_px_changed": 1572
+          },
+          {
+            "blink_s": 1.258,
+            "eye_max_diff": 184.0,
+            "eye_px_changed": 1035
+          },
+          {
+            "blink_s": 3.918,
+            "eye_max_diff": 177.33,
+            "eye_px_changed": 1322
+          },
+          {
+            "blink_s": 4.554,
+            "eye_max_diff": 174.0,
+            "eye_px_changed": 1225
+          }
+        ],
+        "checked": true
+      },
+      "special_checks": {}
+    },
+    "test_06_interaction_fleur": {
+      "pass": true,
+      "strip": {
+        "pass": true,
+        "size": [
+          1926,
+          1028
+        ],
+        "kb": 647.2
+      },
+      "clips": {
+        "normal": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 150,
+            "duration_s": 5.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 150,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.574,
+            "diff_p95": 2.517
+          }
+        },
+        "slowmo_025x": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 600,
+            "duration_s": 20.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 600,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": null,
+            "freeze_violations": [],
+            "diff_mean": 0.448,
+            "diff_p95": 2.433
+          }
+        },
+        "loop": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 466,
+            "duration_s": 15.5333,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 466,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.589,
+            "diff_p95": 2.523
+          }
+        }
+      },
+      "max_jerk_px_f3": 0.0549,
+      "jerk_ok": true,
+      "blink_intervals_s": [
+        0.789,
+        1.898,
+        0.688
+      ],
+      "blink_interval_std_s": 0.548,
+      "blink_ok": true,
+      "visual_blink_check": {
+        "pass": true,
+        "median_eye_max_diff": 167.33,
+        "median_eye_px_changed": 1522.5,
+        "samples": [
+          {
+            "blink_s": 0.247,
+            "eye_max_diff": 165.33,
+            "eye_px_changed": 1650
+          },
+          {
+            "blink_s": 1.036,
+            "eye_max_diff": 171.33,
+            "eye_px_changed": 1356
+          },
+          {
+            "blink_s": 2.934,
+            "eye_max_diff": 169.33,
+            "eye_px_changed": 1395
+          },
+          {
+            "blink_s": 3.622,
+            "eye_max_diff": 138.67,
+            "eye_px_changed": 3289
+          }
+        ],
+        "checked": true
+      },
+      "special_checks": {}
+    },
+    "test_07_dialogue_lipsync": {
+      "pass": true,
+      "strip": {
+        "pass": true,
+        "size": [
+          1926,
+          1028
+        ],
+        "kb": 366.8
+      },
+      "clips": {
+        "normal": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 135,
+            "duration_s": 4.5,
+            "audio_streams_count": 1
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 135,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.301,
+            "diff_p95": 1.824
+          }
+        },
+        "slowmo_025x": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 540,
+            "duration_s": 18.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 540,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": null,
+            "freeze_violations": [],
+            "diff_mean": 0.398,
+            "diff_p95": 1.503
+          }
+        },
+        "loop": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 421,
+            "duration_s": 14.0333,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 421,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.292,
+            "diff_p95": 1.851
+          }
+        }
+      },
+      "max_jerk_px_f3": 0.0022,
+      "jerk_ok": true,
+      "blink_intervals_s": [
+        0.692,
+        0.807,
+        0.558,
+        1.651
+      ],
+      "blink_interval_std_s": 0.4273,
+      "blink_ok": true,
+      "visual_blink_check": {
+        "checked": false,
+        "pass": true
+      },
+      "special_checks": {
+        "pass": true,
+        "lag_frames": 1,
+        "silent_mouth_closed_ratio": 1.0
+      }
+    },
+    "test_08_mouvements_secondaires": {
+      "pass": true,
+      "strip": {
+        "pass": true,
+        "size": [
+          1926,
+          1028
+        ],
+        "kb": 553.3
+      },
+      "clips": {
+        "normal": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 150,
+            "duration_s": 5.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 150,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.897,
+            "diff_p95": 2.887
+          }
+        },
+        "slowmo_025x": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 600,
+            "duration_s": 20.0,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 600,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": null,
+            "freeze_violations": [],
+            "diff_mean": 0.518,
+            "diff_p95": 2.56
+          }
+        },
+        "loop": {
+          "pass": true,
+          "probe": {
+            "width": 1920,
+            "height": 1080,
+            "r_frame_rate": "30/1",
+            "avg_frame_rate": "30/1",
+            "codec_name": "h264",
+            "pix_fmt": "yuv420p",
+            "nb_frames": 466,
+            "duration_s": 15.5333,
+            "audio_streams_count": 0
+          },
+          "decode_ok": true,
+          "decode_err": "",
+          "scan": {
+            "frames_decoded": 466,
+            "mid_black_frames": 0,
+            "unexpected_flashes": 0,
+            "flash_details": [],
+            "max_consec_freeze_frames": 1,
+            "freeze_violations": [],
+            "diff_mean": 1.889,
+            "diff_p95": 2.9
+          }
+        }
+      },
+      "max_jerk_px_f3": 0.3035,
+      "jerk_ok": true,
+      "blink_intervals_s": [
+        1.085,
+        1.976
+      ],
+      "blink_interval_std_s": 0.4451,
+      "blink_ok": true,
+      "visual_blink_check": {
+        "pass": true,
+        "median_eye_max_diff": 130.33,
+        "median_eye_px_changed": 3650.0,
+        "samples": [
+          {
+            "blink_s": 0.561,
+            "eye_max_diff": 146.67,
+            "eye_px_changed": 3801
+          },
+          {
+            "blink_s": 1.647,
+            "eye_max_diff": 130.0,
+            "eye_px_changed": 3650
+          },
+          {
+            "blink_s": 3.623,
+            "eye_max_diff": 130.33,
+            "eye_px_changed": 3093
+          }
+        ],
+        "checked": true
+      },
+      "special_checks": {}
+    }
+  }
+}

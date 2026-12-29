@@ -1,0 +1,341 @@
+{
+  "timestamp_utc": "2026-12-28T20:53:52Z",
+  "overall_pass": true,
+  "assets_and_secondary_alpha": {
+    "v8_assets_exists": true,
+    "repaired_check": {
+      "pass": true,
+      "count": 2,
+      "files": [
+        "production\\v8\\assets\\repaired\\three_quarter_r\\full_blink.png",
+        "production\\v8\\assets\\repaired\\three_quarter_r\\full_closed.png"
+      ]
+    },
+    "eyes_layers_check": {
+      "pass": true,
+      "orientations": {
+        "three_quarter_r": {
+          "pass": true,
+          "files": {
+            "eye_socket_mask.png": true,
+            "iris_highlight_patch.png": true,
+            "sclera_underpaint.png": true
+          }
+        },
+        "front": {
+          "pass": true,
+          "files": {
+            "eye_socket_mask.png": true,
+            "iris_highlight_patch.png": true,
+            "sclera_underpaint.png": true
+          }
+        },
+        "three_quarter_l": {
+          "pass": true,
+          "files": {
+            "eye_socket_mask.png": true,
+            "iris_highlight_patch.png": true,
+            "sclera_underpaint.png": true
+          }
+        },
+        "profile_r": {
+          "pass": true,
+          "files": {
+            "eye_socket_mask.png": true,
+            "iris_highlight_patch.png": true,
+            "sclera_underpaint.png": true
+          }
+        },
+        "profile_l": {
+          "pass": true,
+          "files": {
+            "eye_socket_mask.png": true,
+            "iris_highlight_patch.png": true,
+            "sclera_underpaint.png": true
+          }
+        },
+        "high_angle": {
+          "pass": true,
+          "files": {
+            "eye_socket_mask.png": true,
+            "iris_highlight_patch.png": true,
+            "sclera_underpaint.png": true
+          }
+        },
+        "low_angle": {
+          "pass": true,
+          "files": {
+            "eye_socket_mask.png": true,
+            "iris_highlight_patch.png": true,
+            "sclera_underpaint.png": true
+          }
+        }
+      }
+    },
+    "variants_check": {
+      "pass": true,
+      "variants": {
+        "forage_reach": {
+          "pass": true,
+          "part_count": 10,
+          "has_basket": true
+        },
+        "hold_lantern": {
+          "pass": true,
+          "part_count": 11,
+          "has_basket": null
+        },
+        "read_map": {
+          "pass": true,
+          "part_count": 10,
+          "has_basket": null
+        },
+        "landing_prep": {
+          "pass": true,
+          "part_count": 10,
+          "has_basket": null
+        }
+      }
+    },
+    "v8_all_sprites": {
+      "pass": true,
+      "checked": 326,
+      "failures": []
+    },
+    "secondary_cast": {
+      "pass": true,
+      "checked": 28,
+      "failures": []
+    },
+    "prop_lantern_clean_check": {
+      "pass": true,
+      "left_forearm_alpha_px": 41,
+      "upper_handle_dark_brown_px": 347,
+      "lantern_body_alpha_px": 30542
+    },
+    "pass": true
+  },
+  "rig_blackbox": {
+    "pass": true,
+    "rig_file": "production\\v8\\rig\\lili_rig_v8.py",
+    "ast_guard": {
+      "pass": true,
+      "checked_files": [
+        "audit_alpha_v8.py",
+        "hw_probe_v8.py",
+        "lili_rig_v8.py"
+      ],
+      "violations": []
+    },
+    "independent_parts_13plus": {
+      "pass": true,
+      "parts": {
+        "torso": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 1.0,
+          "changed_px": 400711,
+          "changed_pct": 38.21
+        },
+        "head": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 1.0,
+          "changed_px": 225176,
+          "changed_pct": 21.47
+        },
+        "eyes": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 0.8412,
+          "changed_px": 2592,
+          "changed_pct": 0.25
+        },
+        "eyelids": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 0.9787,
+          "changed_px": 11709,
+          "changed_pct": 1.12
+        },
+        "mouth": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 0.8941,
+          "changed_px": 4112,
+          "changed_pct": 0.39
+        },
+        "antennae": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 1.0,
+          "changed_px": 18937,
+          "changed_pct": 1.81
+        },
+        "wings": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 1.0,
+          "changed_px": 69019,
+          "changed_pct": 6.58
+        },
+        "legs": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 1.0,
+          "changed_px": 10638,
+          "changed_pct": 1.01
+        },
+        "arms": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 1.0,
+          "changed_px": 25112,
+          "changed_pct": 2.39
+        },
+        "hat": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 1.0,
+          "changed_px": 132064,
+          "changed_pct": 12.59
+        },
+        "hat_flower": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 0.9915,
+          "changed_px": 27458,
+          "changed_pct": 2.62
+        },
+        "backpack": {
+          "pass": true,
+          "pose": "three_quarter_r",
+          "max_diff": 1.0,
+          "changed_px": 46718,
+          "changed_pct": 4.46
+        },
+        "basket": {
+          "pass": true,
+          "pose": "forage_reach",
+          "max_diff": 1.0,
+          "changed_px": 22472,
+          "changed_pct": 2.14
+        },
+        "lantern": {
+          "pass": true,
+          "pose": "hold_lantern",
+          "max_diff": 1.0,
+          "changed_px": 169390,
+          "changed_pct": 16.15
+        }
+      }
+    },
+    "viseme_pixel_lock": {
+      "pass": true,
+      "hat_max_diff": 0.0,
+      "eye_max_diff_on_visemes": 0.0,
+      "mouth_deltas": {
+        "smile": 0.2185,
+        "M_B_P": 0.9335,
+        "E_I": 0.8853,
+        "A": 0.8941,
+        "O_U": 0.8545,
+        "gasp": 0.8627,
+        "laugh": 0.8674
+      }
+    },
+    "gaze_shift_test": {
+      "pass": true,
+      "outer_eye_rim_diff": 0.0,
+      "eye_socket_ssim": 0.936,
+      "iris_shift_px": 1.278
+    },
+    "forage_reach_basket": {
+      "pass": true,
+      "basket_alpha_area": 20604,
+      "forage_lower_alpha": 181141
+    },
+    "extreme_rotation_alpha_holes": {
+      "pass": true,
+      "cases": {
+        "extreme_combined_tilt": {
+          "pass": true,
+          "interior_holes": []
+        },
+        "extreme_hat_flower_tilt": {
+          "pass": true,
+          "interior_holes": []
+        }
+      }
+    },
+    "active_blink_eyelid_override": {
+      "pass": true,
+      "states": {
+        "open": {
+          "pass": true,
+          "eye_diff_vs_open": 0.9787,
+          "eye_ssim_vs_open": 0.6937,
+          "eye_ssim_vs_closed_happy": 1.0
+        },
+        "wide": {
+          "pass": true,
+          "eye_diff_vs_open": 0.9787,
+          "eye_ssim_vs_open": 0.6937,
+          "eye_ssim_vs_closed_happy": 1.0
+        }
+      }
+    }
+  },
+  "benchmarks_and_sheets": {
+    "pass": true,
+    "bench_clips": {
+      "tech_a_articulated.mp4": {
+        "pass": true,
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "decode_ok": true
+      },
+      "tech_b_mesh_cage.mp4": {
+        "pass": true,
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "decode_ok": true
+      },
+      "tech_c_frame_by_frame.mp4": {
+        "pass": true,
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "decode_ok": true
+      },
+      "tech_d_hybrid.mp4": {
+        "pass": true,
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "decode_ok": true
+      }
+    },
+    "docs_ok": true,
+    "sheets": {
+      "PLANCHE_POSES_CANONIQUES_V8": {
+        "pass": true,
+        "png_size": [
+          2560,
+          1600
+        ],
+        "jpg_kb": 771.4
+      },
+      "PLANCHE_EXPRESSIONS_CANONIQUES_V8": {
+        "pass": true,
+        "png_size": [
+          2560,
+          1600
+        ],
+        "jpg_kb": 974.4
+      }
+    }
+  }
+}

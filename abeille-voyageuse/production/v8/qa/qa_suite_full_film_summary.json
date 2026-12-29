@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2026-12-28T21:02:47Z",
+  "mode": "full_film",
+  "overall_pass": true,
+  "results": [
+    {
+      "module": "verify_baselines_readonly_v8",
+      "status": "PASS",
+      "pass": true,
+      "returncode": 0
+    },
+    {
+      "module": "qa_full_film_v8",
+      "status": "PASS",
+      "pass": true,
+      "returncode": 0
+    }
+  ]
+}

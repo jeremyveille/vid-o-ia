@@ -1,0 +1,99 @@
+{
+  "timestamp_utc": "2026-12-28T20:57:30Z",
+  "overall_pass": true,
+  "audio_master": {
+    "pass": true,
+    "probe": {
+      "duration_s": 29.0,
+      "faststart": true,
+      "video": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "nb_frames": 870,
+        "duration_s": 29.0
+      },
+      "audio_streams_count": 1,
+      "audio": {
+        "codec_name": "aac",
+        "sample_rate": 48000,
+        "channels": 2,
+        "language": "fra",
+        "duration_s": 29.0
+      },
+      "av_duration_diff_s": 0.0
+    },
+    "decode_ok": true,
+    "decode_err": "",
+    "loudness": {
+      "integrated_lufs": -15.9,
+      "lra_lu": 6.7,
+      "true_peak_dbtp": -1.5
+    },
+    "scan": {
+      "frames_decoded": 870,
+      "mid_black_frames": 0,
+      "unexpected_flashes": 0,
+      "flash_details": [],
+      "max_consec_freeze_frames": 1,
+      "freeze_violations": [],
+      "diff_mean": 1.853,
+      "diff_p95": 3.221
+    }
+  },
+  "silent_master": {
+    "pass": true,
+    "probe": {
+      "duration_s": 29.0,
+      "faststart": true,
+      "video": {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "nb_frames": 870,
+        "duration_s": 29.0
+      },
+      "audio_streams_count": 0,
+      "audio": null,
+      "av_duration_diff_s": null
+    },
+    "decode_ok": true,
+    "decode_err": "",
+    "scan": {
+      "frames_decoded": 870,
+      "mid_black_frames": 0,
+      "unexpected_flashes": 0,
+      "flash_details": [],
+      "max_consec_freeze_frames": 1,
+      "freeze_violations": [],
+      "diff_mean": 1.853,
+      "diff_p95": 3.221
+    }
+  },
+  "telemetry_checks": {
+    "beats_count": 10,
+    "beats_ok": true,
+    "beat7_peak_petal_dip_px": 17.4124,
+    "beat7_ok": true,
+    "beat8_min_basket_alpha_area": 20498,
+    "beat8_basket_continuity": 1.0,
+    "beat8_ok": true,
+    "max_jerk_px_f3": 0.91524,
+    "jerk_ok": true,
+    "lip_sync_lag_frames": 0,
+    "silent_mouth_closed_ratio": 1.0,
+    "lipsync_ok": true
+  },
+  "qa_sheet": {
+    "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v8\\qa\\pilot_v8_qa_sheet.jpg",
+    "kb": 240.3
+  }
+}
