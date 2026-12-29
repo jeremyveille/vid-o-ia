@@ -47,6 +47,17 @@ abeille-voyageuse/ghibli_film/audio/
 abeille-voyageuse/ghibli_film/chapters_ghibli/
 abeille-voyageuse/ghibli_film/backups_shutdown/
 abeille-voyageuse/ghibli_film/_tmp_render/
+abeille-voyageuse/ghibli_film/_tmp_v3/
+abeille-voyageuse/ghibli_film/qa_ch06_integration_v2_contact_sheet.jpg
+abeille-voyageuse/production/**/*.png
+abeille-voyageuse/production/**/*.jpg
+abeille-voyageuse/production/**/*.jpeg
+abeille-voyageuse/production/**/_tmp*/
+abeille-voyageuse/production/**/_sfx_cache/
+abeille-voyageuse/production/**/cuts.json
+abeille-voyageuse/production/**/*_cuts.json
+abeille-voyageuse/production/**/dialogue_telemetry.json
+abeille-voyageuse/production/**/*_dialogue_telemetry.json
 abeille-voyageuse/out/
 tts-audio-suite-studio/backups/
 tts-audio-suite-studio/outputs_abeille_voyageuse/
