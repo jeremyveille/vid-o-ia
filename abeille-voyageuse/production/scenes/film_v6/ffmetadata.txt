@@ -1,0 +1,108 @@
+;FFMETADATA1
+title=L'Abeille Voyageuse (Animation 2D V6)
+artist=Anjou Edition / Studio Local
+[CHAPTER]
+TIMEBASE=1/30
+START=0
+END=1020
+title=Scene 01 - Ouverture, Prairie & Ruches de Lili
+[CHAPTER]
+TIMEBASE=1/30
+START=1020
+END=1740
+title=Scene 02 - Préparation & Porte « À l'aventure ! »
+[CHAPTER]
+TIMEBASE=1/30
+START=1740
+END=2400
+title=Scene 03 - Envol sur les Collines Dorées
+[CHAPTER]
+TIMEBASE=1/30
+START=2400
+END=3060
+title=Scene 04 - Jardins Parfumés & Ancienne Fontaine
+[CHAPTER]
+TIMEBASE=1/30
+START=3060
+END=3600
+title=Scene 05 - Découverte & Immersion Coquelicots (Pilote V6 P1–P4)
+[CHAPTER]
+TIMEBASE=1/30
+START=3600
+END=4110
+title=Scene 06 - Rencontre, Butinage & Envol Coquelicots (Pilote V6 P5–P7)
+[CHAPTER]
+TIMEBASE=1/30
+START=4110
+END=4950
+title=Scene 07 - Les Tulipes Ballerines Rigolotes
+[CHAPTER]
+TIMEBASE=1/30
+START=4950
+END=5670
+title=Scene 08 - Les Marguerites Timides
+[CHAPTER]
+TIMEBASE=1/30
+START=5670
+END=6330
+title=Scene 09 - Les Roses Confiture
+[CHAPTER]
+TIMEBASE=1/30
+START=6330
+END=7290
+title=Scene 10 - La Sagesse du Vieux Tournesol
+[CHAPTER]
+TIMEBASE=1/30
+START=7290
+END=7950
+title=Scene 11 - Belles Découvertes : Cascade & Carte
+[CHAPTER]
+TIMEBASE=1/30
+START=7950
+END=8730
+title=Scene 12 - Nouveaux Amis & Pique-Nique
+[CHAPTER]
+TIMEBASE=1/30
+START=8730
+END=9510
+title=Scene 13 - La Fleur Rose Fatiguée
+[CHAPTER]
+TIMEBASE=1/30
+START=9510
+END=10230
+title=Scene 14 - Le Réveil des Marguerites
+[CHAPTER]
+TIMEBASE=1/30
+START=10230
+END=11070
+title=Scene 15 - Le Papillon Violet Perdu
+[CHAPTER]
+TIMEBASE=1/30
+START=11070
+END=11867
+title=Scene 16 - Coucher de Soleil & Goutte de Miel
+[CHAPTER]
+TIMEBASE=1/30
+START=11867
+END=12827
+title=Scene 17 - Le Secret des Coquelicots
+[CHAPTER]
+TIMEBASE=1/30
+START=12827
+END=14000
+title=Scene 18 - Nuit Étoilée, Lanterne & 3 Médaillons
+[CHAPTER]
+TIMEBASE=1/30
+START=14000
+END=15080
+title=Scene 19 - Les Aventures aux Quatre Saisons
+[CHAPTER]
+TIMEBASE=1/30
+START=15080
+END=16228
+title=Scene 20 - Épilogue & Morale Finale
+[CHAPTER]
+TIMEBASE=1/30
+START=16228
+END=17068
+title=Scene 21 - Générique Officiel Cinématographique

@@ -1,0 +1,27 @@
+{
+  "completed": {
+    "orientations": [
+      "three_quarter_r",
+      "front",
+      "three_quarter_l",
+      "profile_r",
+      "profile_l",
+      "three_quarter_back_r",
+      "three_quarter_back_l",
+      "back",
+      "high_angle",
+      "low_angle"
+    ],
+    "variants": [
+      "fly",
+      "hold_lantern",
+      "winter_bonnet",
+      "laugh",
+      "read_map",
+      "hug_poppy",
+      "landing_prep",
+      "forage_reach",
+      "sleep"
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "version": "6.0",
+  "fps": 30,
+  "total_frames": 1050,
+  "total_duration_s": 35.0,
+  "splits": {
+    "sc_05": {
+      "file": "sc_05_raw.mp4",
+      "start_frame": 0,
+      "end_frame_exclusive": 540,
+      "frame_count": 540,
+      "duration_s": 18.0,
+      "plans": [
+        "01_depart",
+        "02_decouverte",
+        "03_emerveillement",
+        "04_immersion"
+      ],
+      "faded": false
+    },
+    "sc_06": {
+      "file": "sc_06_raw.mp4",
+      "start_frame": 540,
+      "end_frame_exclusive": 1050,
+      "frame_count": 510,
+      "duration_s": 17.0,
+      "plans": [
+        "05_rencontre",
+        "06_butinage",
+        "07_contemplation"
+      ],
+      "faded": false
+    }
+  },
+  "plans": [
+    {
+      "id": "01_depart",
+      "start_s": 0.0,
+      "end_s": 4.0,
+      "start_frame": 0,
+      "end_frame_exclusive": 120
+    },
+    {
+      "id": "02_decouverte",
+      "start_s": 4.0,
+      "end_s": 9.0,
+      "start_frame": 120,
+      "end_frame_exclusive": 270
+    },
+    {
+      "id": "03_emerveillement",
+      "start_s": 9.0,
+      "end_s": 13.0,
+      "start_frame": 270,
+      "end_frame_exclusive": 390
+    },
+    {
+      "id": "04_immersion",
+      "start_s": 13.0,
+      "end_s": 18.0,
+      "start_frame": 390,
+      "end_frame_exclusive": 540
+    },
+    {
+      "id": "05_rencontre",
+      "start_s": 18.0,
+      "end_s": 25.0,
+      "start_frame": 540,
+      "end_frame_exclusive": 750
+    },
+    {
+      "id": "06_butinage",
+      "start_s": 25.0,
+      "end_s": 31.0,
+      "start_frame": 750,
+      "end_frame_exclusive": 930
+    },
+    {
+      "id": "07_contemplation",
+      "start_s": 31.0,
+      "end_s": 35.0,
+      "start_frame": 930,
+      "end_frame_exclusive": 1050
+    }
+  ],
+  "hard_cuts": [
+    120,
+    270,
+    390,
+    540,
+    750,
+    930
+  ],
+  "dialogue_intervals": [
+    {
+      "speaker": "Lili",
+      "plan": "03_emerveillement",
+      "start_s": 10.15,
+      "end_s": 10.57,
+      "audio": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots_v4\\audio\\lili_oh_gasp_qwen3_48k.wav"
+    },
+    {
+      "speaker": "Lili",
+      "plan": "05_rencontre",
+      "start_s": 18.7,
+      "end_s": 21.4769,
+      "audio": "C:\\Users\\jerem\\vidéo ia\\tts-audio-suite-studio\\outputs_abeille_voyageuse\\02_lili_coquelicots_emerveillement_qwen3_vd.wav"
+    },
+    {
+      "speaker": "Coquelicots",
+      "plan": "05_rencontre",
+      "start_s": 21.55,
+      "end_s": 25.2,
+      "audio": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots_v4\\audio\\fleurs_bienvenue_48k.wav"
+    }
+  ],
+  "stems": {
+    "bgm": "stem_bgm_v6.wav",
+    "vo_lili": "stem_vo_lili_v6.wav",
+    "vo_fleurs": "stem_vo_fleurs_v6.wav",
+    "sfx_amb": "stem_sfx_amb_v6.wav"
+  },
+  "loudness_master": {
+    "input_i": "-16.21",
+    "input_tp": "-1.10",
+    "input_lra": "8.60",
+    "input_thresh": "-26.29",
+    "output_i": "-16.45",
+    "output_tp": "-1.25",
+    "output_lra": "7.50",
+    "output_thresh": "-26.53",
+    "normalization_type": "dynamic",
+    "target_offset": "0.45"
+  }
+}

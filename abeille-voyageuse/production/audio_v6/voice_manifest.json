@@ -1,0 +1,1476 @@
+{
+  "version": "6.0",
+  "sample_rate": 48000,
+  "channels": 1,
+  "pcm_format": "pcm_s16le",
+  "total_lines": 53,
+  "lines": {
+    "tts_s02_lili_depart": {
+      "scene_id": "sc_02",
+      "scene_number": 2,
+      "line_index": 0,
+      "v6_tts_id": "tts_s02_lili_depart",
+      "speaker": "Lili",
+      "text": "Aujourd'hui, je pars à l'aventure !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s02_lili_depart.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s02_lili_depart.wav",
+      "spoken_text": "Aujourd'hui, je pars à l'aventure !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent with completely natural French pronunciation, bright sweet lively cartoon heroine tone, warm encouraging joyful energy.",
+      "seed": 5132,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 2.6555,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 2.6555
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -3.4
+      }
+    },
+    "tts_s01_narratrice_1": {
+      "scene_id": "sc_01",
+      "scene_number": 1,
+      "line_index": 0,
+      "v6_tts_id": "tts_s01_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Dans une grande prairie baignée de lumière dorée, nichée parmi la lavande et les fleurs sauvages, vivait Lili, une petite abeille curieuse au cœur rempli de rêves.",
+      "orig_asset": "assets/audio/multivoice/ch_01_seg_01_narratrice.mp3",
+      "orig_status": "existing_or_upgrade",
+      "mode": "reused_validated",
+      "source_path": "C:\\Users\\jerem\\vidéo ia\\tts-audio-suite-studio\\outputs_abeille_voyageuse\\04_narratrice_conte_prairie_qwen3_vd.wav",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s01_narratrice_1.wav",
+      "spoken_text": "Au milieu d'une immense prairie couverte de fleurs sauvages vivait une petite abeille nommée Lili.",
+      "engine": "Qwen3-TTS-1.7B-VD (validated)",
+      "duration_s": 6.6429,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 6.6429
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -3.3
+      }
+    },
+    "tts_s01_narratrice_2": {
+      "scene_id": "sc_01",
+      "scene_number": 1,
+      "line_index": 1,
+      "v6_tts_id": "tts_s01_narratrice_2",
+      "speaker": "Narratrice",
+      "text": "Chaque matin, en regardant par-delà les collines, Lili rêvait de découvrir le vaste monde et toutes ses fleurs.",
+      "orig_asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/04_narratrice_conte_prairie_qwen3_vd.wav",
+      "orig_status": "validated_plus_line",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s01_narratrice_2.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s01_narratrice_2.wav",
+      "spoken_text": "Chaque matin, en regardant par-delà les collines, Lili rêvait de découvrir le vaste monde et toutes ses fleurs.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5138,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 8.5633,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 8.5633
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.0
+      }
+    },
+    "tts_s02_narratrice_1": {
+      "scene_id": "sc_02",
+      "scene_number": 2,
+      "line_index": 1,
+      "v6_tts_id": "tts_s02_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Avec son chapeau de paille fleuri, son petit sac à dos, sa carte froissée et un pot de miel doré, Lili franchit la porte du grand départ.",
+      "orig_asset": "assets/audio/multivoice/ch_02_seg_01_narratrice.mp3",
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s02_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s02_narratrice_1.wav",
+      "spoken_text": "Avec son chapeau de paille fleuri, son petit sac à dos, sa carte froissée et un pot de miel doré, Lili franchit la porte du grand départ.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5138,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 8.8696,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 8.8696
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.8
+      }
+    },
+    "tts_s03_narratrice_1": {
+      "scene_id": "sc_03",
+      "scene_number": 3,
+      "line_index": 0,
+      "v6_tts_id": "tts_s03_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Elle traversa des collines dorées et survola des rivières brillantes où la lumière dansait sur l'eau.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s03_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s03_narratrice_1.wav",
+      "spoken_text": "Elle traversa des collines dorées et survola des rivières brillantes où la lumière dansait sur l'eau.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5139,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 7.654,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 7.654
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.1,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s04_narratrice_1": {
+      "scene_id": "sc_04",
+      "scene_number": 4,
+      "line_index": 0,
+      "v6_tts_id": "tts_s04_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Puis elle découvrit des jardins parfumés, rafraîchis par le chant cristallin d'une ancienne fontaine.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s04_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s04_narratrice_1.wav",
+      "spoken_text": "Puis elle découvrit des jardins parfumés, rafraîchis par le chant cristallin d'une ancienne fontaine.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5140,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 7.0455,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 7.0455
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -3.0
+      }
+    },
+    "tts_s04_lili_curiosite": {
+      "scene_id": "sc_04",
+      "scene_number": 4,
+      "line_index": 1,
+      "v6_tts_id": "tts_s04_lili_curiosite",
+      "speaker": "Lili",
+      "text": "Oh, quelle fraîcheur ! Et ce parfum là-bas... qu'est-ce que cela peut bien être ?",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s04_lili_curiosite.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s04_lili_curiosite.wav",
+      "spoken_text": "Oh, quelle fraîcheur ! Et ce parfum là-bas... qu'est-ce que cela peut bien être ?",
+      "voice_instruction": "Cute curious young French girl voice, female child age 8, pure native Parisian French accent, bright animated cartoon heroine tone, gentle wonder and playful curiosity.",
+      "seed": 5101,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 5.0408,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 5.0408
+      },
+      "volumedetect": {
+        "mean_volume_db": -18.2,
+        "max_volume_db": -1.5
+      }
+    },
+    "pilot_oh_gasp": {
+      "scene_id": "sc_05",
+      "scene_number": 5,
+      "line_index": 0,
+      "v6_tts_id": "pilot_oh_gasp",
+      "speaker": "Lili",
+      "text": "Oh… !",
+      "orig_asset": "production/scenes/pilote_coquelicots_v4/audio/lili_oh_gasp_qwen3_48k.wav",
+      "orig_status": "existing_validated",
+      "mode": "handoff_baked",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots_v4\\audio\\lili_oh_gasp_qwen3_48k.wav",
+      "spoken_text": "Oh… !",
+      "engine": "Qwen3-TTS-1.7B-VD (pilote_v6_handoff)",
+      "duration_s": 0.42,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_s": 0.42
+      },
+      "volumedetect": {
+        "mean_volume_db": -22.3,
+        "max_volume_db": -9.1
+      }
+    },
+    "pilot_lili_poppies": {
+      "scene_id": "sc_06",
+      "scene_number": 6,
+      "line_index": 0,
+      "v6_tts_id": "pilot_lili_poppies",
+      "speaker": "Lili",
+      "text": "Oh... vous êtes encore plus beaux que dans mes rêves !",
+      "orig_asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/02_lili_coquelicots_emerveillement_qwen3_vd.wav",
+      "orig_status": "existing_validated",
+      "mode": "handoff_baked",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\tts-audio-suite-studio\\outputs_abeille_voyageuse\\02_lili_coquelicots_emerveillement_qwen3_vd.wav",
+      "spoken_text": "Oh ! Vous êtes encore plus beaux que dans mes rêves !",
+      "engine": "Qwen3-TTS-1.7B-VD (pilote_v6_handoff)",
+      "duration_s": 2.7769,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 2.7769
+      },
+      "volumedetect": {
+        "mean_volume_db": -18.6,
+        "max_volume_db": -4.1
+      }
+    },
+    "pilot_fleurs_bienvenue": {
+      "scene_id": "sc_06",
+      "scene_number": 6,
+      "line_index": 1,
+      "v6_tts_id": "pilot_fleurs_bienvenue",
+      "speaker": "Coquelicots",
+      "text": "Bienvenue dans notre champ doré, petite abeille !",
+      "orig_asset": "production/scenes/pilote_coquelicots_v4/audio/fleurs_bienvenue_48k.wav",
+      "orig_status": "existing_validated",
+      "mode": "handoff_baked",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots_v4\\audio\\fleurs_bienvenue_48k.wav",
+      "spoken_text": "Bienvenue dans notre champ doré, petite abeille !",
+      "engine": "ChatterBox-23L-v3 (pilote_v6_handoff)",
+      "duration_s": 4.152,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 2,
+        "duration_s": 4.152
+      },
+      "volumedetect": {
+        "mean_volume_db": -25.3,
+        "max_volume_db": -9.6
+      }
+    },
+    "tts_s07_narratrice_1": {
+      "scene_id": "sc_07",
+      "scene_number": 7,
+      "line_index": 0,
+      "v6_tts_id": "tts_s07_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Plus loin, elle rencontra des tulipes multicolores qui racontaient des histoires rigolotes.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s07_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s07_narratrice_1.wav",
+      "spoken_text": "Plus loin, elle rencontra des tulipes multicolores qui racontaient des histoires rigolotes.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5143,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 5.5546,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 5.5546
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.1,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s07_tulipe_1": {
+      "scene_id": "sc_07",
+      "scene_number": 7,
+      "line_index": 1,
+      "v6_tts_id": "tts_s07_tulipe_1",
+      "speaker": "Tulipe 1",
+      "text": "Il était une fois une tulipe qui voulait devenir ballerine...",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s07_tulipe_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s07_tulipe_1.wav",
+      "spoken_text": "Il était une fois une tulipe qui voulait devenir ballerine...",
+      "voice_instruction": "Playful cheerful young French woman voice, female age 20, pure native Parisian French accent, bright smiling fairytale flower storyteller tone, lively comedic pacing.",
+      "seed": 5208,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 2.7858,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 2.7858
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.5
+      }
+    },
+    "tts_s07_tulipe_2": {
+      "scene_id": "sc_07",
+      "scene_number": 7,
+      "line_index": 2,
+      "v6_tts_id": "tts_s07_tulipe_2",
+      "speaker": "Tulipe 2",
+      "text": "Et elle dansait même sous la pluie ! Hihi !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s07_tulipe_2.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s07_tulipe_2.wav",
+      "spoken_text": "Et elle dansait même sous la pluie ! Hihi !",
+      "voice_instruction": "Bubbly mischievous young French girl voice, female age 15, pure native Parisian French accent, light sparkling cheerful tone with a playful giggle.",
+      "seed": 5210,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 3.4276,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 3.4276
+      },
+      "volumedetect": {
+        "mean_volume_db": -18.3,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s07_lili_rire": {
+      "scene_id": "sc_07",
+      "scene_number": 7,
+      "line_index": 3,
+      "v6_tts_id": "tts_s07_lili_rire",
+      "speaker": "Lili",
+      "text": "Ahahah ! Quelle histoire drôlissime !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s07_lili_rire.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s07_lili_rire.wav",
+      "spoken_text": "Ahahah ! Quelle histoire drôlissime !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent, bright bursting joyful laughter and amused lively cartoon heroine energy.",
+      "seed": 5119,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 3.0251,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 3.0251
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.0
+      }
+    },
+    "tts_s08_narratrice_1": {
+      "scene_id": "sc_08",
+      "scene_number": 8,
+      "line_index": 0,
+      "v6_tts_id": "tts_s08_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Puis des marguerites timides qui aimaient les compliments.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s08_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s08_narratrice_1.wav",
+      "spoken_text": "Puis des marguerites timides qui aimaient les compliments.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5144,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 5.0019,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 5.0019
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -4.1
+      }
+    },
+    "tts_s08_lili_compliment": {
+      "scene_id": "sc_08",
+      "scene_number": 8,
+      "line_index": 1,
+      "v6_tts_id": "tts_s08_lili_compliment",
+      "speaker": "Lili",
+      "text": "Vous êtes toutes magnifiques !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s08_lili_compliment.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s08_lili_compliment.wav",
+      "spoken_text": "Vous êtes toutes magnifiques !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent with completely natural French pronunciation, bright sweet lively cartoon heroine tone, warm encouraging joyful energy.",
+      "seed": 5108,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 1.4519,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 1.4519
+      },
+      "volumedetect": {
+        "mean_volume_db": -21.3,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s08_marguerite_timide": {
+      "scene_id": "sc_08",
+      "scene_number": 8,
+      "line_index": 2,
+      "v6_tts_id": "tts_s08_marguerite_timide",
+      "speaker": "Marguerite 1",
+      "text": "Oh... merci ! Tu es si gentille...",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s08_marguerite_timide.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s08_marguerite_timide.wav",
+      "spoken_text": "Oh... merci ! Tu es si gentille...",
+      "voice_instruction": "Soft shy sweet young French girl voice, female age 12, pure native Parisian French accent, gentle timid blushing fairytale flower tone, tender warm gratitude.",
+      "seed": 5327,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 5.7555,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 5.7555
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -4.3
+      }
+    },
+    "tts_s08_narratrice_2": {
+      "scene_id": "sc_08",
+      "scene_number": 8,
+      "line_index": 3,
+      "v6_tts_id": "tts_s08_narratrice_2",
+      "speaker": "Narratrice",
+      "text": "Lili se fait des amies partout où elle passe.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s08_narratrice_2.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s08_narratrice_2.wav",
+      "spoken_text": "Lili se fait des amies partout où elle passe.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5145,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 3.0799,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 3.0799
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.2
+      }
+    },
+    "tts_s09_narratrice_1": {
+      "scene_id": "sc_09",
+      "scene_number": 9,
+      "line_index": 0,
+      "v6_tts_id": "tts_s09_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Des roses élégantes qui sentaient la confiture sucrée.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s09_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s09_narratrice_1.wav",
+      "spoken_text": "Des roses élégantes qui sentaient la confiture sucrée.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5145,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.2607,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.2607
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -3.3
+      }
+    },
+    "tts_s09_lili_roses": {
+      "scene_id": "sc_09",
+      "scene_number": 9,
+      "line_index": 1,
+      "v6_tts_id": "tts_s09_lili_roses",
+      "speaker": "Lili",
+      "text": "Wouah ! Vous sentez si bon ! Comme de la confiture ! Un parfum si doux, si sucré... j'adore !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s09_lili_roses.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s09_lili_roses.wav",
+      "spoken_text": "Wouah ! Vous sentez si bon ! Comme de la confiture ! Un parfum si doux, si sucré... j'adore !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent, delighted enchanted warm cartoon heroine tone, smelling sweet flowers with joy.",
+      "seed": 5102,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 8.7578,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 8.7578
+      },
+      "volumedetect": {
+        "mean_volume_db": -18.4,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s10_narratrice_1": {
+      "scene_id": "sc_10",
+      "scene_number": 10,
+      "line_index": 0,
+      "v6_tts_id": "tts_s10_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Et même un vieux tournesol géant qui connaissait tous les secrets du soleil.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s10_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s10_narratrice_1.wav",
+      "spoken_text": "Et même un vieux tournesol géant qui connaissait tous les secrets du soleil.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5137,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.9051,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.9051
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.4,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s10_tournesol_1": {
+      "scene_id": "sc_10",
+      "scene_number": 10,
+      "line_index": 1,
+      "v6_tts_id": "tts_s10_tournesol_1",
+      "speaker": "Vieux Tournesol",
+      "text": "Bienvenue, petite abeille ! Tu veux connaître les secrets du soleil ?",
+      "orig_asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/03_vieux_tournesol_sagesse_qwen3_vd.wav",
+      "orig_status": "validated_or_extended",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s10_tournesol_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s10_tournesol_1.wav",
+      "spoken_text": "Bienvenue, petite abeille ! Tu veux connaître les secrets du soleil ?",
+      "voice_instruction": "Warm elderly French grandfather voice, male age 75, deep gentle baritone, pure native Parisian French accent with crisp natural French pronunciation and zero foreign accent, wise affectionate storyteller, slow calm pacing with gentle pauses.",
+      "seed": 5119,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.3506,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.3506
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.4
+      }
+    },
+    "tts_s10_tournesol_2": {
+      "scene_id": "sc_10",
+      "scene_number": 10,
+      "line_index": 2,
+      "v6_tts_id": "tts_s10_tournesol_2",
+      "speaker": "Vieux Tournesol",
+      "text": "Le soleil donne la vie, la chaleur, la lumière... Il réveille chaque fleur et chaque cœur. Regarde bien chaque matin, et tu comprendras ses petits miracles.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "reused_validated",
+      "source_path": "C:\\Users\\jerem\\vidéo ia\\tts-audio-suite-studio\\outputs_abeille_voyageuse\\03_vieux_tournesol_sagesse_qwen3_vd.wav",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s10_tournesol_2.wav",
+      "spoken_text": "Le soleil donne la vie, la chaleur et la lumière... Regarde bien chaque matin, petite Lili, et tu comprendras ses petits miracles.",
+      "engine": "Qwen3-TTS-1.7B-VD (validated)",
+      "duration_s": 11.4488,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 11.4488
+      },
+      "volumedetect": {
+        "mean_volume_db": -19.0,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s11_narratrice_1": {
+      "scene_id": "sc_11",
+      "scene_number": 11,
+      "line_index": 0,
+      "v6_tts_id": "tts_s11_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Chaque jour apportait une nouvelle aventure... et de belles découvertes.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s11_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s11_narratrice_1.wav",
+      "spoken_text": "Chaque jour apportait une nouvelle aventure... et de belles découvertes.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5138,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 6.3266,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 6.3266
+      },
+      "volumedetect": {
+        "mean_volume_db": -20.2,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s11_lili_carte": {
+      "scene_id": "sc_11",
+      "scene_number": 11,
+      "line_index": 1,
+      "v6_tts_id": "tts_s11_lili_carte",
+      "speaker": "Lili",
+      "text": "Regardons ma carte... Oh ! Une cascade secrète !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s11_lili_carte.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s11_lili_carte.wav",
+      "spoken_text": "Regardons ma carte... Oh ! Une cascade secrète !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent with completely natural French pronunciation, bright sweet lively cartoon heroine tone, warm encouraging joyful energy.",
+      "seed": 5113,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 3.7698,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 3.7698
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -1.6
+      }
+    },
+    "tts_s12_narratrice_1": {
+      "scene_id": "sc_12",
+      "scene_number": 12,
+      "line_index": 0,
+      "v6_tts_id": "tts_s12_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "De nouveaux amis... et des moments de bonheur ! Avec son cœur curieux et son âme joyeuse, Lili l'abeille voyageuse continue d'explorer le monde des fleurs.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s12_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s12_narratrice_1.wav",
+      "spoken_text": "De nouveaux amis... et des moments de bonheur ! Avec son cœur curieux et son âme joyeuse, Lili l'abeille voyageuse continue d'explorer le monde des fleurs.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5139,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 10.0705,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 10.0705
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.5,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s12_lili_amis": {
+      "scene_id": "sc_12",
+      "scene_number": 12,
+      "line_index": 1,
+      "v6_tts_id": "tts_s12_lili_amis",
+      "speaker": "Lili",
+      "text": "Je rencontre de nouveaux amis ! Chaque voyage remplit mon cœur de bonheur !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s12_lili_amis.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s12_lili_amis.wav",
+      "spoken_text": "Je rencontre de nouveaux amis ! Chaque voyage remplit mon cœur de bonheur !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent with completely natural French pronunciation, bright sweet lively cartoon heroine tone, warm encouraging joyful energy.",
+      "seed": 5107,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.809,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.809
+      },
+      "volumedetect": {
+        "mean_volume_db": -18.8,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s13_narratrice_1": {
+      "scene_id": "sc_13",
+      "scene_number": 13,
+      "line_index": 0,
+      "v6_tts_id": "tts_s13_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Parfois, Lili aidait les fleurs fatiguées à retrouver leur pollen.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s13_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s13_narratrice_1.wav",
+      "spoken_text": "Parfois, Lili aidait les fleurs fatiguées à retrouver leur pollen.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5140,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.8831,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.8831
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -5.1
+      }
+    },
+    "tts_s13_fleur_fatiguee": {
+      "scene_id": "sc_13",
+      "scene_number": 13,
+      "line_index": 1,
+      "v6_tts_id": "tts_s13_fleur_fatiguee",
+      "speaker": "Fleur rose",
+      "text": "Je suis si fatiguée... Je n'ai plus de pollen...",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s13_fleur_fatiguee.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s13_fleur_fatiguee.wav",
+      "spoken_text": "Je suis si fatiguée... Je n'ai plus de pollen...",
+      "voice_instruction": "Gentle delicate young French woman voice, female age 22, pure native Parisian French accent, soft weary tired low-energy tone, slow fragile pacing.",
+      "seed": 5423,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.8497,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.8497
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.6,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s13_lili_aide": {
+      "scene_id": "sc_13",
+      "scene_number": 13,
+      "line_index": 2,
+      "v6_tts_id": "tts_s13_lili_aide",
+      "speaker": "Lili",
+      "text": "Ne t'inquiète pas, je vais t'aider !",
+      "orig_asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/01_lili_pollen_magique_qwen3_vd.wav",
+      "orig_status": "validated_existing",
+      "mode": "reused_validated",
+      "source_path": "C:\\Users\\jerem\\vidéo ia\\tts-audio-suite-studio\\outputs_abeille_voyageuse\\01_lili_pollen_magique_qwen3_vd.wav",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s13_lili_aide.wav",
+      "spoken_text": "Ne t'inquiète pas, je vais t'aider ! Un peu de pollen magique, et hop !",
+      "engine": "Qwen3-TTS-1.7B-VD (validated)",
+      "duration_s": 4.3027,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.3027
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -4.0
+      }
+    },
+    "tts_s13_fleur_merci": {
+      "scene_id": "sc_13",
+      "scene_number": 13,
+      "line_index": 3,
+      "v6_tts_id": "tts_s13_fleur_merci",
+      "speaker": "Fleur rose",
+      "text": "Merci Lili ! Tu es si gentille !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s13_fleur_merci.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s13_fleur_merci.wav",
+      "spoken_text": "Merci Lili ! Tu es si gentille !",
+      "voice_instruction": "Gentle bright young French woman voice, female age 22, pure native Parisian French accent, warm refreshed grateful joyful tone full of renewed energy.",
+      "seed": 5438,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 2.3192,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 2.3192
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -5.7
+      }
+    },
+    "tts_s14_marg_fanee": {
+      "scene_id": "sc_14",
+      "scene_number": 14,
+      "line_index": 0,
+      "v6_tts_id": "tts_s14_marg_fanee",
+      "speaker": "Marguerite",
+      "text": "Je n'ai plus de forces...",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s14_marg_fanee.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s14_marg_fanee.wav",
+      "spoken_text": "Je n'ai plus de forces...",
+      "voice_instruction": "Soft tired young French girl voice, female age 12, pure native Parisian French accent, weak gentle exhausted tone needing rest, slow breathy pacing.",
+      "seed": 5345,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 2.2685,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 2.2685
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s14_lili_pollen": {
+      "scene_id": "sc_14",
+      "scene_number": 14,
+      "line_index": 1,
+      "v6_tts_id": "tts_s14_lili_pollen",
+      "speaker": "Lili",
+      "text": "Un peu de pollen magique et hop ! Tu vas revivre ! Voilà ! Tout le monde est plein d'énergie !",
+      "orig_asset": "assets/audio/multivoice/ch_06_seg_02_lili.mp3",
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s14_lili_pollen.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s14_lili_pollen.wav",
+      "spoken_text": "Un peu de pollen magique et hop ! Tu vas revivre ! Voilà ! Tout le monde est plein d'énergie !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent with completely natural French pronunciation, bright sweet lively cartoon heroine tone, warm encouraging joyful energy.",
+      "seed": 5145,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 7.0713,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 7.0713
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.6,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s14_fleurs_merci": {
+      "scene_id": "sc_14",
+      "scene_number": 14,
+      "line_index": 2,
+      "v6_tts_id": "tts_s14_fleurs_merci",
+      "speaker": "Fleurs",
+      "text": "Quelle énergie ! Merci Lili, petite abeille au grand cœur !",
+      "orig_asset": "tts-audio-suite-studio/outputs_abeille_voyageuse/05_fleurs_merci_chatterbox23l_v3.wav",
+      "orig_status": "validated_existing",
+      "mode": "reused_validated",
+      "source_path": "C:\\Users\\jerem\\vidéo ia\\tts-audio-suite-studio\\outputs_abeille_voyageuse\\05_fleurs_merci_chatterbox23l_v3.wav",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s14_fleurs_merci.wav",
+      "spoken_text": "Merci Lili, petite abeille au grand cœur !",
+      "engine": "ChatterBox-23L-v3 (validated)",
+      "duration_s": 2.3599,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 2.3599
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.2
+      }
+    },
+    "tts_s15_narratrice_1": {
+      "scene_id": "sc_15",
+      "scene_number": 15,
+      "line_index": 0,
+      "v6_tts_id": "tts_s15_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Parfois, elle guidait des papillons perdus.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s15_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s15_narratrice_1.wav",
+      "spoken_text": "Parfois, elle guidait des papillons perdus.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5142,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 3.275,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 3.275
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -3.9
+      }
+    },
+    "tts_s15_papillon_perdu": {
+      "scene_id": "sc_15",
+      "scene_number": 15,
+      "line_index": 1,
+      "v6_tts_id": "tts_s15_papillon_perdu",
+      "speaker": "Papillon violet",
+      "text": "Je suis perdu... Je ne retrouve plus ma prairie...",
+      "orig_asset": "assets/audio/multivoice/ch_07_seg_03_papillon.mp3",
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s15_papillon_perdu.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s15_papillon_perdu.wav",
+      "spoken_text": "Je suis perdu... Je ne retrouve plus ma prairie...",
+      "voice_instruction": "Gentle anxious young French boy voice, male child age 10, pure native Parisian French accent, worried slightly teary lost childlike tone seeking help.",
+      "seed": 5501,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 3.2619,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 3.2619
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.6,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s15_lili_guide": {
+      "scene_id": "sc_15",
+      "scene_number": 15,
+      "line_index": 2,
+      "v6_tts_id": "tts_s15_lili_guide",
+      "speaker": "Lili",
+      "text": "Ne t'inquiète pas, je connais le chemin ! Suis-moi ! On y est presque ! Tu vois ! Ta prairie est là-bas !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s15_lili_guide.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s15_lili_guide.wav",
+      "spoken_text": "Ne t'inquiète pas, je connais le chemin ! Suis-moi ! On y est presque ! Tu vois ! Ta prairie est là-bas !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent with completely natural French pronunciation, bright sweet lively cartoon heroine tone, warm encouraging joyful energy.",
+      "seed": 5116,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 8.7723,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 8.7723
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.1
+      }
+    },
+    "tts_s15_papillon_merci": {
+      "scene_id": "sc_15",
+      "scene_number": 15,
+      "line_index": 3,
+      "v6_tts_id": "tts_s15_papillon_merci",
+      "speaker": "Papillon violet",
+      "text": "Merci Lili ! Tu es la meilleure !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s15_papillon_merci.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s15_papillon_merci.wav",
+      "spoken_text": "Merci Lili ! Tu es la meilleure !",
+      "voice_instruction": "Cheerful relieved young French boy voice, male child age 10, pure native Parisian French accent, happy grateful warm enthusiastic tone after reunion.",
+      "seed": 5532,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 2.7745,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 2.7745
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.3
+      }
+    },
+    "tts_s16_narratrice_1": {
+      "scene_id": "sc_16",
+      "scene_number": 16,
+      "line_index": 0,
+      "v6_tts_id": "tts_s16_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Et certains soirs, elle observait le coucher du soleil...",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s16_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s16_narratrice_1.wav",
+      "spoken_text": "Et certains soirs, elle observait le coucher du soleil...",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5143,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.4844,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.4844
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.2
+      }
+    },
+    "tts_s16_lili_miel": {
+      "scene_id": "sc_16",
+      "scene_number": 16,
+      "line_index": 1,
+      "v6_tts_id": "tts_s16_lili_miel",
+      "speaker": "Lili",
+      "text": "Mmm... qu'elle est douce, cette goutte de miel...",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s16_lili_miel.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s16_lili_miel.wav",
+      "spoken_text": "Mmm... qu'elle est douce, cette goutte de miel...",
+      "voice_instruction": "Cute gentle young French girl voice, female child age 8, pure native Parisian French accent, soft blissful warm relaxed evening tone savoring sweet honey at sunset.",
+      "seed": 5108,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 3.5908,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 3.5908
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.7
+      }
+    },
+    "tts_s16_narratrice_2": {
+      "scene_id": "sc_16",
+      "scene_number": 16,
+      "line_index": 2,
+      "v6_tts_id": "tts_s16_narratrice_2",
+      "speaker": "Narratrice",
+      "text": "Elle respirait le parfum des fleurs, sentait la brise du soir, et son cœur se remplissait de bonheur. Demain, une autre aventure l'attend.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s16_narratrice_2.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s16_narratrice_2.wav",
+      "spoken_text": "Elle respirait le parfum des fleurs, sentait la brise du soir, et son cœur se remplissait de bonheur. Demain, une autre aventure l'attend.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5144,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 12.6058,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 12.6058
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -1.7
+      }
+    },
+    "tts_s17_lili_1": {
+      "scene_id": "sc_17",
+      "scene_number": 17,
+      "line_index": 0,
+      "v6_tts_id": "tts_s17_lili_1",
+      "speaker": "Lili",
+      "text": "Il y a quelque chose de magique chez vous... Je crois que vous êtes mes fleurs préférées !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s17_lili_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s17_lili_1.wav",
+      "spoken_text": "Il y a quelque chose de magique chez vous... Je crois que vous êtes mes fleurs préférées !",
+      "voice_instruction": "Cute tender young French girl voice, female child age 8, pure native Parisian French accent, warm affectionate sincere cartoon heroine tone full of gentle emotion.",
+      "seed": 5111,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 5.4924,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 5.4924
+      },
+      "volumedetect": {
+        "mean_volume_db": -18.5,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s17_narratrice_1": {
+      "scene_id": "sc_17",
+      "scene_number": 17,
+      "line_index": 1,
+      "v6_tts_id": "tts_s17_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Ils lui rappelaient que le monde était fragile, coloré, et merveilleux. Chaque coquelicot est un petit cœur qui bat pour la beauté du monde.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s17_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s17_narratrice_1.wav",
+      "spoken_text": "Ils lui rappelaient que le monde était fragile, coloré, et merveilleux. Chaque coquelicot est un petit cœur qui bat pour la beauté du monde.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent, tender emotional poetic cinema narrator, gentle heartfelt pacing.",
+      "seed": 5144,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 9.3488,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 9.3488
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.0
+      }
+    },
+    "tts_s17_narratrice_2": {
+      "scene_id": "sc_17",
+      "scene_number": 17,
+      "line_index": 2,
+      "v6_tts_id": "tts_s17_narratrice_2",
+      "speaker": "Narratrice",
+      "text": "Lili l'abeille voyageuse garde dans son cœur la magie des coquelicots et la promesse de revenir.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s17_narratrice_2.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s17_narratrice_2.wav",
+      "spoken_text": "Lili l'abeille voyageuse garde dans son cœur la magie des coquelicots et la promesse de revenir.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5145,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 6.5023,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 6.5023
+      },
+      "volumedetect": {
+        "mean_volume_db": -21.4,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s18_lili_monde": {
+      "scene_id": "sc_18",
+      "scene_number": 18,
+      "line_index": 0,
+      "v6_tts_id": "tts_s18_lili_monde",
+      "speaker": "Lili",
+      "text": "Le monde est immense... et chaque fleur possède une histoire.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s18_lili_monde.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s18_lili_monde.wav",
+      "spoken_text": "Le monde est immense... et chaque fleur possède une histoire.",
+      "voice_instruction": "Cute dreamy young French girl voice, female child age 8, pure native Parisian French accent, soft contemplative starry-night wonder, calm gentle poetic pacing.",
+      "seed": 5124,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.1573,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.1573
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -3.9
+      }
+    },
+    "tts_s18_narratrice_1": {
+      "scene_id": "sc_18",
+      "scene_number": 18,
+      "line_index": 1,
+      "v6_tts_id": "tts_s18_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Demain, elle s'envolera vers de nouveaux champs, de nouveaux parfums, de nouvelles rencontres. Elle emportera toujours avec elle sa petite carte, son chapeau fleuri, un brin de courage, un cœur curieux et l'envie de découvrir la beauté du monde.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s18_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s18_narratrice_1.wav",
+      "spoken_text": "Demain, elle s'envolera vers de nouveaux champs, de nouveaux parfums, de nouvelles rencontres. Elle emportera toujours avec elle sa petite carte, son chapeau fleuri, un brin de courage, un cœur curieux et l'envie de découvrir la beauté du monde.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent, soft dreamy starry-night fairytale narrator, calm soothing articulation.",
+      "seed": 5145,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 24.5417,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 24.5417
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -1.7
+      }
+    },
+    "tts_s18_narratrice_2": {
+      "scene_id": "sc_18",
+      "scene_number": 18,
+      "line_index": 2,
+      "v6_tts_id": "tts_s18_narratrice_2",
+      "speaker": "Narratrice",
+      "text": "Car pour Lili l'abeille voyageuse, chaque jour est le début d'un rêve.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s18_narratrice_2.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s18_narratrice_2.wav",
+      "spoken_text": "Car pour Lili l'abeille voyageuse, chaque jour est le début d'un rêve.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5146,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 4.4848,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 4.4848
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.8
+      }
+    },
+    "tts_s19_narratrice_1": {
+      "scene_id": "sc_19",
+      "scene_number": 19,
+      "line_index": 0,
+      "v6_tts_id": "tts_s19_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Depuis ce jour, la petite abeille voyageuse continua de parcourir le monde, apportant joie, pollen et sourires partout où elle passait.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s19_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s19_narratrice_1.wav",
+      "spoken_text": "Depuis ce jour, la petite abeille voyageuse continua de parcourir le monde, apportant joie, pollen et sourires partout où elle passait.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5146,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 10.1416,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 10.1416
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.1,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s19_narratrice_2": {
+      "scene_id": "sc_19",
+      "scene_number": 19,
+      "line_index": 1,
+      "v6_tts_id": "tts_s19_narratrice_2",
+      "speaker": "Narratrice",
+      "text": "Au printemps, en été, en automne, en hiver... Et quand le vent souffle doucement dans les champs de coquelicots, on peut parfois entendre le léger bourdonnement de Lili, l'abeille voyageuse.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s19_narratrice_2.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s19_narratrice_2.wav",
+      "spoken_text": "Au printemps, en été, en automne, en hiver... Et quand le vent souffle doucement dans les champs de coquelicots, on peut parfois entendre le léger bourdonnement de Lili, l'abeille voyageuse.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5147,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 13.5303,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 13.5303
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -2.3
+      }
+    },
+    "tts_s19_lili_bzzz": {
+      "scene_id": "sc_19",
+      "scene_number": 19,
+      "line_index": 2,
+      "v6_tts_id": "tts_s19_lili_bzzz",
+      "speaker": "Lili",
+      "text": "Bzzz...",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s19_lili_bzzz.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s19_lili_bzzz.wav",
+      "spoken_text": "Bzzz... bzzz...",
+      "voice_instruction": "Cute playful young French girl voice, female child age 8, pure native Parisian French accent, soft gentle happy bee humming sound at twilight.",
+      "seed": 5105,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 3.8792,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 3.8792
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.0,
+        "max_volume_db": -7.3
+      }
+    },
+    "tts_s20_narratrice_1": {
+      "scene_id": "sc_20",
+      "scene_number": 20,
+      "line_index": 0,
+      "v6_tts_id": "tts_s20_narratrice_1",
+      "speaker": "Narratrice",
+      "text": "Lili a parcouru des prairies, rencontré des fleurs merveilleuses, partagé des rires et du pollen doré. Elle a appris que la beauté du monde se cache dans chaque petite chose et dans chaque cœur qui aime.",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s20_narratrice_1.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s20_narratrice_1.wav",
+      "spoken_text": "Lili a parcouru des prairies, rencontré des fleurs merveilleuses, partagé des rires et du pollen doré. Elle a appris que la beauté du monde se cache dans chaque petite chose et dans chaque cœur qui aime.",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent with completely natural French pronunciation, soft poetic cinema narrator, gentle welcoming feminine voice with subtle fairy-tale wonder and clear articulation.",
+      "seed": 5138,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 15.3011,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 15.3011
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.3,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s20_narratrice_2": {
+      "scene_id": "sc_20",
+      "scene_number": 20,
+      "line_index": 1,
+      "v6_tts_id": "tts_s20_narratrice_2",
+      "speaker": "Narratrice",
+      "text": "Merci d'avoir suivi les aventures de Lili ! Continue de rêver, continue d'explorer, et garde ton cœur ouvert aux merveilles de la vie ! N'oublie jamais : sois curieux, sois gentil, et fais toujours fleurir la joie !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s20_narratrice_2.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s20_narratrice_2.wav",
+      "spoken_text": "Merci d'avoir suivi les aventures de Lili ! Continue de rêver, continue d'explorer, et garde ton cœur ouvert aux merveilles de la vie ! N'oublie jamais : sois curieux, sois gentil, et fais toujours fleurir la joie !",
+      "voice_instruction": "Warm adult French woman storyteller voice, female age 34, pure native Parisian French accent, uplifting affectionate fairytale cinema narrator, warm inspiring closing message.",
+      "seed": 5139,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 14.7115,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 14.7115
+      },
+      "volumedetect": {
+        "mean_volume_db": -17.4,
+        "max_volume_db": -1.5
+      }
+    },
+    "tts_s20_lili_au_revoir": {
+      "scene_id": "sc_20",
+      "scene_number": 20,
+      "line_index": 2,
+      "v6_tts_id": "tts_s20_lili_au_revoir",
+      "speaker": "Lili",
+      "text": "À bientôt pour de nouvelles aventures !",
+      "orig_asset": null,
+      "orig_status": "to_generate",
+      "mode": "generated_qwen3_vd",
+      "flac_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\_raw_flac\\tts_s20_lili_au_revoir.flac",
+      "wav_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\audio_v6\\voices\\tts_s20_lili_au_revoir.wav",
+      "spoken_text": "À bientôt pour de nouvelles aventures !",
+      "voice_instruction": "Cute cheerful young French girl voice, female child age 8, pure native Parisian French accent with completely natural French pronunciation, bright sweet lively cartoon heroine tone, warm encouraging joyful energy.",
+      "seed": 5135,
+      "engine": "Qwen3-TTS-1.7B-VoiceDesign",
+      "duration_s": 2.3519,
+      "probe": {
+        "codec_name": "pcm_s16le",
+        "sample_rate": 48000,
+        "channels": 1,
+        "duration_s": 2.3519
+      },
+      "volumedetect": {
+        "mean_volume_db": -18.3,
+        "max_volume_db": -1.5
+      }
+    }
+  }
+}

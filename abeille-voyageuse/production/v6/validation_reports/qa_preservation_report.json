@@ -1,0 +1,21 @@
+{
+  "mode": "preservation",
+  "pass": true,
+  "baseline_file_count": 205,
+  "verified_count": 205,
+  "missing": [],
+  "size_mismatch": [],
+  "hash_mismatch": [],
+  "mtime_changed_count": 0,
+  "mtime_changed_sample": [],
+  "git": {
+    "head_expected": "1218a0e3ad6714e5700f622a6a45b7f1fc57b7a9",
+    "head_actual": "1218a0e3ad6714e5700f622a6a45b7f1fc57b7a9",
+    "head_unchanged": true,
+    "log_1": "1218a0e docs: record GitHub repository origin in PROJECT_STATE.md",
+    "status_branch": "## main...origin/main",
+    "ahead_clean": true,
+    "modified_preserved_files": []
+  },
+  "r5_violations": []
+}

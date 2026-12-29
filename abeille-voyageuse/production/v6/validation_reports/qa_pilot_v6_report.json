@@ -1,0 +1,149 @@
+{
+  "mode": "pilot_v6",
+  "pass": true,
+  "probe": {
+    "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\masters\\Pilote_Coquelicots_7Plans_1080p30_V6.mp4",
+    "size_bytes": 92999076,
+    "format_duration_s": 35.0,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": null,
+      "color_transfer": null,
+      "nb_frames": 1050,
+      "duration_s": 35.0
+    },
+    "audio": {
+      "present": true,
+      "codec_name": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 257265,
+      "duration_s": 35.0
+    },
+    "av_duration_diff_s": 0.0,
+    "chapters_count": 0,
+    "chapters": []
+  },
+  "decode_ok": true,
+  "loudness": {
+    "mean_volume_db": -18.7,
+    "max_volume_db": -1.1,
+    "integrated_lufs": -16.0,
+    "lra_lu": 9.0,
+    "true_peak_dbtp": -1.1
+  },
+  "frame_audit": {
+    "frames_decoded": 1050,
+    "fps_reported": 30.0,
+    "mid_black_frames": 0,
+    "mid_black_indices": [],
+    "unexpected_flashes": 0,
+    "unexpected_flash_details": [],
+    "max_consecutive_full_freeze_frames": 1,
+    "full_freeze_violations": [],
+    "max_consecutive_roi_freeze_frames": 1,
+    "roi_freeze_violations": [],
+    "frame_diff_mean": 3.419,
+    "frame_diff_p95": 7.18,
+    "frame_diff_max": 48.885,
+    "multiplane_bands": {
+      "sky_mean_diff": 2.1266,
+      "midground_mean_diff": 4.6396,
+      "foreground_mean_diff": 2.3071
+    }
+  },
+  "handoff": {
+    "sc_05": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": null,
+      "color_transfer": null,
+      "nb_frames": 540,
+      "duration_s": 18.0
+    },
+    "sc_06": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": null,
+      "color_transfer": null,
+      "nb_frames": 510,
+      "duration_s": 17.0
+    },
+    "stems": {
+      "stem_bgm_v6.wav": {
+        "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots_v6\\handoff\\stem_bgm_v6.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "sampwidth_bytes": 2,
+        "n_frames": 1680000,
+        "duration_s": 35.0
+      },
+      "stem_vo_lili_v6.wav": {
+        "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots_v6\\handoff\\stem_vo_lili_v6.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "sampwidth_bytes": 2,
+        "n_frames": 1680000,
+        "duration_s": 35.0
+      },
+      "stem_vo_fleurs_v6.wav": {
+        "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots_v6\\handoff\\stem_vo_fleurs_v6.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "sampwidth_bytes": 2,
+        "n_frames": 1680000,
+        "duration_s": 35.0
+      },
+      "stem_sfx_amb_v6.wav": {
+        "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\scenes\\pilote_coquelicots_v6\\handoff\\stem_sfx_amb_v6.wav",
+        "sample_rate": 48000,
+        "channels": 2,
+        "sampwidth_bytes": 2,
+        "n_frames": 1680000,
+        "duration_s": 35.0
+      }
+    },
+    "timings_keys": [
+      "version",
+      "fps",
+      "total_frames",
+      "total_duration_s",
+      "splits",
+      "plans",
+      "hard_cuts",
+      "dialogue_intervals",
+      "stems",
+      "loudness_master"
+    ]
+  },
+  "lipsync": {
+    "evaluated": true,
+    "best_lag_frames": 0,
+    "peak_correlation": 8.5031,
+    "silent_mouth_open_pct": 0.0,
+    "pass": true
+  },
+  "artifacts": {
+    "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v6\\validation_reports\\pilot_v6_contact_sheet.jpg",
+    "contact_sheet_kb": 232.26,
+    "closeup_strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v6\\validation_reports\\pilot_v6_closeup_strip.jpg",
+    "closeup_strip_kb": 237.15
+  },
+  "errors": []
+}

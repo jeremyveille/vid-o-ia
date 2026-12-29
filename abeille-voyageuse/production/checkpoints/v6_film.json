@@ -1,0 +1,110 @@
+{
+  "version": "6.0",
+  "scenes": {
+    "sc_01": {
+      "status": "rendered",
+      "n_frames": 1020,
+      "duration_s": 34.0
+    },
+    "sc_05": {
+      "status": "handoff_copied",
+      "n_frames": 540,
+      "duration_s": 18.0
+    },
+    "sc_06": {
+      "status": "handoff_copied",
+      "n_frames": 510,
+      "duration_s": 17.0
+    },
+    "credits_final": {
+      "status": "rendered",
+      "n_frames": 840,
+      "duration_s": 28.0
+    },
+    "sc_07": {
+      "status": "rendered",
+      "n_frames": 840,
+      "duration_s": 28.0
+    },
+    "sc_15": {
+      "status": "rendered",
+      "n_frames": 840,
+      "duration_s": 28.0
+    },
+    "sc_10": {
+      "status": "rendered",
+      "n_frames": 960,
+      "duration_s": 32.0
+    },
+    "sc_17": {
+      "status": "rendered",
+      "n_frames": 960,
+      "duration_s": 32.0
+    },
+    "sc_16": {
+      "status": "rendered",
+      "n_frames": 797,
+      "duration_s": 26.566666666666666
+    },
+    "sc_18": {
+      "status": "rendered",
+      "n_frames": 1173,
+      "duration_s": 39.1
+    },
+    "sc_20": {
+      "status": "rendered",
+      "n_frames": 1148,
+      "duration_s": 38.266666666666666
+    },
+    "sc_12": {
+      "status": "rendered",
+      "n_frames": 780,
+      "duration_s": 26.0
+    },
+    "sc_19": {
+      "status": "rendered",
+      "n_frames": 1080,
+      "duration_s": 36.0
+    },
+    "sc_13": {
+      "status": "rendered",
+      "n_frames": 780,
+      "duration_s": 26.0
+    },
+    "sc_02": {
+      "status": "rendered",
+      "n_frames": 720,
+      "duration_s": 24.0
+    },
+    "sc_08": {
+      "status": "rendered",
+      "n_frames": 720,
+      "duration_s": 24.0
+    },
+    "sc_14": {
+      "status": "rendered",
+      "n_frames": 720,
+      "duration_s": 24.0
+    },
+    "sc_03": {
+      "status": "rendered",
+      "n_frames": 660,
+      "duration_s": 22.0
+    },
+    "sc_04": {
+      "status": "rendered",
+      "n_frames": 660,
+      "duration_s": 22.0
+    },
+    "sc_09": {
+      "status": "rendered",
+      "n_frames": 660,
+      "duration_s": 22.0
+    },
+    "sc_11": {
+      "status": "rendered",
+      "n_frames": 660,
+      "duration_s": 22.0
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "mode": "test5s",
+  "pass": true,
+  "probe": {
+    "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\masters\\Test_Animation_5s_Butinage_1080p30.mp4",
+    "size_bytes": 14481180,
+    "format_duration_s": 5.4,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": null,
+      "color_transfer": null,
+      "nb_frames": 162,
+      "duration_s": 5.4
+    },
+    "audio": {
+      "present": true,
+      "codec_name": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 256063,
+      "duration_s": 5.4
+    },
+    "av_duration_diff_s": 0.0,
+    "chapters_count": 0,
+    "chapters": []
+  },
+  "decode_ok": true,
+  "loudness": {
+    "mean_volume_db": -19.2,
+    "max_volume_db": -3.0,
+    "integrated_lufs": -16.2,
+    "lra_lu": 1.2,
+    "true_peak_dbtp": -3.0
+  },
+  "frame_audit": {
+    "frames_decoded": 162,
+    "fps_reported": 30.0,
+    "mid_black_frames": 0,
+    "mid_black_indices": [],
+    "unexpected_flashes": 0,
+    "unexpected_flash_details": [],
+    "max_consecutive_full_freeze_frames": 1,
+    "full_freeze_violations": [],
+    "max_consecutive_roi_freeze_frames": 1,
+    "roi_freeze_violations": [],
+    "frame_diff_mean": 2.604,
+    "frame_diff_p95": 4.179,
+    "frame_diff_max": 5.14
+  },
+  "artifacts": {
+    "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v6\\validation_reports\\test5s_contact_sheet.jpg",
+    "contact_sheet_kb": 217.25,
+    "closeup_strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v6\\validation_reports\\face_eye_petal_contact_strip.jpg",
+    "closeup_strip_kb": 239.51
+  },
+  "errors": []
+}

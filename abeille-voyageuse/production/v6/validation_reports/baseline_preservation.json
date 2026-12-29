@@ -1,0 +1,1666 @@
+{
+  "schema_version": "1.0",
+  "created_utc": "2026-12-22T18:26:53.531503+00:00",
+  "workspace_root": "C:\\Users\\jerem\\vidéo ia",
+  "baseline_git": {
+    "head": "1218a0e3ad6714e5700f622a6a45b7f1fc57b7a9",
+    "log_1": "1218a0e docs: record GitHub repository origin in PROJECT_STATE.md",
+    "status_s": [
+      " M PROJECT_STATE.md",
+      " M abeille-voyageuse/ghibli_film/ghibli_checkpoint.json",
+      "?? abeille-voyageuse/ghibli_film/_tmp_v3/",
+      "?? abeille-voyageuse/ghibli_film/chapters_metadata_v2.json",
+      "?? abeille-voyageuse/ghibli_film/logs/",
+      "?? abeille-voyageuse/ghibli_film/qa_ch06_integration_v2_contact_sheet.jpg",
+      "?? abeille-voyageuse/ghibli_film/scripts/render_ghibli_film_v3.py",
+      "?? abeille-voyageuse/production/",
+      "?? abeille-voyageuse/scripts/enhance_ch06_for_ghibli.py",
+      "?? abeille-voyageuse/scripts/qa_ch06_integration.py",
+      "?? abeille-voyageuse/scripts/replace_film_chapter.py",
+      "?? abeille-voyageuse/scripts/studio_audit_film.py"
+    ]
+  },
+  "file_count": 205,
+  "files": [
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_1080p.mp4",
+      "size": 170072222,
+      "mtime_ns": 1797270988199196800,
+      "mtime_iso": "2026-12-14T17:56:28.199197+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "7fcb97da750c29f0b7d99ac7e7e7c8eb21638c27b4a69f35f315e3446d087c4a"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_1080p_anime_local.mp4",
+      "size": 241707286,
+      "mtime_ns": 1797332519889136000,
+      "mtime_iso": "2026-12-15T11:01:59.889136+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "8b64d56368251c5de9af53eb74b232a946653d9cf67eb0e48cd84e69f136d94c"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_1080p_edition_finale.mp4",
+      "size": 172614094,
+      "mtime_ns": 1797330318114697000,
+      "mtime_iso": "2026-12-15T10:25:18.114697+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "be7d0c953c1ca03d9273dabed906103f08e6101d8e9e1a50b759642cf1b0f743"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_1080p_harmonise.mp4",
+      "size": 169318133,
+      "mtime_ns": 1797329706977445100,
+      "mtime_iso": "2026-12-15T10:15:06.977445+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "254dce1a98e5d3956d2d9aab92092a3c230c1142f659631ee99b385131aef89b"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_1080p_new.mp4",
+      "size": 170155161,
+      "mtime_ns": 1797328663425826200,
+      "mtime_iso": "2026-12-15T09:57:43.425826+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "a9cccc26919d3f2aa9fb015ae3347661913cff6fdc73df056a28cb8288b911f5"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_Dessin_Anime_1080p.mp4",
+      "size": 289117273,
+      "mtime_ns": 1797333831884615400,
+      "mtime_iso": "2026-12-15T11:23:51.884615+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "b72c160915c6d0af4e5b9840b682863ce746c47ed6e322157373d3815f7a8413"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_Dessin_Anime_1080p_cinema.mp4",
+      "size": 462845258,
+      "mtime_ns": 1797344148174889900,
+      "mtime_iso": "2026-12-15T14:15:48.174890+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "63f4ef4b435393a0c9015442a56dea301d9c8e5a182e4ef9136b3ef40612a9c4"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_Film_Complet_2D_Moderne_1080p.mp4",
+      "size": 153542315,
+      "mtime_ns": 1797601977135720200,
+      "mtime_iso": "2026-12-18T13:52:57.135720+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "90d2dcefd25a82e5514dfd82ea564fc63094554c95da63c37eec28d4638e1e08"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4",
+      "size": 573751787,
+      "mtime_ns": 1797621635807260100,
+      "mtime_iso": "2026-12-18T19:20:35.807260+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "7e3ac0c5a40630491b85d52aed0bc558a97f759bf395b20db707f735b61b0ee1"
+    },
+    {
+      "relpath": "abeille-voyageuse/L_Abeille_Voyageuse_Pilote_Ch06_2D_Moderne_1080p.mp4",
+      "size": 16237706,
+      "mtime_ns": 1797508747870867500,
+      "mtime_iso": "2026-12-17T11:59:07.870867+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "4b1c79f546761ed79b3ee04bab44dcfea203d6234ce55869351d87511eabf24b"
+    },
+    {
+      "relpath": "abeille-voyageuse/Validation_Integration_Ch06_1080p.mp4",
+      "size": 46069861,
+      "mtime_ns": 1797702477829655700,
+      "mtime_iso": "2026-12-19T17:47:57.829656+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "7938347776f607451ab0b23bf0b153c1e17c1112e34012c386cfc0bfca4f84f0"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/actors/bee_friend.png",
+      "size": 139914,
+      "mtime_ns": 1797333634769539300,
+      "mtime_iso": "2026-12-15T11:20:34.769539+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "aba8bc32c7af07e49b79727414f07d11d79618859efce299d605acb085e94b84"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/actors/butterfly_orange.png",
+      "size": 164461,
+      "mtime_ns": 1797333634197660300,
+      "mtime_iso": "2026-12-15T11:20:34.197660+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "031deeee9e05becc3e842e8ac26978286e7994a7a5911377e5347ffed1462cd4"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/actors/butterfly_purple.png",
+      "size": 232955,
+      "mtime_ns": 1797333633640622900,
+      "mtime_iso": "2026-12-15T11:20:33.640623+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "dc1e4a2d9330a425f7d511ab3ca9bbf1c7f43661056824ca91fbfff77bfa4d11"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/actors/lili_fly.png",
+      "size": 565291,
+      "mtime_ns": 1797333631912417400,
+      "mtime_iso": "2026-12-15T11:20:31.912417+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "1c4efc759634242927b93a069f920fd23b4a7dfb51883a9905adf5b40ac29363"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/actors/lili_lantern.png",
+      "size": 618199,
+      "mtime_ns": 1797333633089819500,
+      "mtime_iso": "2026-12-15T11:20:33.089819+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "8affb00908f00dd12d621317473f945b64b8fa48bd0fefe89fd2cb308e46b270"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/actors/lili_pollen.png",
+      "size": 564562,
+      "mtime_ns": 1797333632516678200,
+      "mtime_iso": "2026-12-15T11:20:32.516678+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "469b3fe3472e8a243581b23a5e4eefc1cebe9703ecbd0752436e195741fcf612"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/bee_friend_hd.png",
+      "size": 258091,
+      "mtime_ns": 1797519360438569600,
+      "mtime_iso": "2026-12-17T14:56:00.438570+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "220ec6ced9a5d1db3e953b7dfc468df28b793c401a160646d10248ae5b045ff1"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/bg_03_poppies_talk.png",
+      "size": 1668337,
+      "mtime_ns": 1797600187468591700,
+      "mtime_iso": "2026-12-18T13:23:07.468592+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "ce3c536acb0d34deb08125b3b3cc48faf90a8d990cc4f4b548012b6a85942e2f"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/bg_03_ref_720p.png",
+      "size": 1403975,
+      "mtime_ns": 1797598261800815800,
+      "mtime_iso": "2026-12-18T12:51:01.800816+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "49591792c88adb82c35828f348534e83905126132f6bfbecd861316f445baa48"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/bg_05_ref_720p.png",
+      "size": 1407816,
+      "mtime_ns": 1797598261900995300,
+      "mtime_iso": "2026-12-18T12:51:01.900995+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "5512259a8c9a81d78e0693fc35318b0d2257622a6aaa61063039ab225d42ba20"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/bg_05_tournesol_talk.png",
+      "size": 1746421,
+      "mtime_ns": 1797600455138133100,
+      "mtime_iso": "2026-12-18T13:27:35.138133+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "e7b32b7e365023275a2e8f096524244e9ec6ae1cb35335a311252170101b2422"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/butterfly_orange_hd.png",
+      "size": 309067,
+      "mtime_ns": 1797519364730648700,
+      "mtime_iso": "2026-12-17T14:56:04.730649+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "358b709aea3673fad463acc5c1ad4ec038560647f06e32cee2b89278a31bc7c0"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/butterfly_purple_edit_closed.png",
+      "size": 590373,
+      "mtime_ns": 1797599301315442000,
+      "mtime_iso": "2026-12-18T13:08:21.315442+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "fed72c4941b6d298b546efa122dc9933e1f4b42ad6ddfdbb64780f04090f755a"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/butterfly_purple_hd_talk.png",
+      "size": 421232,
+      "mtime_ns": 1797519369019942800,
+      "mtime_iso": "2026-12-17T14:56:09.019943+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "7f502e5f5c3d72e3d750cea31c2e175948f1ea04aa889f12c20a8ad3b4fa11e4"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/butterfly_purple_sq_ref.png",
+      "size": 204991,
+      "mtime_ns": 1797598261696034100,
+      "mtime_iso": "2026-12-18T12:51:01.696034+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "807bc69245922750ad02043022cca4e353e04a9707fb08a652a67f5e4521ada9"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/lili_fly_edit_blink.png",
+      "size": 732744,
+      "mtime_ns": 1797519507943206200,
+      "mtime_iso": "2026-12-17T14:58:27.943206+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0360b3f830aa562f76a004a781dad206e70986fa2b4a1eb4c96e15c2339acbbe"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/lili_fly_edit_closed.png",
+      "size": 719799,
+      "mtime_ns": 1797519439568265400,
+      "mtime_iso": "2026-12-17T14:57:19.568265+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "4f09387a6de39b2cef13d3f7bba4df96ac79ece53595729d2bc037c93da05e13"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/lili_fly_hd_talk.png",
+      "size": 1862042,
+      "mtime_ns": 1797505453035201800,
+      "mtime_iso": "2026-12-17T11:04:13.035202+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0728b1e96a3c93f780bbb02c2641ebb601bf02cf387ed01b158f9c87e7924236"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/lili_fly_sq_ref.png",
+      "size": 468706,
+      "mtime_ns": 1797598261637936000,
+      "mtime_iso": "2026-12-18T12:51:01.637936+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "1b7c9ed765f8208b8276a28d114337540476da10bff7ef06bd10905c8be23644"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/lili_lantern_edit_blink.png",
+      "size": 767344,
+      "mtime_ns": 1797598684412035200,
+      "mtime_iso": "2026-12-18T12:58:04.412035+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "dbce384ce34aa6f2b57d1696284fdd38b1248d229765d573f93e1fdac2265dc3"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/lili_lantern_edit_closed.png",
+      "size": 812842,
+      "mtime_ns": 1797520415202910100,
+      "mtime_iso": "2026-12-17T15:13:35.202910+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "bf0c2be87f467ce7bbd8a25016251484c02effefd5656bd3b25f6649422ac5dd"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/lili_lantern_hd_talk.png",
+      "size": 2022693,
+      "mtime_ns": 1797519356196375500,
+      "mtime_iso": "2026-12-17T14:55:56.196376+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "eda7137eb068a71cc96c320dc75fe2d749ca00b7ef8f5c7509f9c3348a38564a"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/anime_2d/lili_lantern_sq_ref.png",
+      "size": 508197,
+      "mtime_ns": 1797598261679673600,
+      "mtime_iso": "2026-12-18T12:51:01.679674+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "65acd3b60139f2f556cb7dbabd19669d76738161e9e5b906c4c438cd9d36e63f"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/bgm_meadow.mp3",
+      "size": 6566713,
+      "mtime_ns": 1797270477383923100,
+      "mtime_iso": "2026-12-14T17:47:57.383923+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "8433b770a630d9b1594fd484442c677907ece899a4d149954cd2e74fd733e311"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_01_seg_01_narratrice.mp3",
+      "size": 34272,
+      "mtime_ns": 1797349655827752000,
+      "mtime_iso": "2026-12-15T15:47:35.827752+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "9915f9a66e41c13876222f4c5c4ff06f502a90441dc905ccd5b46ec6cdbaf2b2"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_01_seg_02_narratrice.mp3",
+      "size": 76752,
+      "mtime_ns": 1797349658537101400,
+      "mtime_iso": "2026-12-15T15:47:38.537102+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "a482e407fcda501eb32c24a123eb8d48bcae3787f4dfede527619f0fedd7ff7c"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_02_seg_01_narratrice.mp3",
+      "size": 48096,
+      "mtime_ns": 1797349662067859900,
+      "mtime_iso": "2026-12-15T15:47:42.067860+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "3d10bb31cf4e37771a576e8e28dc38a0ad1e52faba7935d577ee60ac84bccbc9"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_02_seg_02_lili.mp3",
+      "size": 19296,
+      "mtime_ns": 1797349668097633100,
+      "mtime_iso": "2026-12-15T15:47:48.097633+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "1079bcc9fbd40d454ba4bd5cb5d09bc871d9386df975934ad18616aad476c54b"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_02_seg_03_narratrice.mp3",
+      "size": 34560,
+      "mtime_ns": 1797349671260152900,
+      "mtime_iso": "2026-12-15T15:47:51.260153+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "4bab2343b5202e93d347319fa8b5a54cd45e978c52d053b1bf452b1bdb561fbb"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_03_seg_01_narratrice.mp3",
+      "size": 62352,
+      "mtime_ns": 1797349675044500400,
+      "mtime_iso": "2026-12-15T15:47:55.044500+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "a3ec0454107511b86ce52aa7fa7169654ff91fc46f6c9657746d52bfb3cc77e5"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_03_seg_02_lili.mp3",
+      "size": 24048,
+      "mtime_ns": 1797349680636859500,
+      "mtime_iso": "2026-12-15T15:48:00.636859+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "be5939d5ede0e4d122b628556d5543d53b64ea3c5588f70eb0ddf1d321811866"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_03_seg_03_fleurs.mp3",
+      "size": 24912,
+      "mtime_ns": 1797349683793932000,
+      "mtime_iso": "2026-12-15T15:48:03.793932+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "591e90b627f7da624831d48db54845cdd9a2f10c73f3059f90523da10a533404"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_03_seg_04_narratrice.mp3",
+      "size": 38736,
+      "mtime_ns": 1797349685549017700,
+      "mtime_iso": "2026-12-15T15:48:05.549018+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "26cbd9d2a43dd68b836f2191168abad085461619691ca8d0b1bfca7d9f9b2528"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_04_seg_01_narratrice.mp3",
+      "size": 60624,
+      "mtime_ns": 1797349689259730300,
+      "mtime_iso": "2026-12-15T15:48:09.259730+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "123dd5014f2639959e97b2b9de630c73686cd2fbb94c153f3cb501138df7e38d"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_04_seg_02_narratrice.mp3",
+      "size": 22032,
+      "mtime_ns": 1797349691129024700,
+      "mtime_iso": "2026-12-15T15:48:11.129025+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "123be3a3de67eeda78fb5cead06adf30fdd48682a1124cd9a55e794e5b6159e3"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_05_seg_01_narratrice.mp3",
+      "size": 48960,
+      "mtime_ns": 1797349694989090900,
+      "mtime_iso": "2026-12-15T15:48:14.989091+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "eabc7297c693a6d19ebddb56b5fbec3e00438605ff94e8e3347cd0cd6b1aef09"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_05_seg_02_tournesol.mp3",
+      "size": 25056,
+      "mtime_ns": 1797349696914926100,
+      "mtime_iso": "2026-12-15T15:48:16.914926+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "4aed3b6cdf96c9b15733df0ff17d247c5a74e73cbb838f9158e29fbdc1df2437"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_05_seg_03_narratrice.mp3",
+      "size": 13968,
+      "mtime_ns": 1797349698110413600,
+      "mtime_iso": "2026-12-15T15:48:18.110414+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "d2ddc42498267daf501508fab828ee624a8960c2f5f0148d2597dd17767e3218"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_05_seg_04_tournesol.mp3",
+      "size": 35568,
+      "mtime_ns": 1797349701327100600,
+      "mtime_iso": "2026-12-15T15:48:21.327101+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "db41da92d2bce074c0d4a71e7d057dec9aceaf163f284ebc742c170c92a19817"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_06_seg_01_narratrice.mp3",
+      "size": 27792,
+      "mtime_ns": 1797349704311400100,
+      "mtime_iso": "2026-12-15T15:48:24.311400+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "318ea4ecf3879cf1be7f0082a16fd0209b58d0de3f3198516ce08ee384c752c9"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_06_seg_02_lili.mp3",
+      "size": 31104,
+      "mtime_ns": 1797349712949072100,
+      "mtime_iso": "2026-12-15T15:48:32.949072+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "92a6c55f39f58c51bc2b927f88999c9e71e8d3efdc9fadd72633a6af692f6c04"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_06_seg_03_narratrice.mp3",
+      "size": 24336,
+      "mtime_ns": 1797349714150549000,
+      "mtime_iso": "2026-12-15T15:48:34.150549+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0c91587eaa0a02f8c132f7c8ab1fcb4eb347849a2646033f923b68f13f052102"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_06_seg_04_fleurs.mp3",
+      "size": 20304,
+      "mtime_ns": 1797349716263425400,
+      "mtime_iso": "2026-12-15T15:48:36.263425+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "7a336fa414132c5235327891ab567c0006368bbee1b3e66985eeef4a2fa81497"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_07_seg_01_narratrice.mp3",
+      "size": 28800,
+      "mtime_ns": 1797349717812982000,
+      "mtime_iso": "2026-12-15T15:48:37.812982+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "70b746266aad7a2e6dfd5157b2e83490c4cb9d48d25d5854ad287c33edcadfd1"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_07_seg_02_lili.mp3",
+      "size": 14544,
+      "mtime_ns": 1797349721859216300,
+      "mtime_iso": "2026-12-15T15:48:41.859216+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "28212df9176b0824d73f5b9d67882b142ea1428bb7300c16f2405a142b9fc6db"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_07_seg_03_papillon.mp3",
+      "size": 16272,
+      "mtime_ns": 1797349728990070100,
+      "mtime_iso": "2026-12-15T15:48:48.990070+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "f9c6b2866e860c501d87d87e468e4b3e83c97fc67f4754299db59d6a1273f6e0"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_07_seg_04_narratrice.mp3",
+      "size": 59904,
+      "mtime_ns": 1797349732348158300,
+      "mtime_iso": "2026-12-15T15:48:52.348158+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "02940b20fef854385d82ae725e89064ae566f1296a61e6cc2747bfbbcea1418c"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_08_seg_01_narratrice.mp3",
+      "size": 46656,
+      "mtime_ns": 1797349734862630000,
+      "mtime_iso": "2026-12-15T15:48:54.862630+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "eee895e9332ea731690feeb01dba07436a02dbfef6b38d66e30b005cadfac7ca"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_08_seg_02_narratrice.mp3",
+      "size": 43632,
+      "mtime_ns": 1797349737600790700,
+      "mtime_iso": "2026-12-15T15:48:57.600791+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "04f157fed8a5dd7452a2a858c1eadfe56e6b474baa79af8deaa50a83c001280d"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_09_seg_01_narratrice.mp3",
+      "size": 25776,
+      "mtime_ns": 1797349739791261300,
+      "mtime_iso": "2026-12-15T15:48:59.791261+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "eeccc6c86450246b79533132ff958eba6169bc5278c7c98363a839270fd87cbe"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_09_seg_02_lili.mp3",
+      "size": 24624,
+      "mtime_ns": 1797349746898296800,
+      "mtime_iso": "2026-12-15T15:49:06.898297+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "df6ee609b2d0f6b5cd15744a6a55d3b5005f1e6e8510f7f6c57828054acd5aee"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_09_seg_03_narratrice.mp3",
+      "size": 60336,
+      "mtime_ns": 1797349750133070800,
+      "mtime_iso": "2026-12-15T15:49:10.133071+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "2990df4d62b4ba505064123e207a2437363054d44f05b0fa445da04a890978a8"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_10_seg_01_narratrice.mp3",
+      "size": 48384,
+      "mtime_ns": 1797349752871077600,
+      "mtime_iso": "2026-12-15T15:49:12.871078+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "9d1e9f30346e71ef09cd7ec404a7c253833a65db203e22d345a21340b00c80d7"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_10_seg_02_narratrice.mp3",
+      "size": 37296,
+      "mtime_ns": 1797349754487865200,
+      "mtime_iso": "2026-12-15T15:49:14.487865+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "141b49a2d74a97be272b7667770267689f6388b7edc55e133677b4ade7feff7b"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/ch_10_seg_03_lili.mp3",
+      "size": 16848,
+      "mtime_ns": 1797349758890095500,
+      "mtime_iso": "2026-12-15T15:49:18.890095+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "f766c7d39baaddff7cc7e3983b5a66a7348b0743775654c270e54535ab628057"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_01.wav",
+      "size": 3725744,
+      "mtime_ns": 1797349658585645500,
+      "mtime_iso": "2026-12-15T15:47:38.585645+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "8fe7fb9a07b03c9584742bede5613f98298724ec873b2e322325d7311d128ba7"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_02.wav",
+      "size": 3100200,
+      "mtime_ns": 1797349671306219700,
+      "mtime_iso": "2026-12-15T15:47:51.306220+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "a3490006ad6a4cf9287f5556cf1c486c0af24c49a819dd861feafe513a339d7e"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_03.wav",
+      "size": 4519996,
+      "mtime_ns": 1797349685594327500,
+      "mtime_iso": "2026-12-15T15:48:05.594327+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c441a80164d26fd90920c30568e808fe48dc9a49829b014b23c7f709d0b866e0"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_04.wav",
+      "size": 2630160,
+      "mtime_ns": 1797349691168249100,
+      "mtime_iso": "2026-12-15T15:48:11.168249+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "3161459a27721cbb7ad64a74a8ca23bac172d36f67cd6cabafe9857be88f899e"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_05.wav",
+      "size": 3613864,
+      "mtime_ns": 1797349701367216700,
+      "mtime_iso": "2026-12-15T15:48:21.367217+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "d1e72d17c4f1b1022b02c2dfbf76213aca632147870cf966ff62d99edd86e875"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_06.wav",
+      "size": 3035716,
+      "mtime_ns": 1797349716306755500,
+      "mtime_iso": "2026-12-15T15:48:36.306756+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "e872497d3f70f1ee29e7fa6d23c078babe1be7c440616f3393785875cb812fa3"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_07.wav",
+      "size": 3522712,
+      "mtime_ns": 1797349732393106200,
+      "mtime_iso": "2026-12-15T15:48:52.393106+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "9f345fb9b10ecd7e10c77d35d90e1d86024c04a46072b6935fc577f1d1e5dea0"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_08.wav",
+      "size": 2901504,
+      "mtime_ns": 1797349737640941400,
+      "mtime_iso": "2026-12-15T15:48:57.640941+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c637a639c6bcc8ffccb895490c8b9dbb2e943a2a596f135b2623259c11fd12e1"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_09.wav",
+      "size": 3378264,
+      "mtime_ns": 1797349750181822700,
+      "mtime_iso": "2026-12-15T15:49:10.181823+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "cd323e2e237bf69c33d0d5a5df8484b40a25c3827a7799fdf41771cf6297a6e2"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/multivoice/vo_ch_10.wav",
+      "size": 3366472,
+      "mtime_ns": 1797349758941256800,
+      "mtime_iso": "2026-12-15T15:49:18.941257+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "8ed8a973fb4de1827542c1ff1c35d0abbc24ee4a34cfbffbfbaa981aa833687b"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/sfx_breeze.mp3",
+      "size": 30136,
+      "mtime_ns": 1797270477615067200,
+      "mtime_iso": "2026-12-14T17:47:57.615067+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "52069a9aff3b08d84a9b8c974fe00405d8840bcb6b7706425e87b9790d964af0"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/sfx_buzz.mp3",
+      "size": 40167,
+      "mtime_ns": 1797270477554785200,
+      "mtime_iso": "2026-12-14T17:47:57.554785+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "f842672da463b3502b083be6f8d17eac8ce107a3f60b9c964e3d7aace1d47cc1"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_01.mp3",
+      "size": 110304,
+      "mtime_ns": 1797270326719573600,
+      "mtime_iso": "2026-12-14T17:45:26.719573+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "df3133e2874250b461757faa1bd1ea3127098781e83dcc85da82475a0308fb25"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_02.mp3",
+      "size": 98208,
+      "mtime_ns": 1797270333151592900,
+      "mtime_iso": "2026-12-14T17:45:33.151593+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "1c2ee106110931f5f7b6c1bb1f51dee92486a234686686e488412250a716245d"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_03.mp3",
+      "size": 116496,
+      "mtime_ns": 1797270341245584600,
+      "mtime_iso": "2026-12-14T17:45:41.245584+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "a0e567e1bd3bdbb1d139481b8e8e6d64789d1769c089c1a3b574a6e8937e7700"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_04.mp3",
+      "size": 75744,
+      "mtime_ns": 1797270345843427900,
+      "mtime_iso": "2026-12-14T17:45:45.843428+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "97382d9f81363f3f49b0fd85d05dfe8dce4285c2e2cdb4c87fe6a92f69ddd2f2"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_05.mp3",
+      "size": 101376,
+      "mtime_ns": 1797270350371718300,
+      "mtime_iso": "2026-12-14T17:45:50.371718+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0cf6452747f15d4723cc595a50edd18304f3c64af16e089f9967757691a4d8f4"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_06.mp3",
+      "size": 102096,
+      "mtime_ns": 1797270356182633700,
+      "mtime_iso": "2026-12-14T17:45:56.182634+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "3b3f2eccb3810f79285bccf5ddd5e6a516c1f113242b911a3f66b8dac23c0f49"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_07.mp3",
+      "size": 103824,
+      "mtime_ns": 1797270360903185200,
+      "mtime_iso": "2026-12-14T17:46:00.903185+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "1602a3eaa81b8ce5e5e1bb41de720408824cdc08d8f0181d4b08d8a4873a4b57"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_08.mp3",
+      "size": 89712,
+      "mtime_ns": 1797270367109087700,
+      "mtime_iso": "2026-12-14T17:46:07.109088+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "f6cc4e667a793ca73b07c35f861c13109e9d4ff690a3cd664115546e79ece1ad"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_09.mp3",
+      "size": 106560,
+      "mtime_ns": 1797270373695799400,
+      "mtime_iso": "2026-12-14T17:46:13.695799+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "13b739f0bd2640de1490a0533483e7cd154e26dfa65cae0bc7437e187b7f50d7"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/audio/vo_10.mp3",
+      "size": 101376,
+      "mtime_ns": 1797270381338938500,
+      "mtime_iso": "2026-12-14T17:46:21.338938+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c13f68ae0798e999fe1044335104cbc9dd52e1f6f41727f9621152da1fcf6054"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/lili_canonical_sq_ref.png",
+      "size": 463243,
+      "mtime_ns": 1797505425836011400,
+      "mtime_iso": "2026-12-17T11:03:45.836011+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "67d9ec8d0d0dcd3a7ffeb29fb32953bd65f6a1cc16e3de49f9c75fecf57f6070"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/lili_fly_hd.png",
+      "size": 1862042,
+      "mtime_ns": 1797505453035201800,
+      "mtime_iso": "2026-12-17T11:04:13.035202+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0728b1e96a3c93f780bbb02c2641ebb601bf02cf387ed01b158f9c87e7924236"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/lili_pollen_edit_blink.png",
+      "size": 824722,
+      "mtime_ns": 1797507499047777000,
+      "mtime_iso": "2026-12-17T11:38:19.047777+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "08f63c207773088f29d4b631630861d05f4d239f5b6ed62b27a7b91b332be676"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/lili_pollen_edit_closed.png",
+      "size": 759287,
+      "mtime_ns": 1797506453043732400,
+      "mtime_iso": "2026-12-17T11:20:53.043732+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "3343e4c6a4ce27eb65af197efdbeae942698aed9fd4504dcf9f0c8423634d757"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/lili_pollen_hd_talk.png",
+      "size": 1886726,
+      "mtime_ns": 1797505448511461800,
+      "mtime_iso": "2026-12-17T11:04:08.511462+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "2381de0fdba05bba0dea20d0241adc9bb24d849dbfcb9c6da873428c50727d31"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/shot1_meadow_tired.png",
+      "size": 1796523,
+      "mtime_ns": 1797352494992439900,
+      "mtime_iso": "2026-12-15T16:34:54.992440+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "a551ddcbe71c59071263d39e87713aa6c10449f50dae20cecbccf243061bdfa5"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/shot3_flowers_awake.png",
+      "size": 2125828,
+      "mtime_ns": 1797416537708627700,
+      "mtime_iso": "2026-12-16T10:22:17.708628+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "dca27f1bcb475c1a8d28c4eece69f5f4d75f87cee017c9632588a42d8cddaafe"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/shot3_flowers_tired.png",
+      "size": 1786632,
+      "mtime_ns": 1797363332677800100,
+      "mtime_iso": "2026-12-15T19:35:32.677800+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "b12b68844bf8d89609574b9b97a32735bf15758cd508c07b42bd52b5cfa08794"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/shot4_bg_clean.png",
+      "size": 1878447,
+      "mtime_ns": 1797508531287774900,
+      "mtime_iso": "2026-12-17T11:55:31.287775+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "82e0e2b7d62fafd5c26edf61101930c9cc95be3f355fda7005c33e40f0ee779b"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/shot4_thanks_closed.png",
+      "size": 1978650,
+      "mtime_ns": 1797418985067168400,
+      "mtime_iso": "2026-12-16T11:03:05.067168+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "21e0ce539b08a583d7ba0860bbc8da3017a75b59ce3cab8991450cb3927766b1"
+    },
+    {
+      "relpath": "abeille-voyageuse/assets/pilot_ch06/shot4_thanks_talk.png",
+      "size": 2200733,
+      "mtime_ns": 1797421440804942300,
+      "mtime_iso": "2026-12-16T11:44:00.804942+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "40d07ba98b4e54d5173f1c3e9878fdc4cd3d3e9df3d1cbe90c6b63711bd83069"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/captions.html",
+      "size": 14800,
+      "mtime_ns": 1797333635065068900,
+      "mtime_iso": "2026-12-15T11:20:35.065069+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "92a7643aeef053f96e5ef3a46f67e513e30d5b70253654b10d2824f5b994b0fb"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_01.html",
+      "size": 17013,
+      "mtime_ns": 1797333635061067900,
+      "mtime_iso": "2026-12-15T11:20:35.061068+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "3087b6ce2134f1b79a9e86879c09fe89e1d5575b5cd565b8f5005a1eb41bc972"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_02.html",
+      "size": 15415,
+      "mtime_ns": 1797333635061067900,
+      "mtime_iso": "2026-12-15T11:20:35.061068+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "cfc39e2160b0806b10c289b29ef9e03c80f5d89d3a88efe1740a047e403e9df5"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_03.html",
+      "size": 15829,
+      "mtime_ns": 1797333635062069100,
+      "mtime_iso": "2026-12-15T11:20:35.062069+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "130b37ccf2fa6ca8622fa53172abf00ffb20cfb1f76fdbc02cde957c921fbc21"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_04.html",
+      "size": 15353,
+      "mtime_ns": 1797333635062069100,
+      "mtime_iso": "2026-12-15T11:20:35.062069+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "42667003acaa218287c643332b91623cbb27e3474ae89d505d1eea7edd818d5c"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_05.html",
+      "size": 15032,
+      "mtime_ns": 1797333635062069100,
+      "mtime_iso": "2026-12-15T11:20:35.062069+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "58095926464556923c0e79db55a1d3c3b29fc684cb48f815f0dd5c7df9522605"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_06.html",
+      "size": 16854,
+      "mtime_ns": 1797333635063068700,
+      "mtime_iso": "2026-12-15T11:20:35.063069+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "b378ceefc213d463fff3c54575059df983e6b0273fb4443390701eee0b815130"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_07.html",
+      "size": 15684,
+      "mtime_ns": 1797333635063068700,
+      "mtime_iso": "2026-12-15T11:20:35.063069+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "86220ad3fbc7f046a9d11178a62dab61cd843e0c6b1f7eda0e8b85df9b6e6c75"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_08.html",
+      "size": 15103,
+      "mtime_ns": 1797333635063068700,
+      "mtime_iso": "2026-12-15T11:20:35.063069+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0dc68aee5db507666c12033aa4a1e05b8eb6293ae88f242a0346354402ecba65"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_09.html",
+      "size": 16065,
+      "mtime_ns": 1797333635064069600,
+      "mtime_iso": "2026-12-15T11:20:35.064070+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "863cc27ff8fb232b1da85f2919c533f6256a32123c9c7aca2ebdde2d41bc1cd9"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_10.html",
+      "size": 18350,
+      "mtime_ns": 1797333635064069600,
+      "mtime_iso": "2026-12-15T11:20:35.064070+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c02d17c25d2fd985848787208c1a535d5a9858a5840da1338ac1aee785c91f49"
+    },
+    {
+      "relpath": "abeille-voyageuse/compositions/scene_11.html",
+      "size": 11459,
+      "mtime_ns": 1797333635064069600,
+      "mtime_iso": "2026-12-15T11:20:35.064070+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "d5937600a8397a225cdaf66cf49c451aac1a4d767bc9a7bdfcac3c244022e580"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p.mp4",
+      "size": 573751787,
+      "mtime_ns": 1797621635807260100,
+      "mtime_iso": "2026-12-18T19:20:35.807260+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "7e3ac0c5a40630491b85d52aed0bc558a97f759bf395b20db707f735b61b0ee1"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/L_Abeille_Voyageuse_Film_Studio_Ghibli_1080p_V3.mp4",
+      "size": 767440776,
+      "mtime_ns": 1797706989884849600,
+      "mtime_iso": "2026-12-19T19:03:09.884850+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "6c0807b429edf3d01505c308ed828a9ad329a635a2c401ecec973f9ae7de1835"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/ending_final_48k.wav",
+      "size": 9600078,
+      "mtime_ns": 1797609155103261900,
+      "mtime_iso": "2026-12-18T15:52:35.103262+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "44cce5dd78cdd699b3f079e987628eb861f76af69741cc0a37779526079d7829"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/ending_take1.flac",
+      "size": 3967067,
+      "mtime_ns": 1797609057421530600,
+      "mtime_iso": "2026-12-18T15:50:57.421530+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "a9e35619488c19fca849768cab044ccd0bc84fb5e587e532993fb2efdf5cdbd4"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/ending_take1_48k.wav",
+      "size": 9600078,
+      "mtime_ns": 1797609058702280900,
+      "mtime_iso": "2026-12-18T15:50:58.702281+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "53a65b051beac86105b33e84686aef04508b83cb1dd86062f95acc7d84705870"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/ending_take1_preview.mp3",
+      "size": 300620,
+      "mtime_ns": 1797609058894212000,
+      "mtime_iso": "2026-12-18T15:50:58.894212+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "bebf5fde1a93a71c98d678f4b058bde32fa19121a5bfaa4ae07134662db0c584"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/ending_take2.flac",
+      "size": 3898955,
+      "mtime_ns": 1797609152223840300,
+      "mtime_iso": "2026-12-18T15:52:32.223840+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "69080b154ba82d97ab7a912b04dd260108b7628277aa2cd756353d4aef0d5c40"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/ending_take2_48k.wav",
+      "size": 9600078,
+      "mtime_ns": 1797609155103261900,
+      "mtime_iso": "2026-12-18T15:52:35.103262+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "44cce5dd78cdd699b3f079e987628eb861f76af69741cc0a37779526079d7829"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/ending_take2_preview.mp3",
+      "size": 300620,
+      "mtime_ns": 1797609155295043700,
+      "mtime_iso": "2026-12-18T15:52:35.295044+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "347f4542d9646b5c85c588c41bb922964c5db334bb3de0bfda59ad1642129daa"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/opening_final_48k.wav",
+      "size": 9600078,
+      "mtime_ns": 1797608909073540100,
+      "mtime_iso": "2026-12-18T15:48:29.073540+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "40677b3324d15be65ecf6715615ae888c193550ddf6057fc46ce09cfa5cf2fa9"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/opening_take1.flac",
+      "size": 4694333,
+      "mtime_ns": 1797608907465008800,
+      "mtime_iso": "2026-12-18T15:48:27.465009+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c29ef724c4bbcda016ef1a4223b7d454c9fb4fb233166a2833b7945b74b76448"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/opening_take1_48k.wav",
+      "size": 9600078,
+      "mtime_ns": 1797608909073540100,
+      "mtime_iso": "2026-12-18T15:48:29.073540+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "40677b3324d15be65ecf6715615ae888c193550ddf6057fc46ce09cfa5cf2fa9"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/opening_take1_preview.mp3",
+      "size": 300620,
+      "mtime_ns": 1797608909271463000,
+      "mtime_iso": "2026-12-18T15:48:29.271463+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "8a89b4888e3a3552acdc2141df8d3d2a874d99824d8cdc75e0068cfa34297928"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/opening_take2.flac",
+      "size": 4670024,
+      "mtime_ns": 1797608961271214100,
+      "mtime_iso": "2026-12-18T15:49:21.271214+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0b4b16ab1a5c3444985bca0596d91937f52a20f704c2c9dbb37194104b9ec4e6"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/opening_take2_48k.wav",
+      "size": 9600078,
+      "mtime_ns": 1797608963723107800,
+      "mtime_iso": "2026-12-18T15:49:23.723108+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "7206f5a624d4ba8665fccd743d435369ea1f8b9d83cbdd3d5ae93c67a8e2ef3b"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/audio/ost/opening_take2_preview.mp3",
+      "size": 300620,
+      "mtime_ns": 1797608963916087200,
+      "mtime_iso": "2026-12-18T15:49:23.916087+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "1ad07c23fadb5b8a63d882d432bf3141d48ad5d2142476d240c8ed017de55d6e"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_01_depth.png",
+      "size": 72838,
+      "mtime_ns": 1797610432631581100,
+      "mtime_iso": "2026-12-18T16:13:52.631581+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "f6f6f2c6e9a7ea71305c5a123064b9bf782641ee1d39d4aad4d42031419060cc"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_02_depth.png",
+      "size": 84556,
+      "mtime_ns": 1797610554388629400,
+      "mtime_iso": "2026-12-18T16:15:54.388629+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0f8b5cbf966aa6f021d30cb504ac132cd719e62d7e87ad1dc02b3820ad4fe5d5"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_03_depth.png",
+      "size": 72878,
+      "mtime_ns": 1797609475242558600,
+      "mtime_iso": "2026-12-18T15:57:55.242559+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "bdf5381beb11c387f6397f08c424c8567dafd0c59d2798860a17868b3ae6ce34"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_04_depth.png",
+      "size": 73952,
+      "mtime_ns": 1797610820788851400,
+      "mtime_iso": "2026-12-18T16:20:20.788851+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "6b928a1dc4b49faff8ed054080f61272290198ab3f660d9a5dee2ec1f2220747"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_05_depth.png",
+      "size": 78706,
+      "mtime_ns": 1797612260593882200,
+      "mtime_iso": "2026-12-18T16:44:20.593882+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "1f45aae0f250acea69699149660bc9c3504d5b2e1026d2ccb97d65466444d258"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_06_depth.png",
+      "size": 93101,
+      "mtime_ns": 1797613404722011700,
+      "mtime_iso": "2026-12-18T17:03:24.722012+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "87e603299a288ca7188d11844fdcfef42fa6307dcff324729eb1f168e94c830d"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_07_depth.png",
+      "size": 78466,
+      "mtime_ns": 1797614023244639100,
+      "mtime_iso": "2026-12-18T17:13:43.244639+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "74ebefee53b69de697a271f2b25bb6315b1fb7d7d0b9c1c0796c1a7f44b335a9"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_08_depth.png",
+      "size": 70535,
+      "mtime_ns": 1797614293517685100,
+      "mtime_iso": "2026-12-18T17:18:13.517685+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "483e2c0d7ba37af09ce5e5da97d659fc8a02ea7f9b6edb1dc6e037097b238479"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_09_depth.png",
+      "size": 74978,
+      "mtime_ns": 1797610139192559700,
+      "mtime_iso": "2026-12-18T16:08:59.192560+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "a0015e7bd132e0f2ac6fbf25d494092da1abc658da064e7a4cc471124d4371e6"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_bg_10_depth.png",
+      "size": 73354,
+      "mtime_ns": 1797614415215079600,
+      "mtime_iso": "2026-12-18T17:20:15.215080+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "03cfec70fe28b96f709c48d74e65c0eacec211367da98b5efc58305848b79f44"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/depth_maps/ghibli_opening_dawn_depth.png",
+      "size": 84267,
+      "mtime_ns": 1797610264610408400,
+      "mtime_iso": "2026-12-18T16:11:04.610408+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "4d1e3095cf362b2dbe6b0613a83d320a166c3e0187acbd553b987364f61699b7"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/_ref_ghibli_bg_05.png",
+      "size": 1407816,
+      "mtime_ns": 1797611488386869400,
+      "mtime_iso": "2026-12-18T16:31:28.386869+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "5512259a8c9a81d78e0693fc35318b0d2257622a6aaa61063039ab225d42ba20"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_01.png",
+      "size": 2108834,
+      "mtime_ns": 1797610432484544000,
+      "mtime_iso": "2026-12-18T16:13:52.484544+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "b5847cb334bbf815d5190b80b4b8569713dcc00a481a06406a759d5f90f4bf53"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_02.png",
+      "size": 2170091,
+      "mtime_ns": 1797610554285121500,
+      "mtime_iso": "2026-12-18T16:15:54.285121+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "4daf6f830fc34d48203543fd358b4c13d9c872ac4ffc74172733b2838ba1468b"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_03.png",
+      "size": 2002525,
+      "mtime_ns": 1797609475101718600,
+      "mtime_iso": "2026-12-18T15:57:55.101719+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "bebb3bbe6797a2a6bb9cdd14d7e7f231cd5ce959cb6dc70aaa8774ee2b6ceb47"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_03_open.png",
+      "size": 1849788,
+      "mtime_ns": 1797610017396445600,
+      "mtime_iso": "2026-12-18T16:06:57.396446+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "2f7c5eeea24045d9c98dedd9add412db21addf94455f5ed6d8c0b4608bab9f1b"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_04.png",
+      "size": 2053349,
+      "mtime_ns": 1797610820686122300,
+      "mtime_iso": "2026-12-18T16:20:20.686122+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "050a91fe72c5ef13a6642e530ae070446d369f119256c1d26baf9d3e223b4de9"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_05.png",
+      "size": 2046561,
+      "mtime_ns": 1797612259815971700,
+      "mtime_iso": "2026-12-18T16:44:19.815972+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "96daddfe6111d4850f4f517c77bbc34f512f9a8f2d988c6cc057645ecf66f2ba"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_05_open.png",
+      "size": 1944052,
+      "mtime_ns": 1797613134584902100,
+      "mtime_iso": "2026-12-18T16:58:54.584902+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "4ff6366ffb3c56298b5aa1292bed0488e717d2f426e91c3d91cb3f7ae7247755"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_06.png",
+      "size": 2116912,
+      "mtime_ns": 1797613404554288300,
+      "mtime_iso": "2026-12-18T17:03:24.554288+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "5e43edf5d1b628468d71b4b91671fad0b8315e82d784ad6be8510c40e1cf5261"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_06_open.png",
+      "size": 2022402,
+      "mtime_ns": 1797613759082767500,
+      "mtime_iso": "2026-12-18T17:09:19.082767+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "b127aecc237b46cec953674f1331dab82ff57ce54b5e74a0697d554f99c3821f"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_07.png",
+      "size": 2173451,
+      "mtime_ns": 1797614023137843100,
+      "mtime_iso": "2026-12-18T17:13:43.137843+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "7966924f45764e65e6c81de7b11eb4e167c0fdf5aef8ef0683790f52e5f42e43"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_08.png",
+      "size": 1963443,
+      "mtime_ns": 1797614293412778600,
+      "mtime_iso": "2026-12-18T17:18:13.412779+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "e60af0e3535b2ad8464da5a4b4065790f531a430a8481b599467a28703f86990"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_09.png",
+      "size": 1968239,
+      "mtime_ns": 1797610139039544400,
+      "mtime_iso": "2026-12-18T16:08:59.039544+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c49252fcf406e064e8aabf09c3ab5251ec25acf576667d22a7113a055f29faff"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_bg_10.png",
+      "size": 2070767,
+      "mtime_ns": 1797614415103144900,
+      "mtime_iso": "2026-12-18T17:20:15.103145+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "012a12285921a49d0ee8c8842c463b6dd88c153507e9dd69ea27b722a67b4f72"
+    },
+    {
+      "relpath": "abeille-voyageuse/ghibli_film/keyframes/ghibli_opening_dawn.png",
+      "size": 2028425,
+      "mtime_ns": 1797610264510914700,
+      "mtime_iso": "2026-12-18T16:11:04.510915+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "6a37d09ff940d0feab4b0b19f2857de710f37aa5603b5460cd58bed253301083"
+    },
+    {
+      "relpath": "abeille-voyageuse/hyperframes.json",
+      "size": 318,
+      "mtime_ns": 1797270194723520000,
+      "mtime_iso": "2026-12-14T17:43:14.723520+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    {
+      "relpath": "abeille-voyageuse/index.html",
+      "size": 8195,
+      "mtime_ns": 1797333635065068900,
+      "mtime_iso": "2026-12-15T11:20:35.065069+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "924e4aac9a18a75ce098b41b02f4f77d6055ae09e165faef301a8f7a9005ebff"
+    },
+    {
+      "relpath": "abeille-voyageuse/package.json",
+      "size": 306,
+      "mtime_ns": 1797270194724511900,
+      "mtime_iso": "2026-12-14T17:43:14.724512+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "7b4b979ae51574fb4764c7e1a606555e76a2ee280b4d66865807fbe0ec96f28b"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/bible_artistique/BIBLE_ARTISTIQUE_LILI.md",
+      "size": 9884,
+      "mtime_ns": 1797870789290092700,
+      "mtime_iso": "2026-12-21T16:33:09.290093+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "bf0ce8aa2786305800727fe38ac252359d27ea5ebd72fecb067bc8c6906ef69e"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/bible_artistique/model_sheet_lili_canonique.png",
+      "size": 1040212,
+      "mtime_ns": 1797870834305853900,
+      "mtime_iso": "2026-12-21T16:33:54.305854+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "aa3212eda122dd9c015c4dbb32b87e6c56522602895ca4c3bec314f6c719d2d0"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/masters/Comparatif_V4_vs_V5_1080p30.mp4",
+      "size": 18863696,
+      "mtime_ns": 1797960931701890000,
+      "mtime_iso": "2026-12-22T17:35:31.701890+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c19ab0697773212f7a491de370e65a1c25a63bced7af4b9d5e50750bfe6bbe98"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/masters/Pilote_Coquelicots_7Plans_1080p30_V2.mp4",
+      "size": 53084937,
+      "mtime_ns": 1797871552782830800,
+      "mtime_iso": "2026-12-21T16:45:52.782831+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "31e30f97c0da89638dfa9208581974eb8ee6ade6440f4618166f88944c78fc83"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/masters/Pilote_Coquelicots_7Plans_1080p30_V3.mp4",
+      "size": 52683245,
+      "mtime_ns": 1797872740978344400,
+      "mtime_iso": "2026-12-21T17:05:40.978344+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "43fbb4d0374d18128bb8e5ef030d9cc4046d8ea1a4e343bc7dcc1a7f4f48ae8e"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/masters/Pilote_Coquelicots_7Plans_1080p30_V4.mp4",
+      "size": 106798174,
+      "mtime_ns": 1797875526029160700,
+      "mtime_iso": "2026-12-21T17:52:06.029161+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "e7da2fe6ce9f5f5621536bd9eab2603a02c8e49c3b39b1627ff476aa8cfb505f"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/masters/Pilote_Coquelicots_7Plans_1080p30_V5.mp4",
+      "size": 105063605,
+      "mtime_ns": 1797960872786840700,
+      "mtime_iso": "2026-12-22T17:34:32.786841+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "a944c7b2ffc360d48ea48a3da8bd09fac2155fff87a7379beeecb6a99699fd51"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/rapports/AUDIT_INITIAL_ET_ATOM.md",
+      "size": 4041,
+      "mtime_ns": 1797871326317794600,
+      "mtime_iso": "2026-12-21T16:42:06.317795+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "b69b2c322d1dc00aa23bfca9870a6497f93fb668aee82e8c2db466e4f5978195"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/rapports/RAPPORT_PILOTE_ET_EVALUATION.md",
+      "size": 6752,
+      "mtime_ns": 1797872801620175600,
+      "mtime_iso": "2026-12-21T17:06:41.620176+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "06bdc2b8ff8184a8887c8ce50a2187a32c449cddb7cfebc12abc867e21022388"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/rapports/WORKFLOW_GENERATION_SCENES_MANQUANTES.md",
+      "size": 4730,
+      "mtime_ns": 1797870971463677400,
+      "mtime_iso": "2026-12-21T16:36:11.463677+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "674603276a66603a1d4ccc8d11ab88fc5bff20357bbe207cc561d8b452383fd2"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/rapports/audit_ghibli_keyframes.jpg",
+      "size": 709162,
+      "mtime_ns": 1797870535045736200,
+      "mtime_iso": "2026-12-21T16:28:55.045736+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "f490a1f0b7a6bf364f9054154b959f6c834e644bb9b9a2e4330becd246d73ac1"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenario/ANALYSE_BD_15_PAGES.md",
+      "size": 13394,
+      "mtime_ns": 1797870789371319500,
+      "mtime_iso": "2026-12-21T16:33:09.371320+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "46061d90c4373739b3ea64497a1efba8b49aa5de1f72ab87472d0f36c2f8bc7c"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenario/SCENARIO_ET_DECOUPAGE_22_SCENES.md",
+      "size": 8758,
+      "mtime_ns": 1797870832039327500,
+      "mtime_iso": "2026-12-21T16:33:52.039327+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "2c3dca6d93e43e0bb2efaade8f4b2f4927383ea7c87ac1e47dc921fba4e4287e"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots/renders/pilote_coquelicots_v1.mp4",
+      "size": 52794949,
+      "mtime_ns": 1797871213274384200,
+      "mtime_iso": "2026-12-21T16:40:13.274384+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "939e0621a84fd167d49a6964809acb7ea5de37ede50208febe8060908980a0f7"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots/renders/pilote_coquelicots_v2.mp4",
+      "size": 53084937,
+      "mtime_ns": 1797871552782830800,
+      "mtime_iso": "2026-12-21T16:45:52.782831+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "31e30f97c0da89638dfa9208581974eb8ee6ade6440f4618166f88944c78fc83"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots/renders/pilote_coquelicots_v3.mp4",
+      "size": 52683245,
+      "mtime_ns": 1797872740978344400,
+      "mtime_iso": "2026-12-21T17:05:40.978344+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "43fbb4d0374d18128bb8e5ef030d9cc4046d8ea1a4e343bc7dcc1a7f4f48ae8e"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v4/audio/fleurs_bienvenue_48k.wav",
+      "size": 797262,
+      "mtime_ns": 1797873894893464000,
+      "mtime_iso": "2026-12-21T17:24:54.893464+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "fe32a5bd5bf5074005521ad25d8e14639e993a5764880180b66c63654906d7a9"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v4/audio/lili_oh_gasp_qwen3_48k.wav",
+      "size": 80718,
+      "mtime_ns": 1797874362985352400,
+      "mtime_iso": "2026-12-21T17:32:42.985353+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "f984e2f1e50a0331b61bfab2a2a803ad42cf10e129ca2e5c7c6d6f90629d2a17"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v4/audio/lili_waouh_raw.mp3",
+      "size": 0,
+      "mtime_ns": 1797873864578873300,
+      "mtime_iso": "2026-12-21T17:24:24.578873+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v4/audio/stem_bgm.wav",
+      "size": 6720220,
+      "mtime_ns": 1797874363065010500,
+      "mtime_iso": "2026-12-21T17:32:43.065011+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "b424fe65761b759cafaf2a8adac6ac119feb4e92b9e86453ce7cca70695c5905"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v4/audio/stem_sfx_amb.wav",
+      "size": 6585374,
+      "mtime_ns": 1797874363310018500,
+      "mtime_iso": "2026-12-21T17:32:43.310019+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "22f1e74aeb6f43671a30704ae708b93822d092c3639d5313e6ff8c7cae2af947"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v4/audio/stem_vo_fleurs.wav",
+      "size": 6720078,
+      "mtime_ns": 1797874363193588800,
+      "mtime_iso": "2026-12-21T17:32:43.193589+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "b73a350d34b55202784bea583b4ddbcba19623b7504230a4171ef1e6ebd4a9fb"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v4/audio/stem_vo_lili.wav",
+      "size": 6720078,
+      "mtime_ns": 1797874363124063300,
+      "mtime_iso": "2026-12-21T17:32:43.124063+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "90a6955057a41373f52eb8ce9fbd8a10e4ce3da1159ec6d857ca0010a5a4f812"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/lili_rig_v5.py",
+      "size": 24200,
+      "mtime_ns": 1797959102765914400,
+      "mtime_iso": "2026-12-22T17:05:02.765914+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "2ba3ca01bab8eb8628c0fd1d4ba3a603c813e948447d31ebbc96017bac526fe1"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/refs/comparatif_yeux_orig_v3_v4_v5.png",
+      "size": 1302434,
+      "mtime_ns": 1797958982988681300,
+      "mtime_iso": "2026-12-22T17:03:02.988681+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "b17f61108a3b39518ad11b25793b379d286581994d2a7b2488837b31a250a6f1"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/render_pilote_v5.py",
+      "size": 31546,
+      "mtime_ns": 1797959173553639600,
+      "mtime_iso": "2026-12-22T17:06:13.553640+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "5254663c8efebaf4189356ce3ca68b054e30e4b91a01d11c5d8f13005f72ad7f"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/renders/pilote_coquelicots_v5.mp4",
+      "size": 105063605,
+      "mtime_ns": 1797960872786840700,
+      "mtime_iso": "2026-12-22T17:34:32.786841+00:00",
+      "hash_mode": "head_mid_tail_4mb_sha256",
+      "sha256": "a944c7b2ffc360d48ea48a3da8bd09fac2155fff87a7379beeecb6a99699fd51"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/run_v5_tests.py",
+      "size": 15707,
+      "mtime_ns": 1797958969216700500,
+      "mtime_iso": "2026-12-22T17:02:49.216701+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "81891648201eca182036a23b2890373225ef751e08b06d889e2d8d8e950d85c4"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/tests/test_B_clignement.mp4",
+      "size": 976125,
+      "mtime_ns": 1797959189294599100,
+      "mtime_iso": "2026-12-22T17:06:29.294599+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "ac3fb435ec7896191f9aaee9081e3385be726ce2cadaa33cf2b2134f6fb4be69"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/tests/test_C_vol_horizontal.mp4",
+      "size": 1147037,
+      "mtime_ns": 1797959261409576600,
+      "mtime_iso": "2026-12-22T17:07:41.409577+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "e3e0c3c41f6d136330bdb149604344bf40d6bf70789d967e53f489ef439db746"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/tests/test_D_virage_courbe.mp4",
+      "size": 1257147,
+      "mtime_ns": 1797959333408188500,
+      "mtime_iso": "2026-12-22T17:08:53.408189+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "5302b9f5709f29c68aa4d2ed93757ad6ae6797ce5f1ad7454e1676716478569c"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/tests/test_E_stationnaire.mp4",
+      "size": 998238,
+      "mtime_ns": 1797959406905611700,
+      "mtime_iso": "2026-12-22T17:10:06.905612+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "94847c39f962e6e0d276f3fef7deba028c8811c502f8dd8596cb4fec0a74d0ab"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/tests/test_F_atterrissage.mp4",
+      "size": 1101985,
+      "mtime_ns": 1797959521116838500,
+      "mtime_iso": "2026-12-22T17:12:01.116838+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "6483fed7231c3db5a65e48f10b2a9605ef14dc1eef8e00a2ff9313e673a6c8d8"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/tests/test_G_dialogue.mp4",
+      "size": 952829,
+      "mtime_ns": 1797959597758004600,
+      "mtime_iso": "2026-12-22T17:13:17.758005+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "fa213e5ecc052f5376765c1a5b2d9ed137266d51985fc8a0bc21d45c73b75f8c"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/tests/test_H_butinage.mp4",
+      "size": 650053,
+      "mtime_ns": 1797959659238015900,
+      "mtime_iso": "2026-12-22T17:14:19.238016+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "1ef6856cdd6664bfb2c304d89838203fda4dc1d10f978d332c4235d431d5c4d3"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/tests/tests_contact_sheet_v5.jpg",
+      "size": 851969,
+      "mtime_ns": 1797959659486247900,
+      "mtime_iso": "2026-12-22T17:14:19.486248+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "dd191d0cf0b727282c2fc64cfdc8bd75fd3c0e53689e677b3119e83eb2ca3b27"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/validation/DIAGNOSTIC_V4_ET_ARCHITECTURE_V5.md",
+      "size": 4037,
+      "mtime_ns": 1797959704009835000,
+      "mtime_iso": "2026-12-22T17:15:04.009835+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "9fec1df045d1965a91608de22e6fb51fb6c1afa84239151a061f56ca0236a4e8"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/validation/RAPPORT_QA_ET_COMPARATIF_V4_V5.md",
+      "size": 4734,
+      "mtime_ns": 1797960952467492400,
+      "mtime_iso": "2026-12-22T17:35:52.467492+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "47e02327c4cb020184f9770ea40a24f2a640a56bc3085b54f86b2ed41698935f"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/validation/atom_cadence_sheet_v5.jpg",
+      "size": 151286,
+      "mtime_ns": 1797960922124466600,
+      "mtime_iso": "2026-12-22T17:35:22.124467+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "675ba5bb2c745fc2a80397b3cec4d9f190d86d919e27ecb66cadb95d254001bd"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/validation/contact_sheet_pilote_v5.jpg",
+      "size": 1223886,
+      "mtime_ns": 1797960875208135800,
+      "mtime_iso": "2026-12-22T17:34:35.208136+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "f83ec27d06e9a82f33c5519d59a8438d85f2d6e459e5c99e275b71cf47546405"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scenes/pilote_coquelicots_v5/validation/qa_pilote_v5.json",
+      "size": 2134,
+      "mtime_ns": 1797960915517621500,
+      "mtime_iso": "2026-12-22T17:35:15.517622+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "3fb6507e793ee59a01d4f2ac1db791af272bf4cafb65009339081fdfa6185491"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/scripts/generate_missing_scenes_comfy.py",
+      "size": 10350,
+      "mtime_ns": 1797871630806935300,
+      "mtime_iso": "2026-12-21T16:47:10.806935+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c145a26036313622b0347add7253a9d00aa4d5e448ababc19d319201d917bc1b"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/storyboard/STORYBOARD_22_SCENES.jpg",
+      "size": 1444298,
+      "mtime_ns": 1797870834923248600,
+      "mtime_iso": "2026-12-21T16:33:54.923249+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "99276771f5e53c6e5b67831dc2ddd6d5a662bc4a1affc1d3ede99df6ffa2e452"
+    },
+    {
+      "relpath": "abeille-voyageuse/production/storyboard/storyboard_22_scenes.json",
+      "size": 4586,
+      "mtime_ns": 1797870834306854100,
+      "mtime_iso": "2026-12-21T16:33:54.306854+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "0441b85f1160b7a528efd0468a7fbe8a9109fe0170f9654704a4c45df5a879c8"
+    },
+    {
+      "relpath": "tts-audio-suite-studio/outputs_abeille_voyageuse/01_lili_pollen_magique_qwen3_vd.wav",
+      "size": 420258,
+      "mtime_ns": 1797530569278014600,
+      "mtime_iso": "2026-12-17T18:02:49.278015+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "5a7946818613d98d83106788ce1f8186477f45f2c12ffd87e490de668d2275be"
+    },
+    {
+      "relpath": "tts-audio-suite-studio/outputs_abeille_voyageuse/02_lili_coquelicots_emerveillement_qwen3_vd.wav",
+      "size": 266658,
+      "mtime_ns": 1797528420308238700,
+      "mtime_iso": "2026-12-17T17:27:00.308239+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "13c21cf1af89cbf66c0bac99f93e6b05003f9b528a3be4b95d02a6bd968b1450"
+    },
+    {
+      "relpath": "tts-audio-suite-studio/outputs_abeille_voyageuse/03_vieux_tournesol_sagesse_qwen3_vd.wav",
+      "size": 1149858,
+      "mtime_ns": 1797530569364613500,
+      "mtime_iso": "2026-12-17T18:02:49.364614+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "eaf7cd53c6ab28b445985ddfaf0cf1983e22af094aa0b74f47c7d446f9af036f"
+    },
+    {
+      "relpath": "tts-audio-suite-studio/outputs_abeille_voyageuse/04_narratrice_conte_prairie_qwen3_vd.wav",
+      "size": 642978,
+      "mtime_ns": 1797530569466119400,
+      "mtime_iso": "2026-12-17T18:02:49.466119+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "95d9f39ab13e82fe04ac60178d71c366c965a71bb376488e3c28ac2dfc37ee64"
+    },
+    {
+      "relpath": "tts-audio-suite-studio/outputs_abeille_voyageuse/05_fleurs_merci_chatterbox23l_v3.wav",
+      "size": 253518,
+      "mtime_ns": 1797530734258874700,
+      "mtime_iso": "2026-12-17T18:05:34.258875+00:00",
+      "hash_mode": "full_sha256",
+      "sha256": "c6a48e49b16c1e553a919808929ba5b104275404230d919594f79dca3f0eec98"
+    }
+  ]
+}

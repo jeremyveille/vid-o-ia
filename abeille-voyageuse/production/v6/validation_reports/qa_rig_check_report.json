@@ -1,0 +1,148 @@
+{
+  "mode": "rig_check",
+  "pass": true,
+  "ast_guard": {
+    "checked_files": [
+      "audio_v6.py",
+      "generate_voices_v6.py",
+      "lili_rig_v6.py",
+      "multiplane_v6.py",
+      "pose_library_v6.py",
+      "render_film_v6.py",
+      "render_pilote_v6.py",
+      "render_test_5s_butinage.py"
+    ],
+    "violations": [],
+    "pass": true
+  },
+  "secondary_sprite_alpha": {
+    "pass": true,
+    "checked_count": 25,
+    "checked_paths": [
+      "assets/anime_2d/bee_friend_hd.png",
+      "assets/anime_2d/butterfly_orange_hd.png",
+      "assets/anime_2d/butterfly_purple_hd_talk.png",
+      "production/scenes/new_plates/sprite_butterfly_purple_closed.png",
+      "production/scenes/new_plates/sprite_coccinelle.png",
+      "production/scenes/new_plates/sprite_ecureuil_blink.png",
+      "production/scenes/new_plates/sprite_ecureuil_closed.png",
+      "production/scenes/new_plates/sprite_lapin_blink.png",
+      "production/scenes/new_plates/sprite_lapin_closed.png",
+      "production/scenes/new_plates/sprite_lapin_talk.png",
+      "production/scenes/new_plates/sprite_marguerites_blink.png",
+      "production/scenes/new_plates/sprite_marguerites_closed.png",
+      "production/scenes/new_plates/sprite_marguerites_talk.png",
+      "production/scenes/new_plates/sprite_oiseau_bleu_blink.png",
+      "production/scenes/new_plates/sprite_oiseau_bleu_closed.png",
+      "production/scenes/new_plates/sprite_oiseau_bleu_talk.png",
+      "production/scenes/new_plates/sprite_poussin_blink.png",
+      "production/scenes/new_plates/sprite_poussin_closed.png",
+      "production/scenes/new_plates/sprite_poussin_talk.png",
+      "production/scenes/new_plates/sprite_roses_blink.png",
+      "production/scenes/new_plates/sprite_roses_closed.png",
+      "production/scenes/new_plates/sprite_roses_talk.png",
+      "production/scenes/new_plates/sprite_tulipes_blink.png",
+      "production/scenes/new_plates/sprite_tulipes_closed.png",
+      "production/scenes/new_plates/sprite_tulipes_talk.png"
+    ],
+    "violations": []
+  },
+  "basket_fill_guard": {
+    "pass": true,
+    "checked_calls": 1,
+    "violations": []
+  },
+  "manifest_orientations": [
+    "three_quarter_r",
+    "front",
+    "three_quarter_l",
+    "profile_r",
+    "profile_l",
+    "three_quarter_back_r",
+    "three_quarter_back_l",
+    "back",
+    "high_angle",
+    "low_angle"
+  ],
+  "rig_results": {
+    "three_quarter_r": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": true,
+      "mouth_delta": 0.8941,
+      "eye_delta": 0.949,
+      "eye_roi_ssim": 1.0
+    },
+    "front": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": true,
+      "mouth_delta": 0.9816,
+      "eye_delta": 0.9961,
+      "eye_roi_ssim": 0.8892
+    },
+    "three_quarter_l": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": true,
+      "mouth_delta": 1.0,
+      "eye_delta": 1.0,
+      "eye_roi_ssim": 0.8418
+    },
+    "profile_r": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": true,
+      "mouth_delta": 0.6471,
+      "eye_delta": 0.9098,
+      "eye_roi_ssim": 0.9103
+    },
+    "profile_l": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": true,
+      "mouth_delta": 1.0,
+      "eye_delta": 0.9882,
+      "eye_roi_ssim": 0.8441
+    },
+    "three_quarter_back_r": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": false
+    },
+    "three_quarter_back_l": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": false
+    },
+    "back": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": false
+    },
+    "high_angle": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": true,
+      "mouth_delta": 0.7569,
+      "eye_delta": 1.0,
+      "eye_roi_ssim": 0.8867
+    },
+    "low_angle": {
+      "hat_max_diff": 0.0,
+      "eyes_visible": true,
+      "mouth_delta": 0.6121,
+      "eye_delta": 0.9608,
+      "eye_roi_ssim": 0.9308
+    }
+  },
+  "clock_results": {
+    "quantize_acting_clock_ok": true,
+    "on2s_hold_max_diff": 0.0,
+    "on2s_step_max_diff": 1.0,
+    "on1s_under_on3s_d01": 1.0,
+    "on1s_under_on3s_d12": 1.0
+  },
+  "stage_results": {
+    "shape": [
+      1080,
+      1920,
+      3
+    ],
+    "stage_motion_delta": 0.0115,
+    "poppy_bend_delta": 1.0,
+    "audio_v6_loaded": true
+  },
+  "errors": []
+}

@@ -1,0 +1,657 @@
+{
+  "mode": "full_film",
+  "pass": true,
+  "preservation_pass": true,
+  "probe": {
+    "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\masters\\L_Abeille_Voyageuse_Film_Animation_2D_1080p30_V6.mp4",
+    "size_bytes": 1786956045,
+    "format_duration_s": 568.933333,
+    "video": {
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "color_primaries": null,
+      "color_transfer": null,
+      "nb_frames": 17068,
+      "duration_s": 568.933333
+    },
+    "audio": {
+      "present": true,
+      "codec_name": "aac",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 257709,
+      "duration_s": 568.933333
+    },
+    "av_duration_diff_s": 0.0,
+    "chapters_count": 21,
+    "chapters": [
+      {
+        "id": 0,
+        "time_base": "1/384000",
+        "start": 0,
+        "start_time": "0.000000",
+        "end": 13056000,
+        "end_time": "34.000000",
+        "tags": {
+          "title": "Scene 01 - Ouverture, Prairie & Ruches de Lili"
+        }
+      },
+      {
+        "id": 1,
+        "time_base": "1/384000",
+        "start": 13056000,
+        "start_time": "34.000000",
+        "end": 22272000,
+        "end_time": "58.000000",
+        "tags": {
+          "title": "Scene 02 - Préparation & Porte « À l'aventure ! »"
+        }
+      },
+      {
+        "id": 2,
+        "time_base": "1/384000",
+        "start": 22272000,
+        "start_time": "58.000000",
+        "end": 30720000,
+        "end_time": "80.000000",
+        "tags": {
+          "title": "Scene 03 - Envol sur les Collines Dorées"
+        }
+      },
+      {
+        "id": 3,
+        "time_base": "1/384000",
+        "start": 30720000,
+        "start_time": "80.000000",
+        "end": 39168000,
+        "end_time": "102.000000",
+        "tags": {
+          "title": "Scene 04 - Jardins Parfumés & Ancienne Fontaine"
+        }
+      },
+      {
+        "id": 4,
+        "time_base": "1/384000",
+        "start": 39168000,
+        "start_time": "102.000000",
+        "end": 46080000,
+        "end_time": "120.000000",
+        "tags": {
+          "title": "Scene 05 - Découverte & Immersion Coquelicots (Pilote V6 P1–P4)"
+        }
+      },
+      {
+        "id": 5,
+        "time_base": "1/384000",
+        "start": 46080000,
+        "start_time": "120.000000",
+        "end": 52608000,
+        "end_time": "137.000000",
+        "tags": {
+          "title": "Scene 06 - Rencontre, Butinage & Envol Coquelicots (Pilote V6 P5–P7)"
+        }
+      },
+      {
+        "id": 6,
+        "time_base": "1/384000",
+        "start": 52608000,
+        "start_time": "137.000000",
+        "end": 63360000,
+        "end_time": "165.000000",
+        "tags": {
+          "title": "Scene 07 - Les Tulipes Ballerines Rigolotes"
+        }
+      },
+      {
+        "id": 7,
+        "time_base": "1/384000",
+        "start": 63360000,
+        "start_time": "165.000000",
+        "end": 72576000,
+        "end_time": "189.000000",
+        "tags": {
+          "title": "Scene 08 - Les Marguerites Timides"
+        }
+      },
+      {
+        "id": 8,
+        "time_base": "1/384000",
+        "start": 72576000,
+        "start_time": "189.000000",
+        "end": 81024000,
+        "end_time": "211.000000",
+        "tags": {
+          "title": "Scene 09 - Les Roses Confiture"
+        }
+      },
+      {
+        "id": 9,
+        "time_base": "1/384000",
+        "start": 81024000,
+        "start_time": "211.000000",
+        "end": 93312000,
+        "end_time": "243.000000",
+        "tags": {
+          "title": "Scene 10 - La Sagesse du Vieux Tournesol"
+        }
+      },
+      {
+        "id": 10,
+        "time_base": "1/384000",
+        "start": 93312000,
+        "start_time": "243.000000",
+        "end": 101760000,
+        "end_time": "265.000000",
+        "tags": {
+          "title": "Scene 11 - Belles Découvertes : Cascade & Carte"
+        }
+      },
+      {
+        "id": 11,
+        "time_base": "1/384000",
+        "start": 101760000,
+        "start_time": "265.000000",
+        "end": 111744000,
+        "end_time": "291.000000",
+        "tags": {
+          "title": "Scene 12 - Nouveaux Amis & Pique-Nique"
+        }
+      },
+      {
+        "id": 12,
+        "time_base": "1/384000",
+        "start": 111744000,
+        "start_time": "291.000000",
+        "end": 121728000,
+        "end_time": "317.000000",
+        "tags": {
+          "title": "Scene 13 - La Fleur Rose Fatiguée"
+        }
+      },
+      {
+        "id": 13,
+        "time_base": "1/384000",
+        "start": 121728000,
+        "start_time": "317.000000",
+        "end": 130944000,
+        "end_time": "341.000000",
+        "tags": {
+          "title": "Scene 14 - Le Réveil des Marguerites"
+        }
+      },
+      {
+        "id": 14,
+        "time_base": "1/384000",
+        "start": 130944000,
+        "start_time": "341.000000",
+        "end": 141696000,
+        "end_time": "369.000000",
+        "tags": {
+          "title": "Scene 15 - Le Papillon Violet Perdu"
+        }
+      },
+      {
+        "id": 15,
+        "time_base": "1/384000",
+        "start": 141696000,
+        "start_time": "369.000000",
+        "end": 151897600,
+        "end_time": "395.566667",
+        "tags": {
+          "title": "Scene 16 - Coucher de Soleil & Goutte de Miel"
+        }
+      },
+      {
+        "id": 16,
+        "time_base": "1/384000",
+        "start": 151897600,
+        "start_time": "395.566667",
+        "end": 164185600,
+        "end_time": "427.566667",
+        "tags": {
+          "title": "Scene 17 - Le Secret des Coquelicots"
+        }
+      },
+      {
+        "id": 17,
+        "time_base": "1/384000",
+        "start": 164185600,
+        "start_time": "427.566667",
+        "end": 179200000,
+        "end_time": "466.666667",
+        "tags": {
+          "title": "Scene 18 - Nuit Étoilée, Lanterne & 3 Médaillons"
+        }
+      },
+      {
+        "id": 18,
+        "time_base": "1/384000",
+        "start": 179200000,
+        "start_time": "466.666667",
+        "end": 193024000,
+        "end_time": "502.666667",
+        "tags": {
+          "title": "Scene 19 - Les Aventures aux Quatre Saisons"
+        }
+      },
+      {
+        "id": 19,
+        "time_base": "1/384000",
+        "start": 193024000,
+        "start_time": "502.666667",
+        "end": 207718400,
+        "end_time": "540.933333",
+        "tags": {
+          "title": "Scene 20 - Épilogue & Morale Finale"
+        }
+      },
+      {
+        "id": 20,
+        "time_base": "1/384000",
+        "start": 207718400,
+        "start_time": "540.933333",
+        "end": 218470400,
+        "end_time": "568.933333",
+        "tags": {
+          "title": "Scene 21 - Générique Officiel Cinématographique"
+        }
+      }
+    ]
+  },
+  "decode_ok": true,
+  "loudness": {
+    "mean_volume_db": -19.8,
+    "max_volume_db": -1.1,
+    "integrated_lufs": -16.0,
+    "lra_lu": 11.7,
+    "true_peak_dbtp": -1.1
+  },
+  "frame_audit": {
+    "frames_decoded": 17068,
+    "fps_reported": 30.0,
+    "mid_black_frames": 0,
+    "mid_black_indices": [],
+    "unexpected_flashes": 0,
+    "unexpected_flash_details": [],
+    "max_consecutive_full_freeze_frames": 1,
+    "full_freeze_violations": [],
+    "max_consecutive_roi_freeze_frames": 1,
+    "roi_freeze_violations": [],
+    "frame_diff_mean": 2.006,
+    "frame_diff_p95": 2.923,
+    "frame_diff_max": 83.186
+  },
+  "sum_scene_frames": 17068,
+  "per_scene": {
+    "sc_01": {
+      "duration_s": 34.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 1020,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_02": {
+      "duration_s": 24.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 720,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_03": {
+      "duration_s": 22.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 660,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_04": {
+      "duration_s": 22.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 660,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_05": {
+      "duration_s": 18.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 540,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_06": {
+      "duration_s": 17.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 510,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_07": {
+      "duration_s": 28.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 840,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_08": {
+      "duration_s": 24.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 720,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_09": {
+      "duration_s": 22.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 660,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_10": {
+      "duration_s": 32.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 960,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_11": {
+      "duration_s": 22.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 660,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_12": {
+      "duration_s": 26.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 780,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_13": {
+      "duration_s": 26.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 780,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_14": {
+      "duration_s": 24.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 720,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_15": {
+      "duration_s": 28.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 840,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_16": {
+      "duration_s": 26.566667,
+      "av_diff_s": 0.0,
+      "nb_frames": 797,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_17": {
+      "duration_s": 32.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 960,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_18": {
+      "duration_s": 39.1,
+      "av_diff_s": 0.0,
+      "nb_frames": 1173,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_19": {
+      "duration_s": 36.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 1080,
+      "decode_ok": true,
+      "pass": true
+    },
+    "sc_20": {
+      "duration_s": 38.266667,
+      "av_diff_s": 0.0,
+      "nb_frames": 1148,
+      "decode_ok": true,
+      "pass": true
+    },
+    "credits_final": {
+      "duration_s": 28.0,
+      "av_diff_s": 0.0,
+      "nb_frames": 840,
+      "decode_ok": true,
+      "pass": true
+    }
+  },
+  "non_duplication_sc05_sc06": {
+    "decoupage_scene_count": 21,
+    "other_pilot_dups": 0,
+    "sc_05_vs_sc_05_raw.mp4_ssim": 1.0,
+    "sc_06_vs_sc_06_raw.mp4_ssim": 1.0
+  },
+  "sync_checks_01_06_15_20": {
+    "sc_01": {
+      "chapter_start_s": 0.0,
+      "expected_cum_s": 0.0,
+      "boundary_offset_frames": 0.0,
+      "scene_av_diff_ms": 0.0
+    },
+    "sc_06": {
+      "chapter_start_s": 120.0,
+      "expected_cum_s": 120.0,
+      "boundary_offset_frames": 0.0,
+      "scene_av_diff_ms": 0.0
+    },
+    "sc_15": {
+      "chapter_start_s": 341.0,
+      "expected_cum_s": 341.0,
+      "boundary_offset_frames": 0.0,
+      "scene_av_diff_ms": 0.0
+    },
+    "sc_20": {
+      "chapter_start_s": 502.6667,
+      "expected_cum_s": 502.6667,
+      "boundary_offset_frames": 0.0,
+      "scene_av_diff_ms": 0.0
+    }
+  },
+  "secondary_sprite_alpha": {
+    "pass": true,
+    "checked_count": 25,
+    "checked_paths": [
+      "assets/anime_2d/bee_friend_hd.png",
+      "assets/anime_2d/butterfly_orange_hd.png",
+      "assets/anime_2d/butterfly_purple_hd_talk.png",
+      "production/scenes/new_plates/sprite_butterfly_purple_closed.png",
+      "production/scenes/new_plates/sprite_coccinelle.png",
+      "production/scenes/new_plates/sprite_ecureuil_blink.png",
+      "production/scenes/new_plates/sprite_ecureuil_closed.png",
+      "production/scenes/new_plates/sprite_lapin_blink.png",
+      "production/scenes/new_plates/sprite_lapin_closed.png",
+      "production/scenes/new_plates/sprite_lapin_talk.png",
+      "production/scenes/new_plates/sprite_marguerites_blink.png",
+      "production/scenes/new_plates/sprite_marguerites_closed.png",
+      "production/scenes/new_plates/sprite_marguerites_talk.png",
+      "production/scenes/new_plates/sprite_oiseau_bleu_blink.png",
+      "production/scenes/new_plates/sprite_oiseau_bleu_closed.png",
+      "production/scenes/new_plates/sprite_oiseau_bleu_talk.png",
+      "production/scenes/new_plates/sprite_poussin_blink.png",
+      "production/scenes/new_plates/sprite_poussin_closed.png",
+      "production/scenes/new_plates/sprite_poussin_talk.png",
+      "production/scenes/new_plates/sprite_roses_blink.png",
+      "production/scenes/new_plates/sprite_roses_closed.png",
+      "production/scenes/new_plates/sprite_roses_talk.png",
+      "production/scenes/new_plates/sprite_tulipes_blink.png",
+      "production/scenes/new_plates/sprite_tulipes_closed.png",
+      "production/scenes/new_plates/sprite_tulipes_talk.png"
+    ],
+    "violations": []
+  },
+  "lili_viseme_coverage": {
+    "evaluated": true,
+    "pass": true,
+    "min_gate_frames": 10,
+    "min_ratio": 0.6,
+    "checked_intervals_count": 16,
+    "intervals": [
+      {
+        "start_frame": 1068,
+        "end_frame": 1148,
+        "audio": "tts_s02_lili_depart.wav",
+        "gate_open_count": 75,
+        "non_closed_count": 74,
+        "coverage_ratio": 0.9867
+      },
+      {
+        "start_frame": 2694,
+        "end_frame": 2845,
+        "audio": "tts_s04_lili_curiosite.wav",
+        "gate_open_count": 99,
+        "non_closed_count": 98,
+        "coverage_ratio": 0.9899
+      },
+      {
+        "start_frame": 3621,
+        "end_frame": 3704,
+        "audio": "02_lili_coquelicots_emerveillement_qwen3_vd.wav",
+        "gate_open_count": 58,
+        "non_closed_count": 58,
+        "coverage_ratio": 1.0
+      },
+      {
+        "start_frame": 4615,
+        "end_frame": 4705,
+        "audio": "tts_s07_lili_rire.wav",
+        "gate_open_count": 76,
+        "non_closed_count": 74,
+        "coverage_ratio": 0.9737
+      },
+      {
+        "start_frame": 5183,
+        "end_frame": 5226,
+        "audio": "tts_s08_lili_compliment.wav",
+        "gate_open_count": 30,
+        "non_closed_count": 29,
+        "coverage_ratio": 0.9667
+      },
+      {
+        "start_frame": 5880,
+        "end_frame": 6143,
+        "audio": "tts_s09_lili_roses.wav",
+        "gate_open_count": 182,
+        "non_closed_count": 177,
+        "coverage_ratio": 0.9725
+      },
+      {
+        "start_frame": 7562,
+        "end_frame": 7675,
+        "audio": "tts_s11_lili_carte.wav",
+        "gate_open_count": 75,
+        "non_closed_count": 73,
+        "coverage_ratio": 0.9733
+      },
+      {
+        "start_frame": 8335,
+        "end_frame": 8479,
+        "audio": "tts_s12_lili_amis.wav",
+        "gate_open_count": 109,
+        "non_closed_count": 107,
+        "coverage_ratio": 0.9817
+      },
+      {
+        "start_frame": 9139,
+        "end_frame": 9268,
+        "audio": "tts_s13_lili_aide.wav",
+        "gate_open_count": 105,
+        "non_closed_count": 103,
+        "coverage_ratio": 0.981
+      },
+      {
+        "start_frame": 9661,
+        "end_frame": 9873,
+        "audio": "tts_s14_lili_pollen.wav",
+        "gate_open_count": 111,
+        "non_closed_count": 105,
+        "coverage_ratio": 0.9459
+      },
+      {
+        "start_frame": 10543,
+        "end_frame": 10806,
+        "audio": "tts_s15_lili_guide.wav",
+        "gate_open_count": 203,
+        "non_closed_count": 200,
+        "coverage_ratio": 0.9852
+      },
+      {
+        "start_frame": 11287,
+        "end_frame": 11395,
+        "audio": "tts_s16_lili_miel.wav",
+        "gate_open_count": 72,
+        "non_closed_count": 70,
+        "coverage_ratio": 0.9722
+      },
+      {
+        "start_frame": 11915,
+        "end_frame": 12080,
+        "audio": "tts_s17_lili_1.wav",
+        "gate_open_count": 118,
+        "non_closed_count": 115,
+        "coverage_ratio": 0.9746
+      },
+      {
+        "start_frame": 12875,
+        "end_frame": 13000,
+        "audio": "tts_s18_lili_monde.wav",
+        "gate_open_count": 79,
+        "non_closed_count": 79,
+        "coverage_ratio": 1.0
+      },
+      {
+        "start_frame": 14933,
+        "end_frame": 15049,
+        "audio": "tts_s19_lili_bzzz.wav",
+        "gate_open_count": 82,
+        "non_closed_count": 80,
+        "coverage_ratio": 0.9756
+      },
+      {
+        "start_frame": 16097,
+        "end_frame": 16168,
+        "audio": "tts_s20_lili_au_revoir.wav",
+        "gate_open_count": 62,
+        "non_closed_count": 61,
+        "coverage_ratio": 0.9839
+      }
+    ],
+    "violations": []
+  },
+  "lipsync": {
+    "evaluated": true,
+    "best_lag_frames": 1,
+    "peak_correlation": 1.4623,
+    "silent_mouth_open_pct": 0.0,
+    "pass": true
+  },
+  "artifacts": {
+    "sheet_part1": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v6\\validation_reports\\full_film_contact_sheet_part1.jpg",
+    "sheet_part1_kb": 245.54,
+    "sheet_part2": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v6\\validation_reports\\full_film_contact_sheet_part2.jpg",
+    "sheet_part2_kb": 210.31,
+    "closeup_strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v6\\validation_reports\\full_film_closeup_strip.jpg",
+    "closeup_strip_kb": 201.48
+  },
+  "errors": []
+}

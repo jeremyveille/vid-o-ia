@@ -1,0 +1,356 @@
+{
+  "completed": {
+    "still_p15_lili_generique": {
+      "file": "production\\scenes\\new_plates\\still_p15_lili_generique.png",
+      "kind": "p15_canonical_still",
+      "scene": "credits_final",
+      "pdf": "p.15",
+      "seed": 7150,
+      "elapsed_s": 1014.7
+    },
+    "medallion_tournesols": {
+      "file": "production\\scenes\\new_plates\\medallion_tournesols.png",
+      "kind": "medallion",
+      "scene": "S18",
+      "pdf": "p.12",
+      "seed": 7131,
+      "elapsed_s": 42.8
+    },
+    "bg_s04_atelier_depart": {
+      "file": "production\\scenes\\new_plates\\bg_s04_atelier_depart.png",
+      "kind": "bg_t2i",
+      "scene": "S02",
+      "pdf": "p.4",
+      "seed": 7104,
+      "elapsed_s": 70.6
+    },
+    "bg_s06_fontaine_jardin": {
+      "file": "production\\scenes\\new_plates\\bg_s06_fontaine_jardin.png",
+      "kind": "bg_t2i",
+      "scene": "S04",
+      "pdf": "p.4",
+      "seed": 7106,
+      "elapsed_s": 68.1
+    },
+    "bg_s10_tulipes_ballerines": {
+      "file": "production\\scenes\\new_plates\\bg_s10_tulipes_ballerines.png",
+      "kind": "bg_t2i",
+      "scene": "S07",
+      "pdf": "p.7",
+      "seed": 7110,
+      "elapsed_s": 68.0
+    },
+    "bg_s12_roses_confiture": {
+      "file": "production\\scenes\\new_plates\\bg_s12_roses_confiture.png",
+      "kind": "bg_t2i",
+      "scene": "S09",
+      "pdf": "p.8",
+      "seed": 7112,
+      "elapsed_s": 68.0
+    },
+    "bg_s14a_cascade_carte": {
+      "file": "production\\scenes\\new_plates\\bg_s14a_cascade_carte.png",
+      "kind": "bg_t2i",
+      "scene": "S11",
+      "pdf": "p.8",
+      "seed": 7114,
+      "elapsed_s": 70.5
+    },
+    "bg_s14b_piquenique_amis": {
+      "file": "production\\scenes\\new_plates\\bg_s14b_piquenique_amis.png",
+      "kind": "bg_t2i",
+      "scene": "S12",
+      "pdf": "p.2/8",
+      "seed": 7115,
+      "elapsed_s": 68.1
+    },
+    "bg_s15_fleur_rose_fatiguee": {
+      "file": "production\\scenes\\new_plates\\bg_s15_fleur_rose_fatiguee.png",
+      "kind": "bg_t2i",
+      "scene": "S13",
+      "pdf": "p.9",
+      "seed": 7116,
+      "elapsed_s": 68.1
+    },
+    "bg_s18_coucher_soleil_petale": {
+      "file": "production\\scenes\\new_plates\\bg_s18_coucher_soleil_petale.png",
+      "kind": "bg_t2i",
+      "scene": "S16",
+      "pdf": "p.10",
+      "seed": 7118,
+      "elapsed_s": 68.1
+    },
+    "bg_s21a_printemps_cerisiers": {
+      "file": "production\\scenes\\new_plates\\bg_s21a_printemps_cerisiers.png",
+      "kind": "bg_t2i",
+      "scene": "S19",
+      "pdf": "p.13",
+      "seed": 7121,
+      "elapsed_s": 68.1
+    },
+    "bg_s21b_ete_plage_fleurs": {
+      "file": "production\\scenes\\new_plates\\bg_s21b_ete_plage_fleurs.png",
+      "kind": "bg_t2i",
+      "scene": "S19",
+      "pdf": "p.13",
+      "seed": 7122,
+      "elapsed_s": 70.4
+    },
+    "bg_s21c_automne_champignons": {
+      "file": "production\\scenes\\new_plates\\bg_s21c_automne_champignons.png",
+      "kind": "bg_t2i",
+      "scene": "S19",
+      "pdf": "p.13",
+      "seed": 7123,
+      "elapsed_s": 70.5
+    },
+    "bg_s21d_hiver_neige_bonhomme": {
+      "file": "production\\scenes\\new_plates\\bg_s21d_hiver_neige_bonhomme.png",
+      "kind": "bg_t2i",
+      "scene": "S19",
+      "pdf": "p.13",
+      "seed": 7124,
+      "elapsed_s": 68.0
+    },
+    "still_p12_chapeau_carte_miel": {
+      "file": "production\\scenes\\new_plates\\still_p12_chapeau_carte_miel.png",
+      "kind": "bg_t2i",
+      "scene": "S18",
+      "pdf": "p.12",
+      "seed": 7125,
+      "elapsed_s": 68.0
+    },
+    "bg_s15_fleur_rose_eveillee": {
+      "file": "production\\scenes\\new_plates\\bg_s15_fleur_rose_eveillee.png",
+      "kind": "bg_edit",
+      "scene": "S13",
+      "pdf": "p.9",
+      "seed": 7119,
+      "elapsed_s": 93.0
+    },
+    "medallion_muguet_papillon": {
+      "file": "production\\scenes\\new_plates\\medallion_muguet_papillon.png",
+      "kind": "medallion",
+      "scene": "S18",
+      "pdf": "p.12",
+      "seed": 7132,
+      "elapsed_s": 42.8
+    },
+    "medallion_cerisiers_roses": {
+      "file": "production\\scenes\\new_plates\\medallion_cerisiers_roses.png",
+      "kind": "medallion",
+      "scene": "S18",
+      "pdf": "p.12",
+      "seed": 7133,
+      "elapsed_s": 42.8
+    },
+    "prop_p13_glace_fleur": {
+      "file": "production\\scenes\\new_plates\\prop_p13_glace_fleur.png",
+      "kind": "prop_rgba",
+      "scene": "S19",
+      "pdf": "p.13",
+      "seed": 7141,
+      "elapsed_s": 43.0
+    },
+    "prop_p13_ecureuil_champignons": {
+      "file": "production\\scenes\\new_plates\\prop_p13_ecureuil_champignons.png",
+      "kind": "prop_rgba",
+      "scene": "S19",
+      "pdf": "p.13",
+      "seed": 7142,
+      "elapsed_s": 42.9
+    },
+    "sprite_tulipes_closed": {
+      "file": "production\\scenes\\new_plates\\sprite_tulipes_closed.png",
+      "kind": "sprite_base",
+      "scene": "S07",
+      "pdf": "p.7",
+      "seed": 7201,
+      "elapsed_s": 40.7
+    },
+    "sprite_tulipes_talk": {
+      "file": "production\\scenes\\new_plates\\sprite_tulipes_talk.png",
+      "kind": "sprite_edit",
+      "scene": "S07",
+      "pdf": "p.7",
+      "seed": 7301,
+      "elapsed_s": 65.5
+    },
+    "sprite_tulipes_blink": {
+      "file": "production\\scenes\\new_plates\\sprite_tulipes_blink.png",
+      "kind": "sprite_edit",
+      "scene": "S07",
+      "pdf": "p.7",
+      "seed": 7401,
+      "elapsed_s": 419.3
+    },
+    "sprite_marguerites_closed": {
+      "file": "production\\scenes\\new_plates\\sprite_marguerites_closed.png",
+      "kind": "sprite_base",
+      "scene": "S08",
+      "pdf": "p.7",
+      "seed": 7202,
+      "elapsed_s": 43.0
+    },
+    "sprite_marguerites_talk": {
+      "file": "production\\scenes\\new_plates\\sprite_marguerites_talk.png",
+      "kind": "sprite_edit",
+      "scene": "S08",
+      "pdf": "p.7",
+      "seed": 7302,
+      "elapsed_s": 65.5
+    },
+    "sprite_marguerites_blink": {
+      "file": "production\\scenes\\new_plates\\sprite_marguerites_blink.png",
+      "kind": "sprite_edit",
+      "scene": "S08",
+      "pdf": "p.7",
+      "seed": 7402,
+      "elapsed_s": 411.7
+    },
+    "sprite_roses_closed": {
+      "file": "production\\scenes\\new_plates\\sprite_roses_closed.png",
+      "kind": "sprite_base",
+      "scene": "S09",
+      "pdf": "p.8",
+      "seed": 7203,
+      "elapsed_s": 42.9
+    },
+    "sprite_roses_talk": {
+      "file": "production\\scenes\\new_plates\\sprite_roses_talk.png",
+      "kind": "sprite_edit",
+      "scene": "S09",
+      "pdf": "p.8",
+      "seed": 7303,
+      "elapsed_s": 65.5
+    },
+    "sprite_roses_blink": {
+      "file": "production\\scenes\\new_plates\\sprite_roses_blink.png",
+      "kind": "sprite_edit",
+      "scene": "S09",
+      "pdf": "p.8",
+      "seed": 7403,
+      "elapsed_s": 411.6
+    },
+    "sprite_fleur_rose_closed": {
+      "file": "production\\scenes\\new_plates\\sprite_fleur_rose_closed.png",
+      "kind": "sprite_base",
+      "scene": "S13",
+      "pdf": "p.9",
+      "seed": 7204,
+      "elapsed_s": 43.0
+    },
+    "sprite_fleur_rose_talk": {
+      "file": "production\\scenes\\new_plates\\sprite_fleur_rose_talk.png",
+      "kind": "sprite_edit",
+      "scene": "S13",
+      "pdf": "p.9",
+      "seed": 7304,
+      "elapsed_s": 65.5
+    },
+    "sprite_fleur_rose_blink": {
+      "file": "production\\scenes\\new_plates\\sprite_fleur_rose_blink.png",
+      "kind": "sprite_edit",
+      "scene": "S13",
+      "pdf": "p.9",
+      "seed": 7404,
+      "elapsed_s": 409.5
+    },
+    "sprite_lapin_closed": {
+      "file": "production\\scenes\\new_plates\\sprite_lapin_closed.png",
+      "kind": "sprite_base",
+      "scene": "S12",
+      "pdf": "p.2/8",
+      "seed": 7205,
+      "elapsed_s": 43.0
+    },
+    "sprite_lapin_talk": {
+      "file": "production\\scenes\\new_plates\\sprite_lapin_talk.png",
+      "kind": "sprite_edit",
+      "scene": "S12",
+      "pdf": "p.2/8",
+      "seed": 7305,
+      "elapsed_s": 65.5
+    },
+    "sprite_lapin_blink": {
+      "file": "production\\scenes\\new_plates\\sprite_lapin_blink.png",
+      "kind": "sprite_edit",
+      "scene": "S12",
+      "pdf": "p.2/8",
+      "seed": 7405,
+      "elapsed_s": 464.0
+    },
+    "sprite_oiseau_bleu_closed": {
+      "file": "production\\scenes\\new_plates\\sprite_oiseau_bleu_closed.png",
+      "kind": "sprite_base",
+      "scene": "S12",
+      "pdf": "p.2/8",
+      "seed": 7206,
+      "elapsed_s": 43.0
+    },
+    "sprite_oiseau_bleu_talk": {
+      "file": "production\\scenes\\new_plates\\sprite_oiseau_bleu_talk.png",
+      "kind": "sprite_edit",
+      "scene": "S12",
+      "pdf": "p.2/8",
+      "seed": 7306,
+      "elapsed_s": 444.3
+    },
+    "sprite_oiseau_bleu_blink": {
+      "file": "production\\scenes\\new_plates\\sprite_oiseau_bleu_blink.png",
+      "kind": "sprite_edit",
+      "scene": "S12",
+      "pdf": "p.2/8",
+      "seed": 7406,
+      "elapsed_s": 65.5
+    },
+    "sprite_poussin_closed": {
+      "file": "production\\scenes\\new_plates\\sprite_poussin_closed.png",
+      "kind": "sprite_base",
+      "scene": "S12",
+      "pdf": "p.2",
+      "seed": 7207,
+      "elapsed_s": 43.1
+    },
+    "sprite_poussin_talk": {
+      "file": "production\\scenes\\new_plates\\sprite_poussin_talk.png",
+      "kind": "sprite_edit",
+      "scene": "S12",
+      "pdf": "p.2",
+      "seed": 7307,
+      "elapsed_s": 444.0
+    },
+    "sprite_poussin_blink": {
+      "file": "production\\scenes\\new_plates\\sprite_poussin_blink.png",
+      "kind": "sprite_edit",
+      "scene": "S12",
+      "pdf": "p.2",
+      "seed": 7407,
+      "elapsed_s": 65.5
+    },
+    "sprite_coccinelle": {
+      "file": "production\\scenes\\new_plates\\sprite_coccinelle.png",
+      "kind": "sprite_base",
+      "scene": "S12/S17",
+      "pdf": "p.2/8/11",
+      "seed": 7208,
+      "elapsed_s": 42.9
+    },
+    "sprite_ecureuil_closed": {
+      "file": "production\\scenes\\new_plates\\sprite_ecureuil_closed.png",
+      "kind": "sprite_base",
+      "scene": "S19",
+      "pdf": "p.13",
+      "seed": 7209,
+      "elapsed_s": 43.0
+    },
+    "sprite_ecureuil_blink": {
+      "file": "production\\scenes\\new_plates\\sprite_ecureuil_blink.png",
+      "kind": "sprite_edit",
+      "scene": "S19",
+      "pdf": "p.13",
+      "seed": 7409,
+      "elapsed_s": 65.4
+    }
+  }
+}
