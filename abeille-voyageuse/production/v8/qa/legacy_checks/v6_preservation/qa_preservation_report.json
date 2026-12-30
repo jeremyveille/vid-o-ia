@@ -1,6 +1,6 @@
 {
   "mode": "preservation",
-  "pass": true,
+  "pass": false,
   "baseline_file_count": 205,
   "verified_count": 205,
   "missing": [],
@@ -10,9 +10,9 @@
   "mtime_changed_sample": [],
   "git": {
     "head_expected": "1218a0e3ad6714e5700f622a6a45b7f1fc57b7a9",
-    "head_actual": "1218a0e3ad6714e5700f622a6a45b7f1fc57b7a9",
-    "head_unchanged": true,
-    "log_1": "1218a0e docs: record GitHub repository origin in PROJECT_STATE.md",
+    "head_actual": "8277f51acb41a9c658b5e613a4d305b8ab0d9577",
+    "head_unchanged": false,
+    "log_1": "8277f51 docs(state): update PROJECT_STATE.md through V8 Lili Vivante",
     "status_branch": "## main...origin/main",
     "ahead_clean": true,
     "modified_preserved_files": []
