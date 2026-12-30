@@ -359,3 +359,37 @@
   - `RAPPORT_QA_FINAL_V8.md` : évaluation complète des 10 critères qualité + tableau comparatif V6/V7/V8 + métriques vérifiées des 21 scènes.
   - **`qa_v8_suite.py --mode full_film` : `overall_pass = True`** (`verify_baselines_readonly_v8 = PASS` + `qa_full_film_v8 = PASS`, planches `qa/full_film_v8_part1.jpg`, `qa/full_film_v8_part2.jpg` et `comparatif_v6_v8_strip.jpg` inspectées visuellement).
   - **Checkpoint M5 :** `abeille-voyageuse/production/v8/checkpoints/state_m5.md`.
+
+---
+
+## 20. Animation 2D Cinématographique V9 (`production/v9/`) — Pilotes Prioritaires Coquelicots & Fleur Fatiguée + Workflows ComfyUI Pika H3 Flex FL2VA — **PILOTES V9 VALIDÉS, ATTENTE FILE COMFYUI (29/12/2026)**
+
+> **Protection des acquis :** Masters `V6`, `V6_Partage`, `V7`, `V8`, `V8_Partage`, pilotes `V2–V8`, décors, voix (`50` WAV `48 kHz` + `5` TTS WAV) et assets canoniques **100 % préservés intacts**. Aucun push/merge Git effectué, aucune dépense cloud engagée.
+> **Règle vocale verrouillée :** **100 % français natif à accent parisien** (`TTS-Audio-Suite`, `Qwen3-TTS 1.7B VoiceDesign`, `language: "French"`, `"pure native Parisian French accent"`).
+
+- **Diagnostic V8 & Nouveau Découpage Technique V9 :**
+  - `abeille-voyageuse/production/v9/RAPPORT_ANALYSE_V8_ET_DECOUPAGE_V9.md` (analyse image par image de `1:52–1:56` et `4:56`, plan de déploiement sur les 21 scènes).
+- **Architecture V9 (`abeille-voyageuse/production/v9/engine/`) :**
+  - `world_v9.py` : caméra multiplan 2,5D depth-sliced, **plongée POV cinétique** entre coquelicots peints, occultation Z propre (`include_stems=False`), flexion pétale élastique (`~24,5 px`), souffle d'ailes (*downwash*), reflets rivière animés, **réveil organique** de la tige (onde dorée douce + redressement élastique sans pop).
+  - `animator_v9.py` : `WingDriverV9` (7 modes : `fast`, `flutter`, `glide`, `brake`, `clap`, `gentle`, `rest`), `SecondaryChainV9` (ressorts amortis chapeau/fleur/sac/antennes/panier), `pose_switch_smear`, `pre_speech_inhale`, regard directionnel borné `<= 3,5 px` sur `LiliCinemaRigV8` read-only.
+- **Intégration ComfyUI Locale (`production/v9/comfy/`, `video_pika_h3_flex_fl2va`, 100 % gratuit / local) :**
+  - `14` keyframes canoniques Start/End (`1024×576`) générés et uploadés dans ComfyUI (`keyframes/`).
+  - `7` workflows `Pika H3 Flex FL2VA` 6 steps (`workflows/wf_poppy_land.json`, `wf_poppy_react.json`, `wf_poppy_forage.json`, `wf_poppy_takeoff.json`, `wf_poppy_fly.json`, `wf_tired_approach.json`, `wf_tired_awaken.json`) validés (`valid: true`, `error_count: 0`, `spends_credits: false`).
+  - Job test **`14e498d5-a186-4b03-aaca-f075bf320339`** (`wf_poppy_land.json`) en file d'attente position 2 (respect strict du choix utilisateur de ne **pas** annuler le job préexistant `ef99738f-0349-4b0b-bc73-138babf70fba` en position 1).
+- **Pilotes V9 Livrés & QA (`qa_v9_pilots.py` — `overall_pass = true`, 4/4 `PASS`) :**
+  1. **Pilote Coquelicots V9 (`26,80 s`, `804 f`, 10 plans) :** `production/masters/Pilote_Coquelicots_V9_Audio_1080p30.mp4` (`42,41 Mo`, `-15,77 LUFS`, `TP -1,50 dBTP`, `av_diff = 0,0 s`) + `Silent` (`41,56 Mo`). `mid_black = 0`, `flashes = 0`, `max_freeze = 0`, `max_jerk = 0,83422`, `peak_petal_dip_px = 24,5023`, `blink_std = 1,2054 s`, `lag = 0 f`, `corr = 0,9397`, `sil_closed = 1,0`, panier `S06/S07/S08` (`14 642 / 33 488 / 20 498 px`).
+  2. **Pilote Fleur Fatiguée V9 (`24,20 s`, `726 f`, 8 plans) :** `production/masters/Pilote_Fleur_Fatiguee_V9_Audio_1080p30.mp4` (`34,07 Mo`, `-15,89 LUFS`, `TP -1,67 dBTP`, `av_diff = 0,0 s`) + `Silent` (`33,31 Mo`). `mid_black = 0`, `flashes = 0`, `max_freeze = 0`, `max_jerk = 0,04196`, `blink_std = 1,2817 s`, `lag = 0 f`, `corr = 0,9584`, `sil_closed = 1,0`.
+- **Comparatifs Côte à Côte V8/V9 & Rapports (`production/v9/`) :**
+  - `comparisons/Comparatif_Poppy_V8_vs_V9_1080p30.mp4` + `comparatif_poppy_v8_v9_strip.jpg`.
+  - `comparisons/Comparatif_Fleur_Fatiguee_V8_vs_V9_1080p30.mp4` + `comparatif_fleur_fatiguee_v8_v9_strip.jpg`.
+  - `abeille-voyageuse/production/v9/RAPPORT_PILOTES_V9.md`, `pilots/poppy/slowmo_landing_v9_strip.jpg`, `pilots/tired_flower/slowmo_revival_v9_strip.jpg`.
+- **Pilotes Hybrides V9 ComfyUI (`LTX-2 19B Distilled FP8` + Multiplan V9 + Lip-Sync FR Parisien) — VALIDÉS (`8/8` clips LTX-2 locaux gratuits sur AMD Radeon RX 6700 XT, `~148–193 s`/clip, `0` erreur finale) :**
+  - Benchmark matériel réel : `Pika H3 Flex FL2VA` (`minimax_h3_fl2va` INT8 + `qwen3vl_32b_nvfp4`) basculait en émulation CPU (`0 % GPU`, bloqué `0/6` après 6 min) ; **`LTX-2 19B Distilled FP8`** (`768×448`, `73 f = 2,92 s`, 8 étapes, `VAEDecodeTiled`, `tile_size=256` VRAM-safe) s'exécute nativement sur la **RX 6700 XT** à **`~11–14 s/step`**.
+  - `8/8` clips dans `production/v9/comfy/outputs_ltx2/` : `ltx2_poppy_fly.mp4` (`176,8 s`), `ltx2_poppy_react.mp4` (`188,5 s`), `ltx2_poppy_land.mp4` (`184,2 s`), `ltx2_poppy_forage.mp4` (`180,3 s`), `ltx2_poppy_takeoff.mp4` (`148,3 s`, graine `9194`), `ltx2_tired_approach.mp4` (`192,6 s`), `ltx2_tired_listen.mp4` (`148,6 s`), `ltx2_tired_awaken.mp4` (`168,4 s`).
+  - **Masters Hybrides V9 ComfyUI (`production/masters/`) :**
+    - `Pilote_Coquelicots_V9_ComfyUI_1080p30.mp4` (`41,59 Mo`, `26,80 s`, `1920×1080@30` H.264 `yuv420p`, AAC `48 kHz` stéréo `fra`, accent parisien natif `-15,77 LUFS`).
+    - `Pilote_Fleur_Fatiguee_V9_ComfyUI_1080p30.mp4` (`33,47 Mo`, `24,20 s`, `1920×1080@30` H.264 `yuv420p`, AAC `48 kHz` stéréo `fra`, accent parisien natif `-15,89 LUFS`).
+  - **Comparatifs V8 vs V9 ComfyUI (`production/v9/comparisons/`) :** `Comparatif_Poppy_V8_vs_V9_ComfyUI_1080p30.mp4`, `Comparatif_Fleur_Fatiguee_V8_vs_V9_ComfyUI_1080p30.mp4`, `pilote_coquelicots_v9_comfyui_strip.jpg`, `pilote_fleur_fatiguee_v9_comfyui_strip.jpg`.
+- **Prochaines étapes :**
+  1. Validation artistique par visionnage/écoute (image + voix parisiennes) des deux pilotes hybrides **V9 ComfyUI**.
+  2. Déploiement de la même pipeline hybride (**`LTX-2 19B Distilled`** sur les plans héros + multiplan V9 + lip-sync spectral FR parisien) sur les **21 scènes** pour assembler `L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V9_1080p30_Partage.mp4`.
