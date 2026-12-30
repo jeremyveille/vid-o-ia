@@ -1,0 +1,114 @@
+{
+  "pilot": "poppy_v9",
+  "duration_s": 26.8,
+  "frames": 804,
+  "fps": 30,
+  "render_elapsed_s": 292.95,
+  "max_jerk_px_f3": 0.83422,
+  "per_shot_jerk": [
+    0.1235,
+    0.0,
+    0.23071,
+    0.04572,
+    0.1061,
+    0.83422,
+    0.0,
+    0.00274,
+    0.00376,
+    0.15293
+  ],
+  "peak_petal_dip_px": 24.5023,
+  "blink_interval_std_s": 1.2054,
+  "lip_sync_lag_frames": 0,
+  "lip_sync_corr": 0.9397,
+  "silent_mouth_closed_ratio": 1.0,
+  "loudness": {
+    "input_stats": {
+      "input_i": "-25.42",
+      "input_tp": "-5.11",
+      "input_lra": "13.50",
+      "input_thresh": "-35.94",
+      "output_i": "-15.77",
+      "output_tp": "-1.50",
+      "output_lra": "5.30",
+      "output_thresh": "-25.99",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.23"
+    },
+    "duration_s": 26.8,
+    "target_i": -16.0,
+    "target_tp": -1.5
+  },
+  "shots": [
+    {
+      "si": 0,
+      "id": "S01",
+      "n_frames": 96,
+      "elapsed_s": 176.09,
+      "min_basket_alpha_area": 0
+    },
+    {
+      "si": 1,
+      "id": "S02",
+      "n_frames": 63,
+      "elapsed_s": 62.76,
+      "min_basket_alpha_area": 0
+    },
+    {
+      "si": 2,
+      "id": "S03",
+      "n_frames": 66,
+      "elapsed_s": 109.69,
+      "min_basket_alpha_area": 0
+    },
+    {
+      "si": 3,
+      "id": "S04",
+      "n_frames": 75,
+      "elapsed_s": 116.06,
+      "min_basket_alpha_area": 0
+    },
+    {
+      "si": 4,
+      "id": "S05",
+      "n_frames": 66,
+      "elapsed_s": 102.39,
+      "min_basket_alpha_area": 0
+    },
+    {
+      "si": 5,
+      "id": "S06",
+      "n_frames": 63,
+      "elapsed_s": 99.25,
+      "min_basket_alpha_area": 14642
+    },
+    {
+      "si": 6,
+      "id": "S07",
+      "n_frames": 69,
+      "elapsed_s": 100.43,
+      "min_basket_alpha_area": 33488
+    },
+    {
+      "si": 7,
+      "id": "S08",
+      "n_frames": 90,
+      "elapsed_s": 125.06,
+      "min_basket_alpha_area": 20498
+    },
+    {
+      "si": 8,
+      "id": "S09",
+      "n_frames": 114,
+      "elapsed_s": 137.9,
+      "min_basket_alpha_area": 0
+    },
+    {
+      "si": 9,
+      "id": "S10",
+      "n_frames": 102,
+      "elapsed_s": 102.76,
+      "min_basket_alpha_area": 0
+    }
+  ]
+}
