@@ -440,3 +440,23 @@
   - **`L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V11_1080p30_Partage.mp4`** (`CRF 21`, **`277,40 Mo`**, mêmes specs/chapitres/loudness).
 - **Rapports & comparatifs (`production/v11/`) :** `Rapport_QA_V11.md`, `Comparatif_V10_V11.md`, `qa/qa_v11_report.json`, 4 vidéos comparatives V10 vs V11 & planches `v11_full_part1.jpg`, `v11_full_part2.jpg`.
 - **Statut :** terminé et vérifié techniquement + planches visuelles ; en attente de visionnage/écoute humaine intégrale. Aucun push Git effectué.
+
+---
+
+## 23. Animation 2D Cinématographique V12 (`production/v12/`) — Bible Artistique, 13 Plans MiniMax H3 Non-Turbo, Zéro Fantôme (`05:50` & 15 Plages), Audit Vocal Parisien — **LIVRÉ & QA `5/5 PASS` (31/12/2026)**
+
+> **Protection des acquis :** Tous les masters `V1–V11` et références canoniques (`lili_pollen.png`, `lili_fly.png`, `lili_lantern.png`) sont **100 % préservés intacts**. Aucun push/merge Git effectué, aucune dépense cloud engagée.
+> **Verdict vocal honnête (Section 11) :** 3 essais `Qwen3-TTS 1.7B VoiceDesign` générés (`Test_Narratrice_Accent_Parisien_V12.wav`) et **écoutés** — `essai_1` et `essai_2` rejetés (nasales/prononciation altérées : *« déplace »*, *« matam »*, *« cet enstante »*), `essai_3` naturel mais timbre variable. **Identité vocale française parisienne validée (`04_narratrice_conte_prairie_qwen3_vd.wav`, Lili, Vieux Tournesol) préservée intégralement.**
+
+- **Bible artistique & technique :** `abeille-voyageuse/production/v12/Bible_Artistique_V12.md` (principes de *Le Château ambulant*, *Kiki*, *Totoro*, *Arrietty* sans copie).
+- **Correction anti-fantôme globale (`engine/deghost_v12.py`) :** scan complet (`audit/scan_all_crossfades.py`) puis suppression des **15 fondus enchaînés internes** dédoublant Lili (`sc_01`, `sc_02`, `sc_09`, `sc_10×4`, **`sc_15` @ `05:50`**, `sc_17`, `sc_18×2`, `sc_19×4`). Preuve visuelle : `qa/v12_proof_5m50_no_ghost.jpg`.
+- **5 nouveaux plans `MiniMax H3 non-turbo` (20 étapes, `672×384@24`, `v11_cel_restore`, `5/5` réussis, `0` erreur) — soit `13` plans MiniMax H3 au total dans V12 :**
+  - `minimax_v12_sunflower_talk.mp4` (`766,6 s`), `minimax_v12_sunflower_listen.mp4` (`756,5 s`), `minimax_v12_roses_scent.mp4` (`762,2 s`), `minimax_v12_picnic_alive.mp4` (`767,0 s`), `minimax_v12_sunset_sleep.mp4` (`761,8 s`).
+- **Livrables V12 (`production/masters/`, `qa_v12.py` : `overall_pass = true`, `5/5 PASS`) :**
+  1. `Pilote_Coquelicots_V12_1080p30.mp4` (`39,91 Mo`, `26,80 s`, `-15,9 LUFS`, TP `-1,5 dBFS`, `mid_blk=0`, `frz=0`).
+  2. `Pilote_Fleur_Fatiguee_V12_1080p30.mp4` (`30,16 Mo`, `24,20 s`, `-16,0 LUFS`, TP `-1,8 dBFS`, `mid_blk=0`, `frz=0`).
+  3. `Pilote_Vieux_Tournesol_V12_1080p30.mp4` (`38,07 Mo`, `32,00 s`, `-16,1 LUFS`, TP `-1,5 dBFS`, `mid_blk=0`, `frz=0`, `4` fondus nettoyés + `2` plans MiniMax H3).
+  4. `L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V12_Master_1080p30.mp4` (`CRF 15`, **`714,87 Mo`**, `558,131 s`, `20` chapitres MP4, `-16,0 LUFS`, TP `-1,4 dBFS`, `mid_blk=0`, `frz=0`).
+  5. `L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V12_1080p30_Partage.mp4` (`CRF 21`, **`278,93 Mo`**, mêmes specs/chapitres/loudness).
+- **Rapports & comparatifs (`production/v12/`) :** `Rapport_QA_V12.md`, `Comparatif_V11_V12.md`, `qa/qa_v12_report.json`, `Comparatif_5m50_V11_vs_V12_NoGhost.mp4`, `Comparatif_Vieux_Tournesol_V11_vs_V12_1080p30.mp4`, `v12_full_part1.jpg`, `v12_full_part2.jpg`.
+- **Prochaines étapes :** validation humaine par visionnage/écoute intégrale du film V12 ; aucune opération Git destructive ni push effectués.
