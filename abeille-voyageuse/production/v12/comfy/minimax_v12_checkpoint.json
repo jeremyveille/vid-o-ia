@@ -1,0 +1,42 @@
+{
+  "minimax_v12_sunflower_talk": {
+    "status": "done",
+    "prompt_id": "90d9932b-53ad-4d0f-959d-8649be08f6db",
+    "elapsed_s": 766.6,
+    "size_mb": 0.53,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_sunflower_talk.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_sunflower_talk_strip.jpg"
+  },
+  "minimax_v12_sunflower_listen": {
+    "status": "done",
+    "prompt_id": "3661a62d-fa96-4328-bf84-da46d1b7d22d",
+    "elapsed_s": 756.5,
+    "size_mb": 0.58,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_sunflower_listen.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_sunflower_listen_strip.jpg"
+  },
+  "minimax_v12_roses_scent": {
+    "status": "done",
+    "prompt_id": "7fbce8cb-754b-4fa9-a0ab-b2b59d79cab6",
+    "elapsed_s": 762.2,
+    "size_mb": 0.75,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_roses_scent.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_roses_scent_strip.jpg"
+  },
+  "minimax_v12_picnic_alive": {
+    "status": "done",
+    "prompt_id": "82b380f4-1b1b-4bd7-9fbb-4d64e3a6fd31",
+    "elapsed_s": 767.0,
+    "size_mb": 0.51,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_picnic_alive.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_picnic_alive_strip.jpg"
+  },
+  "minimax_v12_sunset_sleep": {
+    "status": "done",
+    "prompt_id": "28eae612-34e3-46ae-ad90-876a90a198db",
+    "elapsed_s": 761.8,
+    "size_mb": 0.32,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_sunset_sleep.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v12\\comfy\\outputs_minimax_v12\\minimax_v12_sunset_sleep_strip.jpg"
+  }
+}
