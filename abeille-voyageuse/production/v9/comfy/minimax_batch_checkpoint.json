@@ -1,0 +1,58 @@
+{
+  "minimax_poppy_fly": {
+    "status": "done",
+    "prompt_id": "0430bb76-bc72-4f33-a025-1f6bd43497f2",
+    "elapsed_s": 751.0,
+    "size_mb": 0.95,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_poppy_fly.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_poppy_fly_strip.jpg"
+  },
+  "minimax_poppy_react": {
+    "status": "done",
+    "prompt_id": "15b20b1f-55ae-431b-bf36-9b35c2bb144f",
+    "elapsed_s": 736.1,
+    "size_mb": 0.35,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_poppy_react.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_poppy_react_strip.jpg"
+  },
+  "minimax_poppy_forage": {
+    "status": "done",
+    "prompt_id": "3d750710-a716-4441-abaf-fc0dbe81d435",
+    "elapsed_s": 746.1,
+    "size_mb": 0.49,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_poppy_forage.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_poppy_forage_strip.jpg"
+  },
+  "minimax_poppy_takeoff": {
+    "status": "done",
+    "prompt_id": "7369e54d-f899-4d12-bb22-cdd118cc3aae",
+    "elapsed_s": 751.4,
+    "size_mb": 0.53,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_poppy_takeoff.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_poppy_takeoff_strip.jpg"
+  },
+  "minimax_tired_approach": {
+    "status": "done",
+    "prompt_id": "d67b2a68-a0b2-420b-9c08-9654b40658ad",
+    "elapsed_s": 746.3,
+    "size_mb": 0.46,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_tired_approach.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_tired_approach_strip.jpg"
+  },
+  "minimax_tired_listen": {
+    "status": "done",
+    "prompt_id": "628c06e4-3f18-4429-bebe-1a76c2d7a06d",
+    "elapsed_s": 751.6,
+    "size_mb": 0.44,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_tired_listen.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_tired_listen_strip.jpg"
+  },
+  "minimax_tired_awaken": {
+    "status": "done",
+    "prompt_id": "700f8c63-f022-4071-a5d0-feba37db5a0a",
+    "elapsed_s": 746.4,
+    "size_mb": 0.44,
+    "mp4": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_tired_awaken.mp4",
+    "strip": "C:\\Users\\jerem\\vid\u00e9o ia\\abeille-voyageuse\\production\\v9\\comfy\\outputs_minimax\\minimax_tired_awaken_strip.jpg"
+  }
+}
