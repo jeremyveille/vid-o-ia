@@ -1,0 +1,69 @@
+{
+  "overall_pass": true,
+  "checks": [
+    {
+      "file": "Pilote_Coquelicots_V10_Cinema_1080p30.mp4",
+      "size_mb": 39.25,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "codec": "h264",
+      "frames": 736,
+      "duration_s": 24.6,
+      "audio_streams": 1,
+      "mid_black_frames": 0,
+      "unexpected_flashes": 0,
+      "max_consec_freeze_frames": 1,
+      "pass": true
+    },
+    {
+      "file": "Pilote_Coquelicots_V10_Silent_1080p30.mp4",
+      "size_mb": 38.52,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "codec": "h264",
+      "frames": 739,
+      "duration_s": 24.633,
+      "audio_streams": 0,
+      "mid_black_frames": 0,
+      "unexpected_flashes": 0,
+      "max_consec_freeze_frames": 1,
+      "pass": true
+    },
+    {
+      "file": "Pilote_Fleur_Fatiguee_V10_Cinema_1080p30.mp4",
+      "size_mb": 35.93,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "codec": "h264",
+      "frames": 738,
+      "duration_s": 24.5997,
+      "audio_streams": 1,
+      "mid_black_frames": 0,
+      "unexpected_flashes": 0,
+      "max_consec_freeze_frames": 1,
+      "pass": true
+    },
+    {
+      "file": "Pilote_Fleur_Fatiguee_V10_Silent_1080p30.mp4",
+      "size_mb": 35.16,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "codec": "h264",
+      "frames": 738,
+      "duration_s": 24.5997,
+      "audio_streams": 0,
+      "mid_black_frames": 0,
+      "unexpected_flashes": 0,
+      "max_consec_freeze_frames": 1,
+      "pass": true
+    }
+  ]
+}
