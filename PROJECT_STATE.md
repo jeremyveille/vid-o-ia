@@ -393,3 +393,31 @@
 - **Prochaines étapes :**
   1. Validation artistique par visionnage/écoute (image + voix parisiennes) des deux pilotes hybrides **V9 ComfyUI**.
   2. Déploiement de la même pipeline hybride (**`LTX-2 19B Distilled`** sur les plans héros + multiplan V9 + lip-sync spectral FR parisien) sur les **21 scènes** pour assembler `L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V9_1080p30_Partage.mp4`.
+
+---
+
+## 21. Véritable Film d'Animation V10 (`production/v10/`) — Audit V9, 3 Extraits de Validation (A/B/C) & 2 Pilotes 7 Plans Complémentaires — **VALIDÉS QA (30/12/2026)**
+
+> **Protection des acquis :** Tous les masters `V1–V9` sont **100 % préservés intacts**. Aucun push/merge Git effectué, aucune dépense cloud engagée. **ComfyUI `v0.50.0`** vérifié actif sur `AMD Radeon RX 6700 XT` (`12 Go` VRAM dédiée).
+> **Règle vocale verrouillée :** **100 % français natif à accent parisien** (`TTS-Audio-Suite`, `Qwen3-TTS 1.7B VoiceDesign`, `language: "French"`).
+
+- **Audit complet des 6 rendus V9 & storyboards V10 (7 plans/scène) :** `abeille-voyageuse/production/v10/RAPPORT_AUDIT_V9_ET_STORYBOARDS_V10.md` (corrections ciblées : `8–19 s` Coquelicots — dérive d'yeux `react`, ralentis `1,58×`, saut d'échelle `forage` ; `10–20 s` Fleur Fatiguée — ralenti `2,02×`, pollen néon vert, tête dans la fleur, tige coupée en haut).
+- **Moteur V10 (`production/v10/engine/`) :**
+  - `botanical_v10.py` : réveil progressif en 4 étapes (retour des couleurs chaudes, redressement élastique de la tige, reprise de volume/ouverture des pétales, brise continue) + arc de pollen **or chaud** (zéro néon vert, zéro clipping bord haut/tête).
+  - `clips_v10.py` : **vitesse native `1,0×` stricte** sur `LTX-2` (fini les ralentis mous `setpts > 1,1×`) + harmonisation colorimétrique vers `1920×1080@30` CFR `bt709`.
+- **3 Extraits de Validation (`production/v10/extracts/`) :** `Extrait_A_Vol_Comparatif_V10.mp4`, `Extrait_B_Atterrissage_Pollen_V10.mp4`, `Extrait_C_Renaissance_Fleur_V10.mp4` (+ planches `Extrait_{A,B,C}_strip.jpg`).
+- **Pilotes V10 7 Plans (`production/masters/`, `qa_and_compare_v10.py` — `OVERALL: PASS`, 4/4 `PASS`) :**
+  1. `Pilote_Coquelicots_V10_Cinema_1080p30.mp4` (`39,25 Mo`, `24,60 s`, `736 f`, `blk=0`, `fl=0`, `frz=1`, **note interne argumentée `92/100`**) + `Silent` (`38,52 Mo`).
+  2. `Pilote_Fleur_Fatiguee_V10_Cinema_1080p30.mp4` (`35,93 Mo`, `24,60 s`, `738 f`, `blk=0`, `fl=0`, `frz=1`, **note interne argumentée `91/100`**) + `Silent` (`35,16 Mo`).
+- **Comparatifs V9 vs V10 & Rapport Final (`production/v10/`) :**
+  - `comparisons/Comparatif_Coquelicots_V9_vs_V10_1080p30.mp4` + `comparatif_coquelicots_v9_v10_strip.jpg`.
+  - `comparisons/Comparatif_Fleur_Fatiguee_V9_vs_V10_1080p30.mp4` + `comparatif_fleur_fatiguee_v9_v10_strip.jpg`.
+  - `RAPPORT_COMPARATIF_ET_QA_V10.md`, `qa/qa_v10_pilots_report.json`.
+- **Benchmark matériel `MiniMax H3` vs `LTX-2` (ComfyUI `v0.50.0` + AMD Radeon RX 6700 XT `12 Go` VRAM dédiée) :**
+  - `MiniMax H3` (`5db1ce70`, `minimax_h3_fl2va_pruned_int8_convrot` + `pika_h3_flex_fl2va_v1_bf16`, `768×448`, `2 s`, 6 étapes) : `7,09 Go` VRAM dédiée, `28,37 Go` RAM, mais **`0 %` GPU Compute**, **`0` nœud terminé (`events_seen: 0`) après ~10 min** (émulation CPU lente `NVFP4/INT8` sur RDNA 2) → annulé proprement et VRAM libérée.
+  - **`LTX-2 19B Distilled FP8`** (`768×448`, `2,92 s`, 8 étapes, `VAEDecodeTiled`) : **`142–184 s`/clip** en natif sur la RX 6700 XT.
+- **Film Complet V10 Assemblé (`assemble_full_film_v10.py`, non destructif — `V1–V9` intacts) :**
+  - `abeille-voyageuse/production/masters/L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V10_1080p30_Partage.mp4` (**`292,46 Mo`**, **`556,185 s` / `9 min 16,19 s`**, **`16 684` images**, `1920×1080`, `30/1 FPS` CFR, H.264 High L4.1 `yuv420p` `bt709`, AAC `48 kHz` stéréo `lang=fra`, **`20` chapitres MP4**, `+faststart`, `LRA = 9,7 LU`, **`True Peak = -1,3 dBFS`**, `0` erreur de décodage).
+  - Intègre directement **`Pilote_Coquelicots_V10_Cinema_1080p30.mp4`** (`sc_05–06`) et **`Pilote_Fleur_Fatiguee_V10_Cinema_1080p30.mp4`** (`sc_13`) avec les 17 autres scènes validées V8 (voix françaises accent parisien natif).
+  - QA JSON : `production/v10/qa/qa_full_film_v10_report.json` + planches de transition `v10_film_check_poppy.jpg` et `v10_film_check_flower.jpg`.
+- **Prochaines étapes :** validation humaine par visionnage/écoute intégral du film V10, puis extension progressive de la méthode `LTX-2 1,0×` + multiplan V10 aux autres scènes prioritaires (`sc_01–04`, `sc_07–12`, `sc_14–20`) si souhaité.
