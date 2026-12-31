@@ -53,7 +53,7 @@ abeille-voyageuse/production/**/*.png
 abeille-voyageuse/production/**/*.jpg
 abeille-voyageuse/production/**/*.jpeg
 abeille-voyageuse/production/**/_tmp*/
-abeille-voyageuse/production/**/_assemble_tmp/
+abeille-voyageuse/production/**/_assemble_tmp*/
 abeille-voyageuse/production/**/_full_film_tmp/
 abeille-voyageuse/production/**/_sfx_cache/
 abeille-voyageuse/production/**/cuts.json
