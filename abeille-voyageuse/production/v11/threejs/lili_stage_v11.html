@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>L'Abeille Voyageuse V11 — Scène Multiplan 2.5D Three.js r186</title>
+  <style>
+    html, body { margin: 0; padding: 0; overflow: hidden; background: #0e1410; font-family: system-ui, sans-serif; }
+    canvas { display: block; width: 100vw; height: 100vh; }
+    #hud {
+      position: fixed; left: 16px; bottom: 14px; color: #f6ead0;
+      background: rgba(14, 20, 16, 0.72); border: 1px solid rgba(255, 224, 130, 0.35);
+      border-radius: 10px; padding: 10px 14px; font-size: 13px; backdrop-filter: blur(6px);
+    }
+    #hud button {
+      background: #2b3a2e; color: #ffe7a1; border: 1px solid rgba(255, 224, 130, 0.45);
+      border-radius: 6px; padding: 4px 10px; margin-right: 6px; cursor: pointer; font-weight: 600;
+    }
+    #hud button.active { background: #c96f2d; color: #fff; }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.186.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="hud">
+    <strong id="shotLabel">V11 · Fleur Fatiguée — Plan E (Renaissance Organique)</strong>
+    <div style="margin-top:6px;">
+      <button id="btnFlower" class="active">Fleur Fatiguée (A→G)</button>
+      <button id="btnPoppy">Coquelicots (Vague &amp; Vent)</button>
+      <button id="btnReplay">Rejouer</button>
+    </div>
+  </div>
+  <script type="module">
+    import * as THREE from "three";
+
+    // Renderer & Scene (Three.js r186 standard)
+    const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+    document.body.appendChild(renderer.domElement);
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0xcde6f2);
+    scene.fog = new THREE.FogExp2(0xd8ebd2, 0.018);
+
+    const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 100);
+    camera.position.set(0, 1.35, 7.2);
+
+    // Warm sunlit Ghibli-inspired lighting
+    const hemi = new THREE.HemisphereLight(0xfff6dc, 0x5c7a49, 1.35);
+    const sun = new THREE.DirectionalLight(0xffdf9e, 1.85);
+    sun.position.set(5, 8, 4);
+    scene.add(hemi, sun);
+
+    // --- Organic Stem + Morph-Target Blooming Pink Bell Flower ---
+    const flowerRoot = new THREE.Group();
+    flowerRoot.position.set(-1.35, -1.65, 0);
+    scene.add(flowerRoot);
+
+    const stemSegments = [];
+    let parentNode = flowerRoot;
+    const stemMat = new THREE.MeshStandardMaterial({ color: 0x5f8f47, roughness: 0.72 });
+    const SEG_COUNT = 7;
+    const SEG_LEN = 0.42;
+    for (let i = 0; i < SEG_COUNT; i++) {
+      const g = new THREE.Group();
+      g.name = `StemSeg_${i}`;
+      if (i > 0) g.position.set(0, SEG_LEN, 0);
+      const radiusTop = 0.055 - i * 0.005;
+      const radiusBot = 0.064 - i * 0.005;
+      const cyl = new THREE.Mesh(new THREE.CylinderGeometry(radiusTop, radiusBot, SEG_LEN, 12), stemMat);
+      cyl.position.y = SEG_LEN * 0.5;
+      g.add(cyl);
+      if (i === 2 || i === 4) {
+        const leafGeo = new THREE.PlaneGeometry(0.68, 0.24, 6, 2);
+        leafGeo.translate(0.34, 0, 0);
+        const leafMat = new THREE.MeshStandardMaterial({ color: 0x6ea34f, side: THREE.DoubleSide, roughness: 0.7 });
+        const leaf = new THREE.Mesh(leafGeo, leafMat);
+        leaf.name = `Leaf_${i}`;
+        leaf.position.y = SEG_LEN * 0.5;
+        leaf.rotation.set(0.25, i === 2 ? 0.35 : Math.PI - 0.35, -0.45);
+        g.add(leaf);
+      }
+      parentNode.add(g);
+      stemSegments.push(g);
+      parentNode = g;
+    }
+
+    // Blossom head with manual Morph Target ("bloom") — opens petals continuously!
+    const blossomGroup = new THREE.Group();
+    blossomGroup.name = "BlossomHead";
+    blossomGroup.position.set(0, SEG_LEN, 0);
+    parentNode.add(blossomGroup);
+
+    const petalMat = new THREE.MeshStandardMaterial({
+      color: 0xf4a5b5, roughness: 0.58, side: THREE.DoubleSide,
+    });
+    const petals = [];
+    const PETAL_COUNT = 6;
+    for (let p = 0; p < PETAL_COUNT; p++) {
+      const geo = new THREE.PlaneGeometry(0.56, 0.92, 6, 10);
+      geo.translate(0, 0.46, 0);
+      // Base shape = drooping closed bell curve
+      const basePos = geo.attributes.position;
+      const openArr = basePos.array.slice();
+      for (let v = 0; v < basePos.count; v++) {
+        const x = basePos.getX(v);
+        const y = basePos.getY(v);
+        const t = y / 0.92;
+        const widthProfile = Math.sin(Math.pow(t, 0.75) * Math.PI);
+        const nx = x * (0.45 + 0.9 * widthProfile);
+        const droopingZ = -Math.sin(t * Math.PI * 0.65) * 0.22;
+        basePos.setXYZ(v, nx, y, droopingZ);
+        // Morph target = wide radiant open cup curving outward
+        const openZ = Math.pow(t, 1.35) * 0.52;
+        const openY = y * 0.98 - Math.pow(t, 2.0) * 0.14;
+        openArr[v * 3 + 0] = nx * 1.15;
+        openArr[v * 3 + 1] = openY;
+        openArr[v * 3 + 2] = openZ;
+      }
+      const bloomTarget = new THREE.Float32BufferAttribute(openArr, 3);
+      bloomTarget.name = "bloom";
+      geo.morphAttributes.position = [bloomTarget];
+      geo.computeVertexNormals();
+
+      const pm = new THREE.Mesh(geo, petalMat);
+      pm.name = `Petal_${p}`;
+      pm.rotation.order = "YXZ";
+      pm.rotation.y = (p / PETAL_COUNT) * Math.PI * 2;
+      pm.rotation.x = 0.22;
+      pm.updateMorphTargets();
+      blossomGroup.add(pm);
+      petals.push(pm);
+    }
+
+    const coreMesh = new THREE.Mesh(
+      new THREE.SphereGeometry(0.18, 16, 12),
+      new THREE.MeshStandardMaterial({ color: 0xf7c948, roughness: 0.4 }),
+    );
+    coreMesh.position.y = 0.16;
+    blossomGroup.add(coreMesh);
+
+    // --- Meadow Multi-Phase Swaying Poppies (Background Depth Layers) ---
+    const poppyGroup = new THREE.Group();
+    scene.add(poppyGroup);
+    const poppies = [];
+    for (let i = 0; i < 18; i++) {
+      const pf = new THREE.Group();
+      const px = -5.8 + (i % 9) * 1.45 + Math.sin(i * 2.1) * 0.35;
+      const pz = -1.6 - Math.floor(i / 9) * 2.2 - (i % 3) * 0.35;
+      pf.position.set(px, -1.7, pz);
+      const stH = 1.05 + (i % 4) * 0.18;
+      const st = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.038, stH, 8), stemMat);
+      st.position.y = stH * 0.5;
+      const head = new THREE.Mesh(
+        new THREE.CircleGeometry(0.42 + (i % 3) * 0.06, 14),
+        new THREE.MeshStandardMaterial({ color: i % 2 === 0 ? 0xe04836 : 0xd3372c, side: THREE.DoubleSide }),
+      );
+      head.position.y = stH;
+      head.rotation.x = -0.35;
+      pf.add(st, head);
+      poppyGroup.add(pf);
+      poppies.push({ node: pf, phase: i * 0.87, speed: 1.05 + (i % 5) * 0.17, amp: 0.06 + (i % 3) * 0.025 });
+    }
+
+    // --- Stylized Lili Proxy Group (Canonical proportions: round yellow/black chibi bee + wings + basket) ---
+    const lili = new THREE.Group();
+    lili.name = "Lili";
+    lili.position.set(3.2, 1.15, 0.4);
+    scene.add(lili);
+    const body = new THREE.Mesh(new THREE.SphereGeometry(0.42, 24, 18), new THREE.MeshStandardMaterial({ color: 0xf4c430 }));
+    body.scale.set(1.0, 0.92, 1.08);
+    const stripe = new THREE.Mesh(new THREE.TorusGeometry(0.39, 0.055, 10, 24), new THREE.MeshStandardMaterial({ color: 0x221d1a }));
+    stripe.rotation.x = Math.PI / 2;
+    const hat = new THREE.Mesh(new THREE.ConeGeometry(0.55, 0.22, 20), new THREE.MeshStandardMaterial({ color: 0xe6c77c }));
+    hat.position.set(0, 0.36, 0);
+    const wingMat = new THREE.MeshStandardMaterial({ color: 0xdff2ff, transparent: true, opacity: 0.68, side: THREE.DoubleSide });
+    const wingL = new THREE.Mesh(new THREE.CircleGeometry(0.36, 16), wingMat);
+    wingL.position.set(-0.34, 0.25, -0.22);
+    wingL.scale.set(1.3, 0.72, 1);
+    const wingR = wingL.clone();
+    wingR.position.x = 0.34;
+    const basket = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.14, 0.22, 12), new THREE.MeshStandardMaterial({ color: 0xc28f4d }));
+    basket.position.set(-0.28, -0.34, 0.16);
+    lili.add(body, stripe, hat, wingL, wingR, basket);
+
+    // --- Honey-Gold Pollen Particle Stream ---
+    const P_COUNT = 64;
+    const pGeo = new THREE.BufferGeometry();
+    const pPos = new Float32Array(P_COUNT * 3);
+    pGeo.setAttribute("position", new THREE.BufferAttribute(pPos, 3));
+    const pMat = new THREE.PointsMaterial({ color: 0xffd95a, size: 0.11, transparent: true, opacity: 0.92 });
+    const pollenPts = new THREE.Points(pGeo, pMat);
+    scene.add(pollenPts);
+
+    // --- Ground meadow plane ---
+    const meadow = new THREE.Mesh(
+      new THREE.PlaneGeometry(36, 20),
+      new THREE.MeshStandardMaterial({ color: 0x79aa53, roughness: 0.92 }),
+    );
+    meadow.rotation.x = -Math.PI / 2;
+    meadow.position.y = -1.7;
+    scene.add(meadow);
+
+    // --- THREE.AnimationClip & AnimationMixer (per /threejs-animation) ---
+    const mixer = new THREE.AnimationMixer(flowerRoot);
+    const stemTracks = [];
+    for (let i = 0; i < SEG_COUNT; i++) {
+      // Smooth continuous straightening from drooping bend -> upright lively curve
+      const qDroop = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), -0.30 + i * 0.018);
+      const qMid   = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), -0.09);
+      const qUp    = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 0, 1), 0.015 * (i % 2 === 0 ? 1 : -1));
+      const qt = new THREE.QuaternionKeyframeTrack(
+        `StemSeg_${i}.quaternion`,
+        [0.0, 2.0, 3.8, 5.4, 7.0],
+        [
+          qDroop.x, qDroop.y, qDroop.z, qDroop.w,
+          qDroop.x, qDroop.y, qDroop.z, qDroop.w,
+          qMid.x, qMid.y, qMid.z, qMid.w,
+          qUp.x, qUp.y, qUp.z, qUp.w,
+          qUp.x, qUp.y, qUp.z, qUp.w,
+        ],
+      );
+      qt.setInterpolation(THREE.InterpolateSmooth);
+      stemTracks.push(qt);
+    }
+
+    // Morph target bloom tracks (continuous petal opening + warm color recovery)
+    for (let p = 0; p < PETAL_COUNT; p++) {
+      const mt = new THREE.NumberKeyframeTrack(
+        `Petal_${p}.morphTargetInfluences[bloom]`,
+        [0.0, 2.2, 4.2, 6.2, 7.0],
+        [0.0, 0.05, 0.55, 1.0, 1.0],
+      );
+      mt.setInterpolation(THREE.InterpolateBezier);
+      mt.settings = { inTangents: [0, 0, 1.8, 0.02, 3.5, 0.35, 5.5, 0.98, 6.8, 1.0], outTangents: [0.6, 0.0, 2.8, 0.14, 4.8, 0.78, 6.6, 1.0, 7.0, 1.0] };
+      stemTracks.push(mt);
+    }
+
+    const revivalClip = new THREE.AnimationClip("FlowerRevival", 7.0, stemTracks);
+    const revivalAction = mixer.clipAction(revivalClip);
+    revivalAction.setLoop(THREE.LoopOnce, 1);
+    revivalAction.clampWhenFinished = true;
+    revivalAction.play();
+
+    // Additive breathing clip layered cleanly onto Lili
+    const liliMixer = new THREE.AnimationMixer(lili);
+    const liliFlightTrack = new THREE.VectorKeyframeTrack(
+      ".position",
+      [0.0, 1.8, 3.2, 5.2, 7.0],
+      [3.2, 1.15, 0.4,  0.45, 0.72, 0.35,  0.15, 0.56, 0.3,  0.32, 0.92, 0.25,  0.55, 1.02, 0.2],
+    );
+    liliFlightTrack.setInterpolation(THREE.InterpolateSmooth);
+    const liliFlightClip = new THREE.AnimationClip("LiliApproach", 7.0, [liliFlightTrack]);
+    const breathTrack = new THREE.NumberKeyframeTrack(".position[y]", [0, 0.9, 1.8], [0, 0.06, 0]);
+    const breathClip = THREE.AnimationClip("LiliBreath", 1.8, [breathTrack]);
+    THREE.AnimationUtils.makeClipAdditive(breathClip);
+    const flightAct = liliMixer.clipAction(liliFlightClip);
+    flightAct.setLoop(THREE.LoopOnce, 1);
+    flightAct.clampWhenFinished = true;
+    flightAct.play();
+    liliMixer.clipAction(breathClip).play();
+
+    // Smooth camera state
+    let mode = "flower";
+    const camTargetPos = new THREE.Vector3(-0.3, 1.15, 6.2);
+    const camLookTarget = new THREE.Vector3(-0.5, 0.35, 0);
+    const camLook = new THREE.Vector3(-0.5, 0.35, 0);
+
+    function setMode(next) {
+      mode = next;
+      document.getElementById("btnFlower").classList.toggle("active", mode === "flower");
+      document.getElementById("btnPoppy").classList.toggle("active", mode === "poppy");
+      document.getElementById("shotLabel").textContent = mode === "flower"
+        ? "V11 · Fleur Fatiguée — Plan A→G (Renaissance Organique Three.js r186)"
+        : "V11 · Coquelicots — Vague Multi-Phase & Parallaxe 2.5D";
+    }
+    document.getElementById("btnFlower").onclick = () => setMode("flower");
+    document.getElementById("btnPoppy").onclick = () => setMode("poppy");
+    document.getElementById("btnReplay").onclick = () => {
+      revivalAction.reset().play();
+      flightAct.reset().play();
+    };
+
+    // THREE.Timer (r186 replacement for deprecated Clock)
+    const timer = new THREE.Timer();
+    timer.connect(document);
+
+    function animate() {
+      timer.update();
+      const delta = Math.min(0.05, timer.getDelta());
+      const elapsed = timer.getElapsed();
+
+      // Advance mixers BEFORE procedural overrides
+      mixer.update(delta);
+      liliMixer.update(delta);
+
+      // Procedural overrides strictly AFTER mixer.update()
+      const breeze = Math.sin(elapsed * 1.45) * 0.032;
+      stemSegments.forEach((seg, i) => {
+        seg.rotation.z += breeze * (0.4 + i * 0.14);
+      });
+      const flap = Math.sin(elapsed * 32.0) * 0.42;
+      wingL.rotation.y = 0.25 + flap;
+      wingR.rotation.y = -0.25 - flap;
+      basket.rotation.z = Math.sin(elapsed * 2.6) * 0.12;
+
+      // Multi-phase asynchronous poppy wind waves
+      for (const p of poppies) {
+        p.node.rotation.z = Math.sin(elapsed * p.speed + p.phase) * p.amp;
+        p.node.rotation.x = Math.cos(elapsed * (p.speed * 0.7) + p.phase) * (p.amp * 0.5);
+      }
+
+      // Warm honey-gold pollen stream pouring from Lili's basket onto the reviving flower
+      const pa = pGeo.attributes.position.array;
+      const sx = lili.position.x - 0.28;
+      const sy = lili.position.y - 0.28;
+      const sz = lili.position.z + 0.16;
+      const tx = -1.25;
+      const ty = 0.65;
+      for (let i = 0; i < P_COUNT; i++) {
+        const u = ((i / P_COUNT) + elapsed * 0.42) % 1.0;
+        const arcY = Math.sin(u * Math.PI) * 0.35;
+        pa[i * 3 + 0] = sx + (tx - sx) * u + Math.sin(elapsed * 3.1 + i) * 0.16;
+        pa[i * 3 + 1] = sy + (ty - sy) * u + arcY - u * 0.18;
+        pa[i * 3 + 2] = sz + (0.0 - sz) * u + Math.cos(elapsed * 2.4 + i) * 0.12;
+      }
+      pGeo.attributes.position.needsUpdate = true;
+
+      // Damped cinematic camera tracking
+      if (mode === "flower") {
+        camTargetPos.set(-0.2 + Math.sin(elapsed * 0.32) * 0.35, 1.05 + Math.cos(elapsed * 0.28) * 0.12, 6.2);
+        camLookTarget.set(-0.55, 0.35, 0);
+      } else {
+        camTargetPos.set(Math.sin(elapsed * 0.38) * 2.4, 0.65, 5.2);
+        camLookTarget.set(Math.sin(elapsed * 0.38) * 1.1, -0.35, -2.5);
+      }
+      camera.position.x = THREE.MathUtils.damp(camera.position.x, camTargetPos.x, 2.5, delta);
+      camera.position.y = THREE.MathUtils.damp(camera.position.y, camTargetPos.y, 2.5, delta);
+      camera.position.z = THREE.MathUtils.damp(camera.position.z, camTargetPos.z, 2.5, delta);
+      camLook.x = THREE.MathUtils.damp(camLook.x, camLookTarget.x, 3.0, delta);
+      camLook.y = THREE.MathUtils.damp(camLook.y, camLookTarget.y, 3.0, delta);
+      camLook.z = THREE.MathUtils.damp(camLook.z, camLookTarget.z, 3.0, delta);
+      camera.lookAt(camLook);
+
+      renderer.render(scene, camera);
+    }
+
+    renderer.setAnimationLoop(animate);
+
+    window.addEventListener("resize", () => {
+      camera.aspect = window.innerWidth / window.innerHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(window.innerWidth, window.innerHeight);
+    });
+    window.addEventListener("beforeunload", () => {
+      mixer.stopAllAction();
+      mixer.uncacheRoot(flowerRoot);
+      liliMixer.stopAllAction();
+      liliMixer.uncacheRoot(lili);
+      renderer.dispose();
+    });
+  </script>
+</body>
+</html>
