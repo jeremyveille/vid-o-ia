@@ -421,3 +421,22 @@
   - Intègre directement **`Pilote_Coquelicots_V10_Cinema_1080p30.mp4`** (`sc_05–06`) et **`Pilote_Fleur_Fatiguee_V10_Cinema_1080p30.mp4`** (`sc_13`) avec les 17 autres scènes validées V8 (voix françaises accent parisien natif).
   - QA JSON : `production/v10/qa/qa_full_film_v10_report.json` + planches de transition `v10_film_check_poppy.jpg` et `v10_film_check_flower.jpg`.
 - **Prochaines étapes :** validation humaine par visionnage/écoute intégral du film V10, puis extension progressive de la méthode `LTX-2 1,0×` + multiplan V10 aux autres scènes prioritaires (`sc_01–04`, `sc_07–12`, `sc_14–20`) si souhaité.
+
+---
+
+## 22. Animation 2D Cinématographique V11 (`production/v11/`) — MiniMax H3 Non-Turbo, Upscaling `v11_cel_restore`, Three.js r186 & Film Complet 20 Chapitres — **LIVRÉ & VÉRIFIÉ QA (31/12/2026)**
+
+> **Protection des acquis :** Tous les masters `V1–V10` et assets canoniques (`lili_pollen.png`, `lili_fly.png`, `lili_lantern.png`) sont **100 % préservés intacts**. Aucun push/merge Git effectué, aucune dépense cloud engagée.
+> **Règle vocale verrouillée :** **100 % français natif à accent parisien** (`48 kHz` stéréo `lang=fra`).
+
+- **Audit complet V10 & plan V11 :** `abeille-voyageuse/production/v11/RAPPORT_DIAGNOSTIC_V10_ET_PLAN_V11.md` (planches d'audit `v11/audit/v10_full_part1.jpg`, `v10_full_part2.jpg`).
+- **Pipeline Upscaling 2D (`production/v11/engine/upscale_v11.py`) :** dénoising bilatéral doux + Lanczos 2 passes + masque d'encrage Sobel (`v11_cel_restore`) + anti-shimmer EMA (`Laplacien 27,1 -> 40,8`, `audit/upscale_benchmark_v11.jpg`, zéro halo sur les aplats aquarelle).
+- **Scène interactive Three.js r186 (`production/v11/threejs/lili_stage_v11.html`) :** conforme à `/threejs-animation` (`10/10 PASS` + `node --check OK` : `THREE.Timer`, `setAnimationLoop`, `AnimationMixer`, `InterpolateSmooth`/`Bezier`, `makeClipAdditive`, `MathUtils.damp`, `uncacheRoot`, tige segmentée & morph targets pétales + flux pollen).
+- **Pilotes Prioritaires V11 (`production/masters/`, `qa_v11.py` `PASS`):**
+  1. `Pilote_Fleur_Fatiguee_V11_1080p30.mp4` (`30,16 Mo`, `24,20 s`, `726 f`, `7` plans continus `A→G` avec `MiniMax H3 non-turbo` `approach → listen → awaken` + `v11_cel_restore` + lip-sync FR `S05`, **`-16,0 LUFS`**, TP **`-1,8 dBFS`**, `blk=0`, `frz=0`, **zéro téléportation, vrai redressement organique de la tige**).
+  2. `Pilote_Coquelicots_V11_1080p30.mp4` (`39,91 Mo`, `26,80 s`, `804 f`, `8` plans avec `5` plans `MiniMax H3 non-turbo` + `v11_cel_restore` + POV + lip-sync FR `S09`, **`-15,9 LUFS`**, TP **`-1,5 dBFS`**, `blk=0`, `frz=0`).
+- **Film Complet V11 (18 autres chapitres re-dirigés via `engine/redirect_scenes_v11.py` : caméras Hermite C1, particules/météo par saison, halos & vignette) :**
+  - **`L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V11_Master_1080p30.mp4`** (`CRF 15`, **`714,55 Mo`**, `558,131 s` / `9 min 18 s`, `16 741 f`, `20` chapitres MP4, `1920×1080@30/1` CFR `bt709`, AAC `48 kHz` `fra`, **`-16,0 LUFS`**, TP **`-1,4 dBFS`**, `frz=0`, `0` noir en cours de film — seul fondu de fin `557,77–558,03 s`).
+  - **`L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V11_1080p30_Partage.mp4`** (`CRF 21`, **`277,40 Mo`**, mêmes specs/chapitres/loudness).
+- **Rapports & comparatifs (`production/v11/`) :** `Rapport_QA_V11.md`, `Comparatif_V10_V11.md`, `qa/qa_v11_report.json`, 4 vidéos comparatives V10 vs V11 & planches `v11_full_part1.jpg`, `v11_full_part2.jpg`.
+- **Statut :** terminé et vérifié techniquement + planches visuelles ; en attente de visionnage/écoute humaine intégrale. Aucun push Git effectué.
