@@ -1,0 +1,483 @@
+{
+  "schema_version": "13.0",
+  "milestone": "M5",
+  "status": "validated",
+  "generated_at_utc": "2027-01-01T16:02:44.568346+00:00",
+  "elapsed_s": 283.01,
+  "source_timings": "animatic/timings_v13_locked.json",
+  "source_m4_checkpoint": "checkpoints/m4_scenes.json",
+  "scene_count": 23,
+  "expected_frames": 16998,
+  "expected_duration_s": 566.6,
+  "audio_mastering": {
+    "boundary_fade_ms": 250.0,
+    "min_dialogue_head_margin_s": 0.25,
+    "min_dialogue_tail_margin_s": 0.38,
+    "total_samples": 27196800,
+    "expected_duration_s": 566.6,
+    "pass1_measured": {
+      "input_i": "-16.15",
+      "input_tp": "-0.92",
+      "input_lra": "10.60",
+      "input_thresh": "-27.55",
+      "output_i": "-16.63",
+      "output_tp": "-1.80",
+      "output_lra": "7.50",
+      "output_thresh": "-27.66",
+      "normalization_type": "dynamic",
+      "target_offset": "0.63"
+    },
+    "master_wav_ebur128": {
+      "integrated_lufs": -16.0,
+      "true_peak_dbtp": -1.8
+    }
+  },
+  "exports": {
+    "master": {
+      "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\masters\\L_Abeille_Voyageuse_Film_Animation_2D_Traditionnelle_V13_1080p30.mp4",
+      "filename": "L_Abeille_Voyageuse_Film_Animation_2D_Traditionnelle_V13_1080p30.mp4",
+      "size_bytes": 868292234,
+      "size_mib": 828.07,
+      "sha256": "e254b7a5cebda011a50ecca9b0657b1292fa05ccb23bfe4782d6923dfbb32dad",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": 16998,
+      "codec_name": "h264",
+      "profile": "High",
+      "level": 41,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "video_duration_s": 566.6,
+      "audio_duration_s": 566.6,
+      "format_duration_s": 566.6,
+      "av_diff_s": 0.0,
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_bitrate_bps": 293498,
+      "audio_language": "fra",
+      "subtitle_streams": 0,
+      "chapter_count": 23,
+      "chapters": [
+        {
+          "id": 0,
+          "start_time": 0.0,
+          "end_time": 31.6,
+          "title": "S01 - Opening & Prairie des Ruches"
+        },
+        {
+          "id": 1,
+          "start_time": 31.6,
+          "end_time": 59.0,
+          "title": "S02 - Le Réveil de Lili & Préparation du Départ"
+        },
+        {
+          "id": 2,
+          "start_time": 59.0,
+          "end_time": 79.2,
+          "title": "S03 - Le Départ & Envol sur les Collines"
+        },
+        {
+          "id": 3,
+          "start_time": 79.2,
+          "end_time": 97.4,
+          "title": "S04 - Jardins Parfumés & Ancienne Fontaine"
+        },
+        {
+          "id": 4,
+          "start_time": 97.4,
+          "end_time": 115.6,
+          "title": "S05 - Découverte du Champ de Coquelicots"
+        },
+        {
+          "id": 5,
+          "start_time": 115.6,
+          "end_time": 143.6,
+          "title": "S06 - Rencontre, Atterrissage & Butinage Coquelicots"
+        },
+        {
+          "id": 6,
+          "start_time": 143.6,
+          "end_time": 165.8,
+          "title": "S07 - Les Tulipes Ballerines"
+        },
+        {
+          "id": 7,
+          "start_time": 165.8,
+          "end_time": 183.0,
+          "title": "S08 - Les Marguerites Timides"
+        },
+        {
+          "id": 8,
+          "start_time": 183.0,
+          "end_time": 202.0,
+          "title": "S09 - Les Roses Confiture"
+        },
+        {
+          "id": 9,
+          "start_time": 202.0,
+          "end_time": 233.4,
+          "title": "S10 - Le Vieux Tournesol"
+        },
+        {
+          "id": 10,
+          "start_time": 233.4,
+          "end_time": 248.8,
+          "title": "S11 - Belles Découvertes : Cascade & Carte"
+        },
+        {
+          "id": 11,
+          "start_time": 248.8,
+          "end_time": 278.6,
+          "title": "S12 - Les Nouveaux Amis & Pique-Nique"
+        },
+        {
+          "id": 12,
+          "start_time": 278.6,
+          "end_time": 306.2,
+          "title": "S13 - La Fleur Fatiguée (Fleur Rose)"
+        },
+        {
+          "id": 13,
+          "start_time": 306.2,
+          "end_time": 326.0,
+          "title": "S14 - Les Fleurs Sauvées (Marguerite & Prairie)"
+        },
+        {
+          "id": 14,
+          "start_time": 326.0,
+          "end_time": 349.2,
+          "title": "S15 - Le Papillon Violet Perdu"
+        },
+        {
+          "id": 15,
+          "start_time": 349.2,
+          "end_time": 378.6,
+          "title": "S16 - Le Secret des Coquelicots"
+        },
+        {
+          "id": 16,
+          "start_time": 378.6,
+          "end_time": 397.2,
+          "title": "S17 - Le Coucher de Soleil"
+        },
+        {
+          "id": 17,
+          "start_time": 397.2,
+          "end_time": 419.2,
+          "title": "S18 - Le Repos"
+        },
+        {
+          "id": 18,
+          "start_time": 419.2,
+          "end_time": 453.2,
+          "title": "S19 - La Nuit Étoilée & Lanterne"
+        },
+        {
+          "id": 19,
+          "start_time": 453.2,
+          "end_time": 488.0,
+          "title": "S20 - Les Aventures aux Quatre Saisons"
+        },
+        {
+          "id": 20,
+          "start_time": 488.0,
+          "end_time": 506.2,
+          "title": "S21 - Le Retour à la Ruche"
+        },
+        {
+          "id": 21,
+          "start_time": 506.2,
+          "end_time": 542.6,
+          "title": "S22 - Épilogue & Morale Finale"
+        },
+        {
+          "id": 22,
+          "start_time": 542.6,
+          "end_time": 566.6,
+          "title": "S23 - Générique Officiel V13"
+        }
+      ],
+      "ebur128": {
+        "integrated_lufs": -16.0,
+        "true_peak_dbtp": -1.8
+      },
+      "blackdetect_freezedetect": {
+        "all_blacks": [
+          {
+            "start": 566.2,
+            "end": 566.566667,
+            "duration": 0.366667
+          }
+        ],
+        "mid_black_count": 0,
+        "mid_blacks": [],
+        "freeze_threshold_s": 0.14,
+        "freeze_count": 0,
+        "freezes": [],
+        "max_freeze_s": 0.0
+      },
+      "decode_ok": true,
+      "faststart_atom_order": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "resolution_1080p": true,
+        "cfr_30_1": true,
+        "exact_frame_count": true,
+        "duration_match": true,
+        "h264_high_l41_yuv420p_bt709": true,
+        "aac_48k_stereo_fra": true,
+        "zero_subtitles": true,
+        "av_diff_le_0_03": true,
+        "chapters_23": true,
+        "title_metadata": true,
+        "lufs_in_range": true,
+        "true_peak_le_minus1": true,
+        "mid_blacks_zero": true,
+        "max_freeze_le_0_14": true,
+        "decode_ok": true,
+        "faststart_moov_before_mdat": true
+      },
+      "crf": 15,
+      "target_audio_bitrate": "320k",
+      "encode_elapsed_s": 111.84
+    },
+    "partage": {
+      "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\masters\\L_Abeille_Voyageuse_Film_Animation_2D_Traditionnelle_V13_1080p30_Partage.mp4",
+      "filename": "L_Abeille_Voyageuse_Film_Animation_2D_Traditionnelle_V13_1080p30_Partage.mp4",
+      "size_bytes": 293929697,
+      "size_mib": 280.31,
+      "sha256": "d9f256ca40d0d0dbebdea9b74c6d87e928ef9fbb4712877a095f22d85b9fa357",
+      "width": 1920,
+      "height": 1080,
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": 16998,
+      "codec_name": "h264",
+      "profile": "High",
+      "level": 41,
+      "pix_fmt": "yuv420p",
+      "color_space": "bt709",
+      "video_duration_s": 566.6,
+      "audio_duration_s": 566.6,
+      "format_duration_s": 566.6,
+      "av_diff_s": 0.0,
+      "audio_codec": "aac",
+      "audio_sample_rate": 48000,
+      "audio_channels": 2,
+      "audio_bitrate_bps": 195576,
+      "audio_language": "fra",
+      "subtitle_streams": 0,
+      "chapter_count": 23,
+      "chapters": [
+        {
+          "id": 0,
+          "start_time": 0.0,
+          "end_time": 31.6,
+          "title": "S01 - Opening & Prairie des Ruches"
+        },
+        {
+          "id": 1,
+          "start_time": 31.6,
+          "end_time": 59.0,
+          "title": "S02 - Le Réveil de Lili & Préparation du Départ"
+        },
+        {
+          "id": 2,
+          "start_time": 59.0,
+          "end_time": 79.2,
+          "title": "S03 - Le Départ & Envol sur les Collines"
+        },
+        {
+          "id": 3,
+          "start_time": 79.2,
+          "end_time": 97.4,
+          "title": "S04 - Jardins Parfumés & Ancienne Fontaine"
+        },
+        {
+          "id": 4,
+          "start_time": 97.4,
+          "end_time": 115.6,
+          "title": "S05 - Découverte du Champ de Coquelicots"
+        },
+        {
+          "id": 5,
+          "start_time": 115.6,
+          "end_time": 143.6,
+          "title": "S06 - Rencontre, Atterrissage & Butinage Coquelicots"
+        },
+        {
+          "id": 6,
+          "start_time": 143.6,
+          "end_time": 165.8,
+          "title": "S07 - Les Tulipes Ballerines"
+        },
+        {
+          "id": 7,
+          "start_time": 165.8,
+          "end_time": 183.0,
+          "title": "S08 - Les Marguerites Timides"
+        },
+        {
+          "id": 8,
+          "start_time": 183.0,
+          "end_time": 202.0,
+          "title": "S09 - Les Roses Confiture"
+        },
+        {
+          "id": 9,
+          "start_time": 202.0,
+          "end_time": 233.4,
+          "title": "S10 - Le Vieux Tournesol"
+        },
+        {
+          "id": 10,
+          "start_time": 233.4,
+          "end_time": 248.8,
+          "title": "S11 - Belles Découvertes : Cascade & Carte"
+        },
+        {
+          "id": 11,
+          "start_time": 248.8,
+          "end_time": 278.6,
+          "title": "S12 - Les Nouveaux Amis & Pique-Nique"
+        },
+        {
+          "id": 12,
+          "start_time": 278.6,
+          "end_time": 306.2,
+          "title": "S13 - La Fleur Fatiguée (Fleur Rose)"
+        },
+        {
+          "id": 13,
+          "start_time": 306.2,
+          "end_time": 326.0,
+          "title": "S14 - Les Fleurs Sauvées (Marguerite & Prairie)"
+        },
+        {
+          "id": 14,
+          "start_time": 326.0,
+          "end_time": 349.2,
+          "title": "S15 - Le Papillon Violet Perdu"
+        },
+        {
+          "id": 15,
+          "start_time": 349.2,
+          "end_time": 378.6,
+          "title": "S16 - Le Secret des Coquelicots"
+        },
+        {
+          "id": 16,
+          "start_time": 378.6,
+          "end_time": 397.2,
+          "title": "S17 - Le Coucher de Soleil"
+        },
+        {
+          "id": 17,
+          "start_time": 397.2,
+          "end_time": 419.2,
+          "title": "S18 - Le Repos"
+        },
+        {
+          "id": 18,
+          "start_time": 419.2,
+          "end_time": 453.2,
+          "title": "S19 - La Nuit Étoilée & Lanterne"
+        },
+        {
+          "id": 19,
+          "start_time": 453.2,
+          "end_time": 488.0,
+          "title": "S20 - Les Aventures aux Quatre Saisons"
+        },
+        {
+          "id": 20,
+          "start_time": 488.0,
+          "end_time": 506.2,
+          "title": "S21 - Le Retour à la Ruche"
+        },
+        {
+          "id": 21,
+          "start_time": 506.2,
+          "end_time": 542.6,
+          "title": "S22 - Épilogue & Morale Finale"
+        },
+        {
+          "id": 22,
+          "start_time": 542.6,
+          "end_time": 566.6,
+          "title": "S23 - Générique Officiel V13"
+        }
+      ],
+      "ebur128": {
+        "integrated_lufs": -16.0,
+        "true_peak_dbtp": -1.3
+      },
+      "blackdetect_freezedetect": {
+        "all_blacks": [
+          {
+            "start": 566.2,
+            "end": 566.566667,
+            "duration": 0.366667
+          }
+        ],
+        "mid_black_count": 0,
+        "mid_blacks": [],
+        "freeze_threshold_s": 0.14,
+        "freeze_count": 0,
+        "freezes": [],
+        "max_freeze_s": 0.0
+      },
+      "decode_ok": true,
+      "faststart_atom_order": [
+        "ftyp",
+        "moov",
+        "free",
+        "mdat"
+      ],
+      "checks": {
+        "resolution_1080p": true,
+        "cfr_30_1": true,
+        "exact_frame_count": true,
+        "duration_match": true,
+        "h264_high_l41_yuv420p_bt709": true,
+        "aac_48k_stereo_fra": true,
+        "zero_subtitles": true,
+        "av_diff_le_0_03": true,
+        "chapters_23": true,
+        "title_metadata": true,
+        "lufs_in_range": true,
+        "true_peak_le_minus1": true,
+        "mid_blacks_zero": true,
+        "max_freeze_le_0_14": true,
+        "decode_ok": true,
+        "faststart_moov_before_mdat": true
+      },
+      "crf": 21,
+      "target_audio_bitrate": "192k",
+      "encode_elapsed_s": 86.59
+    }
+  },
+  "preservation_fast": {
+    "status": "PASS",
+    "mode": "fast",
+    "manifest_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\MANIFEST_BASELINE_SHA256.json",
+    "expected_file_count": 2145,
+    "actual_file_count": 2145,
+    "full_sha256_checked": 2043,
+    "fast_large_checked": 102,
+    "added_count": 0,
+    "deleted_count": 0,
+    "modified_count": 0,
+    "added": [],
+    "deleted": [],
+    "modified": [],
+    "elapsed_s": 9.67
+  }
+}
