@@ -1,0 +1,246 @@
+{
+  "schema_version": "13.0",
+  "project": "L'Abeille Voyageuse V13",
+  "language": "French (fr-FR, accent parisien métropolitain contemporain)",
+  "zero_reuse_policy": "100% newly generated via ComfyUI local TTS; zero files copied from V1-V12 or prior audio folders.",
+  "benchmark_summary": {
+    "anchors_generated": {
+      "Narratrice": {
+        "file": "audio/_benchmark/anchors/anchor_narratrice.wav",
+        "duration_s": 11.485,
+        "gen_time_s": 83.44,
+        "ear_audit": "PASS — Warm, poetic, crisp native Parisian French nasals and liaisons."
+      },
+      "Lili": {
+        "file": "audio/_benchmark/anchors/anchor_lili.wav",
+        "duration_s": 9.125,
+        "gen_time_s": 68.17,
+        "ear_audit": "PASS after tuning — Calmer age-11 instruction eliminated initial pitch-spike squeakiness."
+      },
+      "Vieux Tournesol": {
+        "file": "audio/_benchmark/anchors/anchor_vieux_tournesol.wav",
+        "duration_s": 10.189,
+        "gen_time_s": 71.57,
+        "ear_audit": "PASS — Deep warm paternal Parisian grandfather baritone, natural pauses."
+      }
+    },
+    "chatterbox_vs_qwen3_benchmark": {
+      "tested_engine": "ChatterBoxOfficial23LangEngineNode (v3, language='French', device='cpu', opt_narrator=anchor_lili.wav)",
+      "rocm_constraint": "device='cpu' mandatory whenever opt_narrator is passed to avoid ROCm MIOpen batch_norm crash.",
+      "measured_cpu_throughput": "T3 autoregressive sampling ran at ~9.2s/token (9m10s for 61 tokens = ~2.4s speech) and S3Gen CPU flow-matching stalled >10 min (>17 min total without completion, requiring cancel).",
+      "qwen3_gpu_throughput": "Qwen3TTSEngineNode (1.7B VoiceDesign, float16, sdpa, Shared Runtime) ran on RX 6700 XT GPU in 13-61s per line.",
+      "decision": "Select locked-seed Qwen3-TTS 1.7B VoiceDesign across all 21 speaking roles for superior native Parisian French prosody, distinct timbres, and reliable GPU throughput. Reject ChatterBox CPU cloning due to prohibitive CPU latency/stalls."
+    },
+    "smoke_test_ear_audit": {
+      "total_roles_audited": 21,
+      "method": "Direct audio listening via read_file on every role WAV + speech-rate/level checks",
+      "rejected_and_tuned_roles": [
+        {
+          "role": "Lili",
+          "issue": "Initial age-8/10 prompt produced high pitch spike on 'Bonjour !' and 'à l'aventure !'.",
+          "fix": "Refined to age-11 steady conversational medium-light pitch without shouting/squeaking (seed 13219, temp 0.66)."
+        },
+        {
+          "role": "Coquelicot 2",
+          "issue": "Seed 13402 introduced slight English-accented vowels on 'pollen/besoin'.",
+          "fix": "Switched to seed 13415 with grounded Parisian instruction; re-audited PASS."
+        },
+        {
+          "role": "Tulipe 1",
+          "issue": "Seed 13501 + 'theatrical' caused slight English inflection on 'tulipe/ballerine'.",
+          "fix": "Removed 'theatrical', switched to seed 13517; re-audited PASS."
+        },
+        {
+          "role": "Tulipe 3",
+          "issue": "'Hihi !' was pronounced as English 'Hi-hee'; 'Ihi, ihi, ihi !' yielded genuine French giggle.",
+          "fix": "Mapped short cue to 'Ihi, ihi, ihi !' (seed 13529) + burst trim; re-audited PASS."
+        },
+        {
+          "role": "Lapin",
+          "issue": "Seed 14001 sounded like a loud stage-acting American accent.",
+          "fix": "Switched to calm soft everyday Parisian man (seed 14019, temp 0.68); re-audited PASS 10/10."
+        },
+        {
+          "role": "Abeille amie",
+          "issue": "Seed 14601 had breathy gasps and R-glide English accent.",
+          "fix": "Switched to conversational Parisian young woman (seed 14617, temp 0.68); re-audited PASS 10/10."
+        },
+        {
+          "role": "Coccinelle",
+          "issue": "First smoke-test speech rate 22.2 cps slightly exceeded 22.0 cps ceiling.",
+          "fix": "Tuned instruction to relaxed moderate speed (seed 14317, temp 0.65) + automated QA retry gate."
+        }
+      ]
+    }
+  },
+  "roles": {
+    "Narratrice": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13101,
+      "temperature": 0.70,
+      "register": "Femme ~34 ans, conteuse parisienne douce, posée et poétique",
+      "line_count": 26
+    },
+    "Lili": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13219,
+      "temperature": 0.66,
+      "register": "Fillette ~11 ans, vive, curieuse, tendre, diction parisienne naturelle sans stridence",
+      "line_count": 19
+    },
+    "Vieux Tournesol": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13303,
+      "temperature": 0.68,
+      "register": "Homme ~72 ans, baryton grave paternel, sage et apaisé",
+      "line_count": 2
+    },
+    "Coquelicot 1": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13401,
+      "temperature": 0.72,
+      "register": "Jeune femme ~24 ans, lumineuse et accueillante",
+      "line_count": 1
+    },
+    "Coquelicot 2": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13415,
+      "temperature": 0.68,
+      "register": "Femme ~32 ans, chaleureuse et généreuse",
+      "line_count": 1
+    },
+    "Tulipe 1": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13517,
+      "temperature": 0.68,
+      "register": "Jeune femme ~27 ans, conteuse espiègle et souriante",
+      "line_count": 1
+    },
+    "Tulipe 2": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13502,
+      "temperature": 0.73,
+      "register": "Adolescente ~16 ans, vive et malicieuse",
+      "line_count": 1
+    },
+    "Tulipe 3": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13529,
+      "temperature": 0.68,
+      "register": "Jeune fille ~12 ans, petit rire cristallin français",
+      "line_count": 1
+    },
+    "Marguerite 1": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13611,
+      "temperature": 0.68,
+      "register": "Jeune femme ~21 ans, timide et émue",
+      "line_count": 1
+    },
+    "Marguerite 2": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13602,
+      "temperature": 0.69,
+      "register": "Jeune femme ~19 ans, voix douce et rougissante",
+      "line_count": 1
+    },
+    "Roses": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13701,
+      "temperature": 0.70,
+      "register": "Femme ~38 ans, alto velouté élégant",
+      "line_count": 1
+    },
+    "Fleur rose fatiguée": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13801,
+      "temperature": 0.70,
+      "register": "Jeune femme ~25 ans, fragile et lasse puis ravivée",
+      "line_count": 2
+    },
+    "Marguerite fanée": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 13802,
+      "temperature": 0.69,
+      "register": "Jeune femme ~22 ans, faible et essoufflée",
+      "line_count": 1
+    },
+    "Fleurs de la prairie": {
+      "engine": "qwen3_tts_1.7b_voicedesign_chorus_3x",
+      "language": "French",
+      "seeds": [13901, 13902, 13903],
+      "temperature": 0.71,
+      "register": "Chœur harmonisé de 3 voix féminines parisiennes (22, 28, 17 ans) avec léger étalement stéréo",
+      "line_count": 1
+    },
+    "Lapin": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 14019,
+      "temperature": 0.68,
+      "register": "Jeune homme ~24 ans, calme, chaleureux et hospitalier",
+      "line_count": 1
+    },
+    "Oiseau bleu": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 14101,
+      "temperature": 0.72,
+      "register": "Jeune femme ~23 ans, vive et mélodieuse",
+      "line_count": 1
+    },
+    "Poussin": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 14201,
+      "temperature": 0.70,
+      "register": "Petit garçon ~7 ans, enthousiaste et duveteux",
+      "line_count": 1
+    },
+    "Coccinelle": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 14317,
+      "temperature": 0.65,
+      "register": "Jeune fille ~12 ans, enjouée et espiègle",
+      "line_count": 1
+    },
+    "Papillon violet": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 14401,
+      "temperature": 0.70,
+      "register": "Jeune garçon ~9 ans, inquiet puis soulagé",
+      "line_count": 2
+    },
+    "Écureuil": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 14501,
+      "temperature": 0.72,
+      "register": "Jeune homme ~25 ans, vif et forestier",
+      "line_count": 1
+    },
+    "Abeille amie": {
+      "engine": "qwen3_tts_1.7b_voicedesign",
+      "language": "French",
+      "seed": 14617,
+      "temperature": 0.68,
+      "register": "Jeune femme ~19 ans, complice joyeuse et chaleureuse",
+      "line_count": 1
+    }
+  }
+}
