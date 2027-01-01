@@ -1,0 +1,164 @@
+{
+  "milestone": "M0",
+  "title": "Baseline & Pre-production V13",
+  "status": "validated",
+  "completed_at_utc": "2026-12-31T17:43:47Z",
+  "preservation_baseline": {
+    "manifest_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\MANIFEST_BASELINE_SHA256.json",
+    "file_count": 2145,
+    "large_file_count": 102,
+    "total_bytes": 28889105261,
+    "verified_fast": "PASS",
+    "verified_full": "PASS"
+  },
+  "storyboard_v13": {
+    "scene_count": 23,
+    "shot_count": 59,
+    "dialogue_line_count": 67,
+    "estimated_total_duration_s": 484.0,
+    "estimated_total_duration_min": 8.07,
+    "speaking_roles": [
+      "Abeille amie",
+      "Coccinelle",
+      "Coquelicot 1",
+      "Coquelicot 2",
+      "Fleur rose fatiguée",
+      "Fleurs de la prairie",
+      "Lapin",
+      "Lili",
+      "Marguerite 1",
+      "Marguerite 2",
+      "Marguerite fanée",
+      "Narratrice",
+      "Oiseau bleu",
+      "Papillon violet",
+      "Poussin",
+      "Roses",
+      "Tulipe 1",
+      "Tulipe 2",
+      "Tulipe 3",
+      "Vieux Tournesol",
+      "Écureuil"
+    ]
+  },
+  "comfyui_preflight_vram": {
+    "benchmark_timestamp_utc": "2026-12-31T17:43:47Z",
+    "comfy_url": "http://127.0.0.1:8188",
+    "initial_system": {
+      "device_name": "cuda:0 AMD Radeon RX 6700 XT : native",
+      "vram_total_mb": 12272.0,
+      "vram_free_mb": 11825.8,
+      "vram_used_mb": 446.2,
+      "ram_total_gb": 47.77,
+      "ram_free_gb": 34.07
+    },
+    "jobs": {
+      "qwen21_turbo_8steps": {
+        "status": "PASS",
+        "selected_clip_device": "default",
+        "recommended_mode": "turbo_gpu",
+        "recommended_timebox_s": 180.0,
+        "elapsed_s": 90.96,
+        "peak_vram_used_mb": 11083.0,
+        "min_vram_free_mb": 1189.0,
+        "output_image": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\checkpoints\\_preflight_test_qwen21_turbo_8steps.png",
+        "output_bytes": 2027868,
+        "attempts": [
+          {
+            "clip_device": "default",
+            "mode": "turbo_gpu",
+            "status": "PASS",
+            "elapsed_s": 90.96,
+            "vram_before": {
+              "device_name": "cuda:0 AMD Radeon RX 6700 XT : native",
+              "vram_total_mb": 12272.0,
+              "vram_free_mb": 11825.8,
+              "vram_used_mb": 446.2,
+              "ram_total_gb": 47.77,
+              "ram_free_gb": 34.03
+            },
+            "vram_after_exec": {
+              "device_name": "cuda:0 AMD Radeon RX 6700 XT : native",
+              "vram_total_mb": 12272.0,
+              "vram_free_mb": 5012.7,
+              "vram_used_mb": 7259.3,
+              "ram_total_gb": 47.77,
+              "ram_free_gb": 32.93
+            },
+            "peak_vram_used_mb": 11083.0,
+            "min_vram_free_mb": 1189.0
+          }
+        ]
+      },
+      "qwen21_full_20steps": {
+        "status": "PASS",
+        "selected_clip_device": "default",
+        "recommended_mode": "full_gpu",
+        "recommended_timebox_s": 420.0,
+        "elapsed_s": 178.55,
+        "peak_vram_used_mb": 9148.9,
+        "min_vram_free_mb": 3123.1,
+        "output_image": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\checkpoints\\_preflight_test_qwen21_full_20steps.png",
+        "output_bytes": 2082573,
+        "attempts": [
+          {
+            "clip_device": "default",
+            "mode": "full_gpu",
+            "status": "PASS",
+            "elapsed_s": 178.55,
+            "vram_before": {
+              "device_name": "cuda:0 AMD Radeon RX 6700 XT : native",
+              "vram_total_mb": 12272.0,
+              "vram_free_mb": 11801.8,
+              "vram_used_mb": 470.2,
+              "ram_total_gb": 47.77,
+              "ram_free_gb": 33.81
+            },
+            "vram_after_exec": {
+              "device_name": "cuda:0 AMD Radeon RX 6700 XT : native",
+              "vram_total_mb": 12272.0,
+              "vram_free_mb": 3160.7,
+              "vram_used_mb": 9111.3,
+              "ram_total_gb": 47.77,
+              "ram_free_gb": 31.85
+            },
+            "peak_vram_used_mb": 9148.9,
+            "min_vram_free_mb": 3123.1
+          }
+        ]
+      }
+    },
+    "recommended_policy": {
+      "clip_device": "default",
+      "turbo_timebox_s": 180.0,
+      "full_timebox_s": 420.0,
+      "fits_12gb_vram_with_default_clip": true
+    }
+  },
+  "deliverable_hashes": {
+    "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\MANIFEST_BASELINE_SHA256.json": {
+      "size": 475800,
+      "sha256": "cac1b5b379a22bd50870962d03dea01ba0973c565d286d1a874d196fad9959df"
+    },
+    "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\verify_preservation_v13.py": {
+      "size": 8653,
+      "sha256": "6ecb7aa9f7a54eddd2048ca0f520e9a6c490a3a08ca9643cb7879a071278088e"
+    },
+    "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\BIBLE_ARTISTIQUE_V13.md": {
+      "size": 16178,
+      "sha256": "65d40de78227d71e496835a04897b1517cd88c3c84516ee5de5008b35ebe8ebf"
+    },
+    "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\STORYBOARD_V13_23_SCENES.md": {
+      "size": 114357,
+      "sha256": "226e250d71da33db0588fe87a0530bf31c61f599dbaab51c299bd910a95ccfd6"
+    },
+    "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\STORYBOARD_V13_23_SCENES.json": {
+      "size": 235771,
+      "sha256": "e5fe550399d22cfa84c61f1f418af93281a954c3c7081b1059d264830934a09e"
+    },
+    "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\engine\\comfy_budget.py": {
+      "size": 23784,
+      "sha256": "ee29f4c4048a320bb569a806521ccd55d56f957b4ddd98251de30415e234fa3f"
+    }
+  }
+}
