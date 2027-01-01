@@ -1,0 +1,71 @@
+{
+  "project": "L'Abeille Voyageuse V13",
+  "stage": "m2",
+  "overall_status": "PASS",
+  "timestamp_utc": "2027-01-01T15:42:40.352343+00:00",
+  "elapsed_s": 2.13,
+  "passed_count": 6,
+  "total_count": 6,
+  "checks": [
+    {
+      "name": "m2_manifests_and_checkpoint",
+      "passed": true,
+      "summary": "missing=[] status=validated",
+      "details": {
+        "missing": [],
+        "checkpoint_status": "validated"
+      }
+    },
+    {
+      "name": "m2_dialogue_67_wavs",
+      "passed": true,
+      "summary": "total=67 missing=0 invalid=0",
+      "details": {
+        "missing": [],
+        "invalid": []
+      }
+    },
+    {
+      "name": "m2_start_edge_no_clipping",
+      "passed": true,
+      "summary": "checked=67 clipped_start_edge(>=0.015)=0",
+      "details": {
+        "violations": []
+      }
+    },
+    {
+      "name": "m2_sfx_wavs",
+      "passed": true,
+      "summary": "expected_sfx=94 sfx_files=94 missing=0 invalid=0",
+      "details": {
+        "missing_sfx": [],
+        "bad_sfx": []
+      }
+    },
+    {
+      "name": "m2_zero_legacy_audio_sha256",
+      "passed": true,
+      "summary": "checked=187 legacy_audio_pool=247 collisions=0",
+      "details": {
+        "collisions": []
+      }
+    },
+    {
+      "name": "m2_music_map_approved_only",
+      "passed": true,
+      "summary": "referenced=30 unauthorized_or_missing=[]",
+      "details": {
+        "referenced": [
+          "abeille-voyageuse/assets/audio/bgm_meadow.mp3",
+          "abeille-voyageuse/ghibli_film/audio/ost/ending_final_48k.wav",
+          "abeille-voyageuse/ghibli_film/audio/ost/ending_take1_48k.wav",
+          "abeille-voyageuse/ghibli_film/audio/ost/ending_take2_48k.wav",
+          "abeille-voyageuse/ghibli_film/audio/ost/opening_final_48k.wav",
+          "abeille-voyageuse/ghibli_film/audio/ost/opening_take1_48k.wav",
+          "abeille-voyageuse/ghibli_film/audio/ost/opening_take2_48k.wav"
+        ],
+        "bad": []
+      }
+    }
+  ]
+}

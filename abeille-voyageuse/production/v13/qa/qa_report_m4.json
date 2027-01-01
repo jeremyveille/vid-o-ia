@@ -1,0 +1,357 @@
+{
+  "project": "L'Abeille Voyageuse V13",
+  "stage": "m4",
+  "overall_status": "PASS",
+  "timestamp_utc": "2027-01-01T13:44:17.729889+00:00",
+  "elapsed_s": 371.93,
+  "passed_count": 6,
+  "total_count": 6,
+  "checks": [
+    {
+      "name": "m4_checkpoint",
+      "passed": true,
+      "summary": "exists=True status=validated missing_in_cp=[]",
+      "details": {
+        "status": "validated",
+        "missing_in_cp": []
+      }
+    },
+    {
+      "name": "m4_all_59_shots_outputs",
+      "passed": true,
+      "summary": "total_scenes=23 total_shots=59 failed_shots=0",
+      "details": {
+        "shot_failures": []
+      }
+    },
+    {
+      "name": "m4_anti_png_translation_metric",
+      "passed": true,
+      "summary": "passed=59/59 failed=0",
+      "details": {
+        "failures": [],
+        "sample_stats": [
+          {
+            "shot_id": "S01_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 212.05
+          },
+          {
+            "shot_id": "S01_P02",
+            "max_1_minus_iou": 0.99869,
+            "max_contour_rms_px": 135.546
+          },
+          {
+            "shot_id": "S01_P03",
+            "max_1_minus_iou": 0.92474,
+            "max_contour_rms_px": 115.861
+          },
+          {
+            "shot_id": "S02_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 187.241
+          },
+          {
+            "shot_id": "S02_P02",
+            "max_1_minus_iou": 0.96277,
+            "max_contour_rms_px": 148.71
+          },
+          {
+            "shot_id": "S02_P03",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 355.834
+          },
+          {
+            "shot_id": "S03_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 495.494
+          },
+          {
+            "shot_id": "S03_P02",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 462.51
+          },
+          {
+            "shot_id": "S03_P03",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 576.86
+          },
+          {
+            "shot_id": "S04_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 244.213
+          },
+          {
+            "shot_id": "S04_P02",
+            "max_1_minus_iou": 0.99994,
+            "max_contour_rms_px": 256.968
+          },
+          {
+            "shot_id": "S05_P01",
+            "max_1_minus_iou": 0.95776,
+            "max_contour_rms_px": 165.469
+          },
+          {
+            "shot_id": "S05_P02",
+            "max_1_minus_iou": 0.98327,
+            "max_contour_rms_px": 253.566
+          },
+          {
+            "shot_id": "S05_P03",
+            "max_1_minus_iou": 0.77852,
+            "max_contour_rms_px": 84.034
+          },
+          {
+            "shot_id": "S06_P01",
+            "max_1_minus_iou": 0.93305,
+            "max_contour_rms_px": 136.632
+          },
+          {
+            "shot_id": "S06_P02",
+            "max_1_minus_iou": 0.92939,
+            "max_contour_rms_px": 134.803
+          },
+          {
+            "shot_id": "S06_P03",
+            "max_1_minus_iou": 0.92684,
+            "max_contour_rms_px": 311.668
+          },
+          {
+            "shot_id": "S07_P01",
+            "max_1_minus_iou": 0.95975,
+            "max_contour_rms_px": 119.838
+          },
+          {
+            "shot_id": "S07_P02",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 178.363
+          },
+          {
+            "shot_id": "S08_P01",
+            "max_1_minus_iou": 0.97559,
+            "max_contour_rms_px": 88.339
+          },
+          {
+            "shot_id": "S08_P02",
+            "max_1_minus_iou": 0.99399,
+            "max_contour_rms_px": 101.937
+          },
+          {
+            "shot_id": "S09_P01",
+            "max_1_minus_iou": 0.97986,
+            "max_contour_rms_px": 178.555
+          },
+          {
+            "shot_id": "S09_P02",
+            "max_1_minus_iou": 0.98146,
+            "max_contour_rms_px": 140.63
+          },
+          {
+            "shot_id": "S10_P01",
+            "max_1_minus_iou": 0.80998,
+            "max_contour_rms_px": 122.956
+          },
+          {
+            "shot_id": "S10_P02",
+            "max_1_minus_iou": 0.81306,
+            "max_contour_rms_px": 142.444
+          },
+          {
+            "shot_id": "S10_P03",
+            "max_1_minus_iou": 0.99956,
+            "max_contour_rms_px": 235.073
+          },
+          {
+            "shot_id": "S10_P04",
+            "max_1_minus_iou": 0.8839,
+            "max_contour_rms_px": 141.93
+          },
+          {
+            "shot_id": "S11_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 268.765
+          },
+          {
+            "shot_id": "S11_P02",
+            "max_1_minus_iou": 0.94663,
+            "max_contour_rms_px": 101.169
+          },
+          {
+            "shot_id": "S12_P01",
+            "max_1_minus_iou": 0.67274,
+            "max_contour_rms_px": 119.958
+          },
+          {
+            "shot_id": "S12_P02",
+            "max_1_minus_iou": 0.67548,
+            "max_contour_rms_px": 104.963
+          },
+          {
+            "shot_id": "S12_P03",
+            "max_1_minus_iou": 0.72761,
+            "max_contour_rms_px": 277.483
+          },
+          {
+            "shot_id": "S13_P01",
+            "max_1_minus_iou": 0.9998,
+            "max_contour_rms_px": 152.822
+          },
+          {
+            "shot_id": "S13_P02",
+            "max_1_minus_iou": 0.99972,
+            "max_contour_rms_px": 196.563
+          },
+          {
+            "shot_id": "S13_P03",
+            "max_1_minus_iou": 0.99846,
+            "max_contour_rms_px": 135.398
+          },
+          {
+            "shot_id": "S14_P01",
+            "max_1_minus_iou": 0.9968,
+            "max_contour_rms_px": 136.876
+          },
+          {
+            "shot_id": "S14_P02",
+            "max_1_minus_iou": 0.98646,
+            "max_contour_rms_px": 135.981
+          },
+          {
+            "shot_id": "S15_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 239.83
+          },
+          {
+            "shot_id": "S15_P02",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 345.021
+          },
+          {
+            "shot_id": "S15_P03",
+            "max_1_minus_iou": 0.9929,
+            "max_contour_rms_px": 216.501
+          },
+          {
+            "shot_id": "S16_P01",
+            "max_1_minus_iou": 0.95073,
+            "max_contour_rms_px": 114.003
+          },
+          {
+            "shot_id": "S16_P02",
+            "max_1_minus_iou": 0.89871,
+            "max_contour_rms_px": 105.493
+          },
+          {
+            "shot_id": "S16_P03",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 482.506
+          },
+          {
+            "shot_id": "S17_P01",
+            "max_1_minus_iou": 0.74856,
+            "max_contour_rms_px": 84.102
+          },
+          {
+            "shot_id": "S17_P02",
+            "max_1_minus_iou": 0.81894,
+            "max_contour_rms_px": 101.616
+          },
+          {
+            "shot_id": "S18_P01",
+            "max_1_minus_iou": 0.80843,
+            "max_contour_rms_px": 123.589
+          },
+          {
+            "shot_id": "S18_P02",
+            "max_1_minus_iou": 0.84624,
+            "max_contour_rms_px": 118.401
+          },
+          {
+            "shot_id": "S19_P01",
+            "max_1_minus_iou": 0.72663,
+            "max_contour_rms_px": 95.035
+          },
+          {
+            "shot_id": "S19_P02",
+            "max_1_minus_iou": 0.97868,
+            "max_contour_rms_px": 116.924
+          },
+          {
+            "shot_id": "S19_P03",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 459.262
+          },
+          {
+            "shot_id": "S20_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 279.864
+          },
+          {
+            "shot_id": "S20_P02",
+            "max_1_minus_iou": 0.96022,
+            "max_contour_rms_px": 153.493
+          },
+          {
+            "shot_id": "S20_P03",
+            "max_1_minus_iou": 0.68179,
+            "max_contour_rms_px": 143.561
+          },
+          {
+            "shot_id": "S20_P04",
+            "max_1_minus_iou": 0.9861,
+            "max_contour_rms_px": 247.766
+          },
+          {
+            "shot_id": "S21_P01",
+            "max_1_minus_iou": 0.99949,
+            "max_contour_rms_px": 145.034
+          },
+          {
+            "shot_id": "S21_P02",
+            "max_1_minus_iou": 0.98959,
+            "max_contour_rms_px": 98.963
+          },
+          {
+            "shot_id": "S22_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 287.963
+          },
+          {
+            "shot_id": "S22_P02",
+            "max_1_minus_iou": 0.99817,
+            "max_contour_rms_px": 247.447
+          },
+          {
+            "shot_id": "S23_P01",
+            "max_1_minus_iou": 0.9117,
+            "max_contour_rms_px": 130.323
+          }
+        ]
+      }
+    },
+    {
+      "name": "m4_zero_legacy_render_sha256",
+      "passed": true,
+      "summary": "checked=1060 legacy_render_pool=894 collisions=0",
+      "details": {
+        "collisions": []
+      }
+    },
+    {
+      "name": "m4_strict_on3s_freeze_cadence",
+      "passed": true,
+      "summary": "scenes_checked=23 freeze_gt_0.14s_scenes=0",
+      "details": {
+        "failures": []
+      }
+    },
+    {
+      "name": "m4_lili_arm_face_clearance",
+      "passed": true,
+      "summary": "d3_face_overlap_violations=0",
+      "details": {
+        "violations": []
+      }
+    }
+  ]
+}

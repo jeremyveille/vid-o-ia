@@ -1,0 +1,165 @@
+{
+  "project": "L'Abeille Voyageuse V13",
+  "stage": "m0",
+  "overall_status": "PASS",
+  "timestamp_utc": "2026-12-31T17:52:28.517941+00:00",
+  "elapsed_s": 10.84,
+  "passed_count": 4,
+  "total_count": 4,
+  "checks": [
+    {
+      "name": "m0_preservation_fast",
+      "passed": true,
+      "summary": "status=PASS files=2145/2145 added=0 deleted=0 modified=0",
+      "details": {
+        "status": "PASS",
+        "mode": "fast",
+        "manifest_path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\MANIFEST_BASELINE_SHA256.json",
+        "expected_file_count": 2145,
+        "actual_file_count": 2145,
+        "full_sha256_checked": 2043,
+        "fast_large_checked": 102,
+        "added_count": 0,
+        "deleted_count": 0,
+        "modified_count": 0,
+        "added": [],
+        "deleted": [],
+        "modified": [],
+        "elapsed_s": 10.75
+      }
+    },
+    {
+      "name": "m0_artifacts_and_checkpoint",
+      "passed": true,
+      "summary": "missing=[], m0_baseline_status=validated",
+      "details": {
+        "missing": [],
+        "checkpoint_status": "validated"
+      }
+    },
+    {
+      "name": "m0_storyboard_23x12",
+      "passed": true,
+      "summary": "scenes=23/23 shots=59/59 lines=67/67 r1_failures=0",
+      "details": {
+        "actual_ids": [
+          "S01",
+          "S02",
+          "S03",
+          "S04",
+          "S05",
+          "S06",
+          "S07",
+          "S08",
+          "S09",
+          "S10",
+          "S11",
+          "S12",
+          "S13",
+          "S14",
+          "S15",
+          "S16",
+          "S17",
+          "S18",
+          "S19",
+          "S20",
+          "S21",
+          "S22",
+          "S23"
+        ],
+        "total_shots": 59,
+        "total_lines": 67,
+        "r1_failures": []
+      }
+    },
+    {
+      "name": "m0_r4_required_scenes",
+      "passed": true,
+      "summary": "matched=14/14 missing=[]",
+      "details": {
+        "matched_r4": {
+          "reveil": [
+            "S02",
+            "S14",
+            "S19"
+          ],
+          "depart_voyage": [
+            "S01",
+            "S02",
+            "S03",
+            "S12",
+            "S16",
+            "S19",
+            "S20",
+            "S21",
+            "S22"
+          ],
+          "coquelicots": [
+            "S04",
+            "S05",
+            "S06",
+            "S14",
+            "S16",
+            "S20",
+            "S21"
+          ],
+          "tulipes": [
+            "S07"
+          ],
+          "roses": [
+            "S02",
+            "S03",
+            "S04",
+            "S07",
+            "S09",
+            "S13",
+            "S14",
+            "S17",
+            "S18",
+            "S20"
+          ],
+          "vieux_tournesol": [
+            "S10",
+            "S19",
+            "S21"
+          ],
+          "nouveaux_amis": [
+            "S03",
+            "S12"
+          ],
+          "fleur_fatiguee": [
+            "S13"
+          ],
+          "fleurs_sauvees": [
+            "S01",
+            "S14",
+            "S15",
+            "S21",
+            "S22"
+          ],
+          "coucher_de_soleil": [
+            "S16",
+            "S17"
+          ],
+          "repos": [
+            "S18"
+          ],
+          "nuit": [
+            "S15",
+            "S18",
+            "S19",
+            "S23"
+          ],
+          "saisons": [
+            "S20"
+          ],
+          "retour_ruche": [
+            "S15",
+            "S21"
+          ]
+        },
+        "missing_r4": []
+      }
+    }
+  ]
+}

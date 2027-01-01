@@ -1,0 +1,222 @@
+{
+  "project": "L'Abeille Voyageuse V13",
+  "stage": "m1",
+  "overall_status": "PASS",
+  "timestamp_utc": "2027-01-01T12:04:29.279381+00:00",
+  "elapsed_s": 1.55,
+  "passed_count": 6,
+  "total_count": 6,
+  "checks": [
+    {
+      "name": "m1_checkpoint",
+      "passed": true,
+      "summary": "exists=True status=validated",
+      "details": {
+        "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\checkpoints\\m1_sheets.json",
+        "status": "validated"
+      }
+    },
+    {
+      "name": "m1_png_integrity",
+      "passed": true,
+      "summary": "total_pngs=77 invalid=0",
+      "details": {
+        "total_pngs": 77,
+        "invalid_pngs": []
+      }
+    },
+    {
+      "name": "m1_lili_model_sheet",
+      "passed": true,
+      "summary": "missing_views=[] missing_poses=[] expr_count=8 missing_visemes=[]",
+      "details": {
+        "missing_views": [],
+        "missing_poses": [],
+        "missing_expressions": [],
+        "expression_png_count": 8,
+        "missing_visemes": [],
+        "found_views": {
+          "front": [
+            "sheets/lili/views/lili_view_front.png",
+            "sheets/lili/visemes/lili_viseme_face_A.png",
+            "sheets/lili/visemes/lili_viseme_face_E_I.png"
+          ],
+          "back": [
+            "sheets/lili/views/lili_view_back.png"
+          ],
+          "profile_l": [
+            "sheets/lili/views/lili_view_profile_l.png"
+          ],
+          "profile_r": [
+            "sheets/lili/views/lili_view_profile_r.png"
+          ],
+          "three_quarter_l": [
+            "sheets/lili/views/lili_view_three_quarter_l.png"
+          ],
+          "three_quarter_r": [
+            "sheets/lili/views/lili_view_three_quarter_r.png"
+          ]
+        },
+        "found_poses": {
+          "fly": [
+            "sheets/lili/poses/lili_pose_fly_down.png",
+            "sheets/lili/poses/lili_pose_fly_mid.png",
+            "sheets/lili/poses/lili_pose_fly_up.png"
+          ],
+          "landing": [
+            "sheets/lili/poses/lili_pose_landing_brake.png",
+            "sheets/lili/poses/lili_pose_landing_contact.png"
+          ],
+          "rest": [
+            "sheets/lili/poses/lili_pose_rest_sit.png",
+            "sheets/lili/visemes/lili_viseme_face_REST.png",
+            "sheets/lili/visemes/lili_viseme_mouth_REST.png"
+          ],
+          "basket": [
+            "sheets/lili/poses/lili_pose_basket_forage.png",
+            "sheets/lili/poses/lili_pose_basket_hold.png",
+            "sheets/lili/poses/lili_pose_basket_pour.png"
+          ],
+          "sleep": [
+            "sheets/lili/poses/lili_pose_sleep.png"
+          ],
+          "map": [
+            "sheets/lili/poses/lili_pose_read_map.png"
+          ],
+          "lantern": [
+            "sheets/lili/poses/lili_pose_hold_lantern.png"
+          ],
+          "winter_bonnet": [
+            "sheets/lili/poses/lili_pose_winter_bonnet.png"
+          ]
+        },
+        "found_visemes": {
+          "M_B_P": [
+            "sheets/lili/visemes/lili_viseme_face_M_B_P.png",
+            "sheets/lili/visemes/lili_viseme_mouth_M_B_P.png"
+          ],
+          "A": [
+            "sheets/lili/poses/lili_pose_basket_forage.png",
+            "sheets/lili/poses/lili_pose_basket_hold.png"
+          ],
+          "E_I": [
+            "sheets/lili/visemes/lili_viseme_face_E_I.png",
+            "sheets/lili/visemes/lili_viseme_mouth_E_I.png"
+          ],
+          "O": [
+            "sheets/lili/expressions/lili_expr_emerveillement.png",
+            "sheets/lili/expressions/lili_expr_fou_rire.png"
+          ],
+          "U_OU": [
+            "sheets/lili/visemes/lili_viseme_face_U_OU.png",
+            "sheets/lili/visemes/lili_viseme_mouth_U_OU.png"
+          ],
+          "F_V": [
+            "sheets/lili/visemes/lili_viseme_face_F_V.png",
+            "sheets/lili/visemes/lili_viseme_mouth_F_V.png"
+          ],
+          "L_N_T": [
+            "sheets/lili/visemes/lili_viseme_face_L_N_T.png",
+            "sheets/lili/visemes/lili_viseme_mouth_L_N_T.png"
+          ],
+          "REST": [
+            "sheets/lili/poses/lili_pose_rest_sit.png",
+            "sheets/lili/visemes/lili_viseme_face_REST.png"
+          ]
+        }
+      }
+    },
+    {
+      "name": "m1_secondary_sheets",
+      "passed": true,
+      "summary": "present=18/18 missing=[]",
+      "details": {
+        "missing_secondary": [],
+        "found_secondary": {
+          "abeille_amie": [
+            "sheets/secondary/assets/abeille_amie.png"
+          ],
+          "hive_bees": [
+            "sheets/secondary/assets/hive_bee_left.png",
+            "sheets/secondary/assets/hive_bee_right.png"
+          ],
+          "papillon_orange": [
+            "sheets/secondary/assets/papillon_orange.png"
+          ],
+          "papillon_violet": [
+            "sheets/secondary/assets/papillon_violet_crying.png",
+            "sheets/secondary/assets/papillon_violet_smiling.png"
+          ],
+          "meadow_butterflies": [
+            "sheets/secondary/assets/meadow_butterfly_blue.png",
+            "sheets/secondary/assets/meadow_butterfly_pink.png",
+            "sheets/secondary/assets/meadow_butterfly_yellow.png"
+          ],
+          "coquelicots": [
+            "sheets/secondary/assets/coquelicot.png"
+          ],
+          "tulipes": [
+            "sheets/secondary/assets/tulipe_1_rose.png",
+            "sheets/secondary/assets/tulipe_2_or.png",
+            "sheets/secondary/assets/tulipe_3_corail.png"
+          ],
+          "marguerites": [
+            "sheets/secondary/assets/marguerite_1.png",
+            "sheets/secondary/assets/marguerite_2_blush.png"
+          ],
+          "roses": [
+            "sheets/secondary/assets/fleur_rose_fatiguee_bloomed.png",
+            "sheets/secondary/assets/fleur_rose_fatiguee_mid.png",
+            "sheets/secondary/assets/fleur_rose_fatiguee_wilted.png"
+          ],
+          "vieux_tournesol": [
+            "sheets/secondary/assets/vieux_tournesol.png"
+          ],
+          "fleur_rose_fatiguee": [
+            "sheets/secondary/assets/fleur_rose_fatiguee_bloomed.png",
+            "sheets/secondary/assets/fleur_rose_fatiguee_mid.png",
+            "sheets/secondary/assets/fleur_rose_fatiguee_wilted.png"
+          ],
+          "marguerite_fanee": [
+            "sheets/secondary/assets/marguerite_fanee_recovered.png",
+            "sheets/secondary/assets/marguerite_fanee_wilted.png"
+          ],
+          "lapin": [
+            "sheets/secondary/assets/lapin.png"
+          ],
+          "oiseau_bleu": [
+            "sheets/secondary/assets/oiseau_bleu.png"
+          ],
+          "poussin": [
+            "sheets/secondary/assets/poussin.png"
+          ],
+          "coccinelle": [
+            "sheets/secondary/assets/coccinelle.png"
+          ],
+          "ecureuil": [
+            "sheets/secondary/assets/ecureuil.png"
+          ],
+          "winter_snowman": [
+            "sheets/secondary/assets/winter_snowman.png"
+          ]
+        }
+      }
+    },
+    {
+      "name": "m1_zero_legacy_sprite_sha256",
+      "passed": true,
+      "summary": "checked=77 legacy_sprite_pool=343 collisions=0",
+      "details": {
+        "collisions": []
+      }
+    },
+    {
+      "name": "m1_winter_bonnet_cuff_geometry",
+      "passed": true,
+      "summary": "d4_violations=0",
+      "details": {
+        "violations": []
+      }
+    }
+  ]
+}

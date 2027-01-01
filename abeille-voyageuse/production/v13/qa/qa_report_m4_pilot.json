@@ -1,0 +1,236 @@
+{
+  "project": "L'Abeille Voyageuse V13",
+  "stage": "m4_pilot",
+  "overall_status": "FAIL",
+  "timestamp_utc": "2027-01-01T10:32:11.318326+00:00",
+  "elapsed_s": 51.7,
+  "passed_count": 4,
+  "total_count": 6,
+  "checks": [
+    {
+      "name": "m4_checkpoint",
+      "passed": true,
+      "summary": "exists=True status=validated missing_in_cp=[]",
+      "details": {
+        "status": "validated",
+        "missing_in_cp": []
+      }
+    },
+    {
+      "name": "m4_all_12_shots_outputs",
+      "passed": true,
+      "summary": "total_scenes=4 total_shots=12 failed_shots=0",
+      "details": {
+        "shot_failures": []
+      }
+    },
+    {
+      "name": "m4_anti_png_translation_metric",
+      "passed": true,
+      "summary": "passed=12/12 failed=0",
+      "details": {
+        "failures": [],
+        "sample_stats": [
+          {
+            "shot_id": "S02_P01",
+            "max_1_minus_iou": 0.55744,
+            "max_contour_rms_px": 33.681
+          },
+          {
+            "shot_id": "S02_P02",
+            "max_1_minus_iou": 0.28729,
+            "max_contour_rms_px": 23.064
+          },
+          {
+            "shot_id": "S02_P03",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 353.567
+          },
+          {
+            "shot_id": "S19_P01",
+            "max_1_minus_iou": 0.19071,
+            "max_contour_rms_px": 66.799
+          },
+          {
+            "shot_id": "S19_P02",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 197.976
+          },
+          {
+            "shot_id": "S19_P03",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 387.75
+          },
+          {
+            "shot_id": "S20_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 449.48
+          },
+          {
+            "shot_id": "S20_P02",
+            "max_1_minus_iou": 0.85031,
+            "max_contour_rms_px": 181.418
+          },
+          {
+            "shot_id": "S20_P03",
+            "max_1_minus_iou": 0.68128,
+            "max_contour_rms_px": 161.997
+          },
+          {
+            "shot_id": "S20_P04",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 311.867
+          },
+          {
+            "shot_id": "S21_P01",
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 292.98
+          },
+          {
+            "shot_id": "S21_P02",
+            "max_1_minus_iou": 0.78153,
+            "max_contour_rms_px": 54.342
+          }
+        ]
+      }
+    },
+    {
+      "name": "m4_zero_legacy_render_sha256",
+      "passed": true,
+      "summary": "checked=218 legacy_render_pool=894 collisions=0",
+      "details": {
+        "collisions": []
+      }
+    },
+    {
+      "name": "m4_strict_on3s_freeze_cadence",
+      "passed": false,
+      "summary": "scenes_checked=4 freeze_gt_0.14s_scenes=2",
+      "details": {
+        "failures": [
+          {
+            "scene_id": "S02",
+            "max_freeze_s": 1.133,
+            "freeze_count": 31,
+            "sample_freezes": [
+              {
+                "start": 0.0,
+                "end": 0.4,
+                "duration": 0.4
+              },
+              {
+                "start": 0.4,
+                "end": 1.533,
+                "duration": 1.133
+              },
+              {
+                "start": 1.533,
+                "end": 2.0,
+                "duration": 0.467
+              },
+              {
+                "start": 2.0,
+                "end": 2.6,
+                "duration": 0.6
+              },
+              {
+                "start": 3.733,
+                "end": 3.933,
+                "duration": 0.2
+              }
+            ]
+          },
+          {
+            "scene_id": "S19",
+            "max_freeze_s": 0.6,
+            "freeze_count": 28,
+            "sample_freezes": [
+              {
+                "start": 0.0,
+                "end": 0.2,
+                "duration": 0.2
+              },
+              {
+                "start": 0.2,
+                "end": 0.5,
+                "duration": 0.3
+              },
+              {
+                "start": 0.5,
+                "end": 0.7,
+                "duration": 0.2
+              },
+              {
+                "start": 0.7,
+                "end": 0.9,
+                "duration": 0.2
+              },
+              {
+                "start": 0.9,
+                "end": 1.1,
+                "duration": 0.2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "m4_lili_arm_face_clearance",
+      "passed": false,
+      "summary": "d3_face_overlap_violations=4",
+      "details": {
+        "violations": [
+          {
+            "facing": "three_quarter_r",
+            "arm_pose": "wave",
+            "action_t": 0.0,
+            "arm_points_in_face_roi": 16,
+            "roi": [
+              232.0,
+              178.0,
+              336.0,
+              268.0
+            ]
+          },
+          {
+            "facing": "three_quarter_r",
+            "arm_pose": "adjust_hat",
+            "action_t": 0.0,
+            "arm_points_in_face_roi": 20,
+            "roi": [
+              232.0,
+              178.0,
+              336.0,
+              268.0
+            ]
+          },
+          {
+            "facing": "three_quarter_l",
+            "arm_pose": "wave",
+            "action_t": 0.0,
+            "arm_points_in_face_roi": 16,
+            "roi": [
+              184.0,
+              178.0,
+              288.0,
+              268.0
+            ]
+          },
+          {
+            "facing": "three_quarter_l",
+            "arm_pose": "adjust_hat",
+            "action_t": 0.0,
+            "arm_points_in_face_roi": 20,
+            "roi": [
+              184.0,
+              178.0,
+              288.0,
+              268.0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
