@@ -1,0 +1,24 @@
+{
+  "milestone": "M3",
+  "title": "Animatique Complet & Validation Rythme",
+  "status": "validated",
+  "updated_at_utc": "2027-01-01T15:44:20.779674+00:00",
+  "total_scenes": 23,
+  "total_shots": 59,
+  "total_panels": 155,
+  "total_frames": 16998,
+  "total_duration_s": 566.6,
+  "ebur128": {
+    "integrated_lufs": -16.1,
+    "true_peak_dbtp": -1.8
+  },
+  "deliverables": {
+    "timings_locked": "animatic/timings_v13_locked.json",
+    "animatic_mp4": "animatic/Animatique_V13_1080p30.mp4",
+    "inspector_html": "animatic/animatic_inspector.html",
+    "report_md": "animatic/RAPPORT_ANIMATIQUE_V13.md",
+    "sha256_mp4": "affbdc5c2fc075809d20673865fbda0684c41668e2152c30d38762af9b93cd9f",
+    "sha256_timings": "0dca122af8ed9ef22cb9b6df95f9df79e8bc1baf8f00c721a5f0cfec10d3e17e"
+  },
+  "elapsed_s": 32.8
+}
