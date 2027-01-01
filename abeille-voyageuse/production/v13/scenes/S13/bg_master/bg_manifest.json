@@ -1,0 +1,10 @@
+{
+  "S13_brook": {
+    "spec_hash": "a54f9b606bf2a6ae12290cfae073adfd1ebf40a5b4bdf7b26edd9c767d58adb1",
+    "mode": "turbo_1024x576",
+    "seed": 13131,
+    "elapsed_s": 111.25,
+    "peak_vram_used_mb": 5439.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S13\\bg_master\\S13_brook.png"
+  }
+}

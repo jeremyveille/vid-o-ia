@@ -1,0 +1,10 @@
+{
+  "S14_meadow": {
+    "spec_hash": "dd3d45124c3acca553fa482c633700a51f80f77a6ee287747969d173cf8653cf",
+    "mode": "turbo_1024x576",
+    "seed": 13141,
+    "elapsed_s": 120.95,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S14\\bg_master\\S14_meadow.png"
+  }
+}

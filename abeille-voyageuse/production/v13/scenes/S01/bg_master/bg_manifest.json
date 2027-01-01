@@ -1,0 +1,10 @@
+{
+  "S01_hives": {
+    "spec_hash": "e0dcf973dd08d060d7a6d7f5a8f5e72007dee4c66d7ba6c39d42c6bc3bc491bd",
+    "mode": "turbo_1024x576",
+    "seed": 13011,
+    "elapsed_s": 141.41,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S01\\bg_master\\S01_hives.png"
+  }
+}

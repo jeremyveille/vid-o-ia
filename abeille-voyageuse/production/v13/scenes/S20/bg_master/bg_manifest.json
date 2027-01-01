@@ -1,0 +1,42 @@
+{
+  "S20_spring": {
+    "spec_hash": "3e0f50e1e29c00dc53fd107aa662433e953c6cd31898b596cb75c5d4b31f43d4",
+    "mode": "turbo_1024x576",
+    "seed": 13201,
+    "elapsed_s": 143.55,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\bg_master\\S20_spring.png"
+  },
+  "S20_summer": {
+    "spec_hash": "45c1821f81654c3fe166ba1ed44117e07ed2018435d19facc60b1435ee6b205b",
+    "mode": "turbo_1024x576",
+    "seed": 13202,
+    "elapsed_s": 145.51,
+    "peak_vram_used_mb": 5443.3,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\bg_master\\S20_summer.png"
+  },
+  "S20_autumn": {
+    "spec_hash": "e6b1abab36c03669039073a0de1304ca87e4c2a6042aaf60eba85da5ba9f712e",
+    "mode": "turbo_1024x576",
+    "seed": 13203,
+    "elapsed_s": 121.19,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\bg_master\\S20_autumn.png"
+  },
+  "S20_winter": {
+    "spec_hash": "82fefd01ad7954f4c6594bb14ca75ccc027b2f71c36209e089adc4e2ddf60e86",
+    "mode": "turbo_1024x576",
+    "seed": 13204,
+    "elapsed_s": 121.45,
+    "peak_vram_used_mb": 5442.2,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\bg_master\\S20_winter.png"
+  },
+  "S20_dusk": {
+    "spec_hash": "500ba0d48a4945680a8dd02c3f1986c6c5a96a65fdcc4d585c6b2171b13bb1bb",
+    "mode": "turbo_1024x576",
+    "seed": 13205,
+    "elapsed_s": 143.59,
+    "peak_vram_used_mb": 5442.2,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\bg_master\\S20_dusk.png"
+  }
+}

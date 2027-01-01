@@ -1,0 +1,10 @@
+{
+  "S16_rainbow": {
+    "spec_hash": "053f74987f98a5c77f200a80295b7ab0b6fd3e13808183c16c6eccfea05186cb",
+    "mode": "turbo_1024x576",
+    "seed": 13161,
+    "elapsed_s": 125.42,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S16\\bg_master\\S16_rainbow.png"
+  }
+}

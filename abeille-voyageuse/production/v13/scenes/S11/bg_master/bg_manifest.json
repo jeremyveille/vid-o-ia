@@ -1,0 +1,10 @@
+{
+  "S11_waterfall": {
+    "spec_hash": "d4fc204843affe0c77640043872c2fee9105457d57b1c07746c0d5d13e380525",
+    "mode": "turbo_1024x576",
+    "seed": 13111,
+    "elapsed_s": 123.12,
+    "peak_vram_used_mb": 5377.1,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S11\\bg_master\\S11_waterfall.png"
+  }
+}

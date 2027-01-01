@@ -1,0 +1,18 @@
+{
+  "S19_night": {
+    "spec_hash": "6f74324d24a9580f5da50c9fe8c5a46de480fc2a7391afa358f2b6733aa00236",
+    "mode": "turbo_1024x576",
+    "seed": 13191,
+    "elapsed_s": 105.56,
+    "peak_vram_used_mb": 5439.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S19\\bg_master\\S19_night.png"
+  },
+  "S19_dream_sunflowers": {
+    "spec_hash": "3ec68df34a66a4797644442fa14a33e7de7530198481d6ab16cdfed2adf47d96",
+    "mode": "turbo_1024x576",
+    "seed": 13193,
+    "elapsed_s": 111.0,
+    "peak_vram_used_mb": 5439.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S19\\bg_master\\S19_dream_sunflowers.png"
+  }
+}

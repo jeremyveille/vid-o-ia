@@ -1,0 +1,10 @@
+{
+  "S02_interior": {
+    "spec_hash": "efd1dc6e6c879b15b902cb7801e65424b01148dee8f0f7d497dc933f3d629313",
+    "mode": "turbo_1024x576",
+    "seed": 13021,
+    "elapsed_s": 119.82,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S02\\bg_master\\S02_interior.png"
+  }
+}

@@ -1,0 +1,1708 @@
+{
+  "milestone": "M4",
+  "phase": "4B_full",
+  "status": "validated",
+  "updated_at_utc": "2027-01-01T15:56:20.766818+00:00",
+  "pilot_scenes": [
+    "S05",
+    "S06",
+    "S13",
+    "S19"
+  ],
+  "completed_scenes": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22",
+    "S23"
+  ],
+  "scenes": {
+    "S05": {
+      "scene_id": "S05",
+      "title": "Découverte du Champ de Coquelicots",
+      "status": "validated",
+      "elapsed_s": 251.64,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S05\\S05.mp4",
+      "scene_duration_s": 18.2,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S05.png",
+      "shots": [
+        {
+          "shot_id": "S05_P01",
+          "duration_s": 6.6,
+          "frame_count": 198,
+          "unique_drawings": 198,
+          "key_drawings": 7,
+          "svg_render_s": 5.92,
+          "anti_translation_qa": {
+            "total_unique_cels": 198,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.83067,
+            "max_contour_rms_px": 159.203,
+            "best_pair": [
+              "cel_0032.png",
+              "cel_0128.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 578
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S05\\shots\\S05_P01\\shot.mp4",
+          "shot_mp4_bytes": 10603060
+        },
+        {
+          "shot_id": "S05_P02",
+          "duration_s": 4.6,
+          "frame_count": 138,
+          "unique_drawings": 53,
+          "key_drawings": 7,
+          "svg_render_s": 2.75,
+          "anti_translation_qa": {
+            "total_unique_cels": 53,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.98804,
+            "max_contour_rms_px": 264.607,
+            "best_pair": [
+              "cel_0008.png",
+              "cel_0024.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 143
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S05\\shots\\S05_P02\\shot.mp4",
+          "shot_mp4_bytes": 5406238
+        },
+        {
+          "shot_id": "S05_P03",
+          "duration_s": 7.0,
+          "frame_count": 210,
+          "unique_drawings": 210,
+          "key_drawings": 7,
+          "svg_render_s": 6.71,
+          "anti_translation_qa": {
+            "total_unique_cels": 210,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.78514,
+            "max_contour_rms_px": 81.576,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0068.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 614
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S05\\shots\\S05_P03\\shot.mp4",
+          "shot_mp4_bytes": 12666540
+        }
+      ]
+    },
+    "S06": {
+      "scene_id": "S06",
+      "title": "Rencontre, Atterrissage & Butinage Coquelicots",
+      "status": "validated",
+      "elapsed_s": 263.09,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S06\\S06.mp4",
+      "scene_duration_s": 28.0,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S06.png",
+      "shots": [
+        {
+          "shot_id": "S06_P01",
+          "duration_s": 6.6,
+          "frame_count": 198,
+          "unique_drawings": 135,
+          "key_drawings": 7,
+          "svg_render_s": 4.5,
+          "anti_translation_qa": {
+            "total_unique_cels": 135,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.92503,
+            "max_contour_rms_px": 125.697,
+            "best_pair": [
+              "cel_0066.png",
+              "cel_0132.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 389
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S06\\shots\\S06_P01\\shot.mp4",
+          "shot_mp4_bytes": 9080041
+        },
+        {
+          "shot_id": "S06_P02",
+          "duration_s": 13.4,
+          "frame_count": 402,
+          "unique_drawings": 201,
+          "key_drawings": 7,
+          "svg_render_s": 5.91,
+          "anti_translation_qa": {
+            "total_unique_cels": 201,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.94646,
+            "max_contour_rms_px": 131.236,
+            "best_pair": [
+              "cel_0099.png",
+              "cel_0165.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 587
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S06\\shots\\S06_P02\\shot.mp4",
+          "shot_mp4_bytes": 17890257
+        },
+        {
+          "shot_id": "S06_P03",
+          "duration_s": 8.0,
+          "frame_count": 240,
+          "unique_drawings": 159,
+          "key_drawings": 7,
+          "svg_render_s": 5.1,
+          "anti_translation_qa": {
+            "total_unique_cels": 159,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.90151,
+            "max_contour_rms_px": 299.885,
+            "best_pair": [
+              "cel_0078.png",
+              "cel_0158.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 461
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S06\\shots\\S06_P03\\shot.mp4",
+          "shot_mp4_bytes": 11554403
+        }
+      ]
+    },
+    "S13": {
+      "scene_id": "S13",
+      "title": "La Fleur Fatiguée (Fleur Rose)",
+      "status": "validated",
+      "elapsed_s": 221.17,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S13\\S13.mp4",
+      "scene_duration_s": 27.6,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S13.png",
+      "shots": [
+        {
+          "shot_id": "S13_P01",
+          "duration_s": 11.4,
+          "frame_count": 342,
+          "unique_drawings": 171,
+          "key_drawings": 7,
+          "svg_render_s": 4.59,
+          "anti_translation_qa": {
+            "total_unique_cels": 171,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99981,
+            "max_contour_rms_px": 193.622,
+            "best_pair": [
+              "cel_0084.png",
+              "cel_0168.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 497
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S13\\shots\\S13_P01\\shot.mp4",
+          "shot_mp4_bytes": 14540189
+        },
+        {
+          "shot_id": "S13_P02",
+          "duration_s": 6.6,
+          "frame_count": 198,
+          "unique_drawings": 99,
+          "key_drawings": 7,
+          "svg_render_s": 4.12,
+          "anti_translation_qa": {
+            "total_unique_cels": 99,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99986,
+            "max_contour_rms_px": 203.825,
+            "best_pair": [
+              "cel_0032.png",
+              "cel_0080.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 281
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S13\\shots\\S13_P02\\shot.mp4",
+          "shot_mp4_bytes": 8059560
+        },
+        {
+          "shot_id": "S13_P03",
+          "duration_s": 9.6,
+          "frame_count": 288,
+          "unique_drawings": 144,
+          "key_drawings": 7,
+          "svg_render_s": 5.01,
+          "anti_translation_qa": {
+            "total_unique_cels": 144,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.9998,
+            "max_contour_rms_px": 117.491,
+            "best_pair": [
+              "cel_0023.png",
+              "cel_0143.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 416
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S13\\shots\\S13_P03\\shot.mp4",
+          "shot_mp4_bytes": 12599390
+        }
+      ]
+    },
+    "S19": {
+      "scene_id": "S19",
+      "title": "La Nuit Étoilée & Lanterne",
+      "status": "validated",
+      "elapsed_s": 277.85,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S19\\S19.mp4",
+      "scene_duration_s": 34.0,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S19.png",
+      "shots": [
+        {
+          "shot_id": "S19_P01",
+          "duration_s": 6.6,
+          "frame_count": 198,
+          "unique_drawings": 86,
+          "key_drawings": 7,
+          "svg_render_s": 3.53,
+          "anti_translation_qa": {
+            "total_unique_cels": 86,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.693,
+            "max_contour_rms_px": 89.464,
+            "best_pair": [
+              "cel_0042.png",
+              "cel_0084.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 242
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S19\\shots\\S19_P01\\shot.mp4",
+          "shot_mp4_bytes": 8746343
+        },
+        {
+          "shot_id": "S19_P02",
+          "duration_s": 10.2,
+          "frame_count": 306,
+          "unique_drawings": 143,
+          "key_drawings": 7,
+          "svg_render_s": 4.26,
+          "anti_translation_qa": {
+            "total_unique_cels": 143,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.74655,
+            "max_contour_rms_px": 87.592,
+            "best_pair": [
+              "cel_0115.png",
+              "cel_0142.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 413
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S19\\shots\\S19_P02\\shot.mp4",
+          "shot_mp4_bytes": 13923994
+        },
+        {
+          "shot_id": "S19_P03",
+          "duration_s": 17.2,
+          "frame_count": 516,
+          "unique_drawings": 258,
+          "key_drawings": 7,
+          "svg_render_s": 6.22,
+          "anti_translation_qa": {
+            "total_unique_cels": 258,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 513.284,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0126.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 758
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S19\\shots\\S19_P03\\shot.mp4",
+          "shot_mp4_bytes": 24973976
+        }
+      ]
+    },
+    "S01": {
+      "scene_id": "S01",
+      "title": "Opening & Prairie des Ruches",
+      "status": "validated",
+      "elapsed_s": 300.06,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S01\\S01.mp4",
+      "scene_duration_s": 31.6,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S01.png",
+      "shots": [
+        {
+          "shot_id": "S01_P01",
+          "duration_s": 10.0,
+          "frame_count": 300,
+          "unique_drawings": 203,
+          "key_drawings": 7,
+          "svg_render_s": 5.25,
+          "anti_translation_qa": {
+            "total_unique_cels": 203,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 219.526,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0132.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 593
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S01\\shots\\S01_P01\\shot.mp4",
+          "shot_mp4_bytes": 13987503
+        },
+        {
+          "shot_id": "S01_P02",
+          "duration_s": 12.0,
+          "frame_count": 360,
+          "unique_drawings": 243,
+          "key_drawings": 7,
+          "svg_render_s": 6.75,
+          "anti_translation_qa": {
+            "total_unique_cels": 243,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99924,
+            "max_contour_rms_px": 112.301,
+            "best_pair": [
+              "cel_0120.png",
+              "cel_0242.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 713
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S01\\shots\\S01_P02\\shot.mp4",
+          "shot_mp4_bytes": 17730457
+        },
+        {
+          "shot_id": "S01_P03",
+          "duration_s": 9.6,
+          "frame_count": 288,
+          "unique_drawings": 132,
+          "key_drawings": 7,
+          "svg_render_s": 3.95,
+          "anti_translation_qa": {
+            "total_unique_cels": 132,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.90284,
+            "max_contour_rms_px": 109.883,
+            "best_pair": [
+              "cel_0084.png",
+              "cel_0131.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 380
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S01\\shots\\S01_P03\\shot.mp4",
+          "shot_mp4_bytes": 12632881
+        }
+      ]
+    },
+    "S02": {
+      "scene_id": "S02",
+      "title": "Le Réveil de Lili & Préparation du Départ",
+      "status": "validated",
+      "elapsed_s": 236.6,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S02\\S02.mp4",
+      "scene_duration_s": 27.4,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S02.png",
+      "shots": [
+        {
+          "shot_id": "S02_P01",
+          "duration_s": 8.6,
+          "frame_count": 258,
+          "unique_drawings": 119,
+          "key_drawings": 7,
+          "svg_render_s": 4.21,
+          "anti_translation_qa": {
+            "total_unique_cels": 119,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 220.305,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0114.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 341
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S02\\shots\\S02_P01\\shot.mp4",
+          "shot_mp4_bytes": 10950833
+        },
+        {
+          "shot_id": "S02_P02",
+          "duration_s": 11.2,
+          "frame_count": 336,
+          "unique_drawings": 168,
+          "key_drawings": 7,
+          "svg_render_s": 5.28,
+          "anti_translation_qa": {
+            "total_unique_cels": 168,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 174.702,
+            "best_pair": [
+              "cel_0027.png",
+              "cel_0081.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 488
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S02\\shots\\S02_P02\\shot.mp4",
+          "shot_mp4_bytes": 14101365
+        },
+        {
+          "shot_id": "S02_P03",
+          "duration_s": 7.6,
+          "frame_count": 228,
+          "unique_drawings": 154,
+          "key_drawings": 7,
+          "svg_render_s": 5.19,
+          "anti_translation_qa": {
+            "total_unique_cels": 154,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99985,
+            "max_contour_rms_px": 359.622,
+            "best_pair": [
+              "cel_0025.png",
+              "cel_0150.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 446
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S02\\shots\\S02_P03\\shot.mp4",
+          "shot_mp4_bytes": 9000095
+        }
+      ]
+    },
+    "S03": {
+      "scene_id": "S03",
+      "title": "Le Départ & Envol sur les Collines",
+      "status": "validated",
+      "elapsed_s": 284.27,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S03\\S03.mp4",
+      "scene_duration_s": 20.2,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S03.png",
+      "shots": [
+        {
+          "shot_id": "S03_P01",
+          "duration_s": 8.6,
+          "frame_count": 258,
+          "unique_drawings": 258,
+          "key_drawings": 7,
+          "svg_render_s": 6.18,
+          "anti_translation_qa": {
+            "total_unique_cels": 258,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 469.688,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0084.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 758
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S03\\shots\\S03_P01\\shot.mp4",
+          "shot_mp4_bytes": 12740118
+        },
+        {
+          "shot_id": "S03_P02",
+          "duration_s": 6.6,
+          "frame_count": 198,
+          "unique_drawings": 198,
+          "key_drawings": 7,
+          "svg_render_s": 5.25,
+          "anti_translation_qa": {
+            "total_unique_cels": 198,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 465.446,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0160.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 578
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S03\\shots\\S03_P02\\shot.mp4",
+          "shot_mp4_bytes": 10207622
+        },
+        {
+          "shot_id": "S03_P03",
+          "duration_s": 5.0,
+          "frame_count": 150,
+          "unique_drawings": 101,
+          "key_drawings": 7,
+          "svg_render_s": 3.55,
+          "anti_translation_qa": {
+            "total_unique_cels": 101,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 431.042,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0032.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 287
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S03\\shots\\S03_P03\\shot.mp4",
+          "shot_mp4_bytes": 6979623
+        }
+      ]
+    },
+    "S04": {
+      "scene_id": "S04",
+      "title": "Jardins Parfumés & Ancienne Fontaine",
+      "status": "validated",
+      "elapsed_s": 190.39,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S04\\S04.mp4",
+      "scene_duration_s": 18.2,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S04.png",
+      "shots": [
+        {
+          "shot_id": "S04_P01",
+          "duration_s": 7.2,
+          "frame_count": 216,
+          "unique_drawings": 146,
+          "key_drawings": 7,
+          "svg_render_s": 4.86,
+          "anti_translation_qa": {
+            "total_unique_cels": 146,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 332.351,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0024.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 422
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S04\\shots\\S04_P01\\shot.mp4",
+          "shot_mp4_bytes": 8495743
+        },
+        {
+          "shot_id": "S04_P02",
+          "duration_s": 11.0,
+          "frame_count": 330,
+          "unique_drawings": 223,
+          "key_drawings": 7,
+          "svg_render_s": 6.51,
+          "anti_translation_qa": {
+            "total_unique_cels": 223,
+            "sampled_count": 7,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 261.428,
+            "best_pair": [
+              "cel_0037.png",
+              "cel_0074.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 654
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S04\\shots\\S04_P02\\shot.mp4",
+          "shot_mp4_bytes": 12782610
+        }
+      ]
+    },
+    "S07": {
+      "scene_id": "S07",
+      "title": "Les Tulipes Ballerines",
+      "status": "validated",
+      "elapsed_s": 175.18,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S07\\S07.mp4",
+      "scene_duration_s": 22.2,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S07.png",
+      "shots": [
+        {
+          "shot_id": "S07_P01",
+          "duration_s": 15.2,
+          "frame_count": 456,
+          "unique_drawings": 228,
+          "key_drawings": 7,
+          "svg_render_s": 6.43,
+          "anti_translation_qa": {
+            "total_unique_cels": 228,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.98959,
+            "max_contour_rms_px": 125.461,
+            "best_pair": [
+              "cel_0037.png",
+              "cel_0074.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 668
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S07\\shots\\S07_P01\\shot.mp4",
+          "shot_mp4_bytes": 20507081
+        },
+        {
+          "shot_id": "S07_P02",
+          "duration_s": 7.0,
+          "frame_count": 210,
+          "unique_drawings": 105,
+          "key_drawings": 7,
+          "svg_render_s": 4.01,
+          "anti_translation_qa": {
+            "total_unique_cels": 105,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.93389,
+            "max_contour_rms_px": 127.303,
+            "best_pair": [
+              "cel_0017.png",
+              "cel_0034.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 299
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S07\\shots\\S07_P02\\shot.mp4",
+          "shot_mp4_bytes": 9236183
+        }
+      ]
+    },
+    "S08": {
+      "scene_id": "S08",
+      "title": "Les Marguerites Timides",
+      "status": "validated",
+      "elapsed_s": 136.61,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S08\\S08.mp4",
+      "scene_duration_s": 17.2,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S08.png",
+      "shots": [
+        {
+          "shot_id": "S08_P01",
+          "duration_s": 8.6,
+          "frame_count": 258,
+          "unique_drawings": 129,
+          "key_drawings": 7,
+          "svg_render_s": 4.37,
+          "anti_translation_qa": {
+            "total_unique_cels": 129,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99808,
+            "max_contour_rms_px": 103.259,
+            "best_pair": [
+              "cel_0063.png",
+              "cel_0084.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 371
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S08\\shots\\S08_P01\\shot.mp4",
+          "shot_mp4_bytes": 12289716
+        },
+        {
+          "shot_id": "S08_P02",
+          "duration_s": 8.6,
+          "frame_count": 258,
+          "unique_drawings": 119,
+          "key_drawings": 7,
+          "svg_render_s": 4.28,
+          "anti_translation_qa": {
+            "total_unique_cels": 119,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99834,
+            "max_contour_rms_px": 121.124,
+            "best_pair": [
+              "cel_0076.png",
+              "cel_0118.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 341
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S08\\shots\\S08_P02\\shot.mp4",
+          "shot_mp4_bytes": 12056519
+        }
+      ]
+    },
+    "S09": {
+      "scene_id": "S09",
+      "title": "Les Roses Confiture",
+      "status": "validated",
+      "elapsed_s": 146.77,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S09\\S09.mp4",
+      "scene_duration_s": 19.0,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S09.png",
+      "shots": [
+        {
+          "shot_id": "S09_P01",
+          "duration_s": 8.0,
+          "frame_count": 240,
+          "unique_drawings": 120,
+          "key_drawings": 7,
+          "svg_render_s": 3.93,
+          "anti_translation_qa": {
+            "total_unique_cels": 120,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99219,
+            "max_contour_rms_px": 182.141,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0038.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 344
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S09\\shots\\S09_P01\\shot.mp4",
+          "shot_mp4_bytes": 9190894
+        },
+        {
+          "shot_id": "S09_P02",
+          "duration_s": 11.0,
+          "frame_count": 330,
+          "unique_drawings": 152,
+          "key_drawings": 7,
+          "svg_render_s": 4.66,
+          "anti_translation_qa": {
+            "total_unique_cels": 152,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99031,
+            "max_contour_rms_px": 149.957,
+            "best_pair": [
+              "cel_0125.png",
+              "cel_0151.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 440
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S09\\shots\\S09_P02\\shot.mp4",
+          "shot_mp4_bytes": 13124805
+        }
+      ]
+    },
+    "S10": {
+      "scene_id": "S10",
+      "title": "Le Vieux Tournesol",
+      "status": "validated",
+      "elapsed_s": 255.25,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S10\\S10.mp4",
+      "scene_duration_s": 31.4,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S10.png",
+      "shots": [
+        {
+          "shot_id": "S10_P01",
+          "duration_s": 6.6,
+          "frame_count": 198,
+          "unique_drawings": 99,
+          "key_drawings": 7,
+          "svg_render_s": 4.29,
+          "anti_translation_qa": {
+            "total_unique_cels": 99,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.80872,
+            "max_contour_rms_px": 119.719,
+            "best_pair": [
+              "cel_0032.png",
+              "cel_0080.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 281
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S10\\shots\\S10_P01\\shot.mp4",
+          "shot_mp4_bytes": 9215696
+        },
+        {
+          "shot_id": "S10_P02",
+          "duration_s": 6.6,
+          "frame_count": 198,
+          "unique_drawings": 99,
+          "key_drawings": 7,
+          "svg_render_s": 3.87,
+          "anti_translation_qa": {
+            "total_unique_cels": 99,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.80383,
+            "max_contour_rms_px": 137.768,
+            "best_pair": [
+              "cel_0032.png",
+              "cel_0096.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 281
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S10\\shots\\S10_P02\\shot.mp4",
+          "shot_mp4_bytes": 9229618
+        },
+        {
+          "shot_id": "S10_P03",
+          "duration_s": 4.6,
+          "frame_count": 138,
+          "unique_drawings": 64,
+          "key_drawings": 7,
+          "svg_render_s": 3.13,
+          "anti_translation_qa": {
+            "total_unique_cels": 64,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99949,
+            "max_contour_rms_px": 247.873,
+            "best_pair": [
+              "cel_0010.png",
+              "cel_0030.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 176
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S10\\shots\\S10_P03\\shot.mp4",
+          "shot_mp4_bytes": 6095151
+        },
+        {
+          "shot_id": "S10_P04",
+          "duration_s": 13.6,
+          "frame_count": 408,
+          "unique_drawings": 204,
+          "key_drawings": 7,
+          "svg_render_s": 6.03,
+          "anti_translation_qa": {
+            "total_unique_cels": 204,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.87987,
+            "max_contour_rms_px": 127.328,
+            "best_pair": [
+              "cel_0099.png",
+              "cel_0165.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 596
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S10\\shots\\S10_P04\\shot.mp4",
+          "shot_mp4_bytes": 19748410
+        }
+      ]
+    },
+    "S11": {
+      "scene_id": "S11",
+      "title": "Belles Découvertes : Cascade & Carte",
+      "status": "validated",
+      "elapsed_s": 146.95,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S11\\S11.mp4",
+      "scene_duration_s": 15.4,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S11.png",
+      "shots": [
+        {
+          "shot_id": "S11_P01",
+          "duration_s": 7.0,
+          "frame_count": 210,
+          "unique_drawings": 105,
+          "key_drawings": 7,
+          "svg_render_s": 3.71,
+          "anti_translation_qa": {
+            "total_unique_cels": 105,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 281.737,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0068.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 299
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S11\\shots\\S11_P01\\shot.mp4",
+          "shot_mp4_bytes": 9470464
+        },
+        {
+          "shot_id": "S11_P02",
+          "duration_s": 8.4,
+          "frame_count": 252,
+          "unique_drawings": 170,
+          "key_drawings": 7,
+          "svg_render_s": 4.72,
+          "anti_translation_qa": {
+            "total_unique_cels": 170,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99956,
+            "max_contour_rms_px": 122.452,
+            "best_pair": [
+              "cel_0112.png",
+              "cel_0140.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 494
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S11\\shots\\S11_P02\\shot.mp4",
+          "shot_mp4_bytes": 11624337
+        }
+      ]
+    },
+    "S12": {
+      "scene_id": "S12",
+      "title": "Les Nouveaux Amis & Pique-Nique",
+      "status": "validated",
+      "elapsed_s": 253.47,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S12\\S12.mp4",
+      "scene_duration_s": 29.8,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S12.png",
+      "shots": [
+        {
+          "shot_id": "S12_P01",
+          "duration_s": 11.8,
+          "frame_count": 354,
+          "unique_drawings": 177,
+          "key_drawings": 7,
+          "svg_render_s": 5.61,
+          "anti_translation_qa": {
+            "total_unique_cels": 177,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.61266,
+            "max_contour_rms_px": 119.958,
+            "best_pair": [
+              "cel_0029.png",
+              "cel_0176.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 515
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S12\\shots\\S12_P01\\shot.mp4",
+          "shot_mp4_bytes": 13817041
+        },
+        {
+          "shot_id": "S12_P02",
+          "duration_s": 12.0,
+          "frame_count": 360,
+          "unique_drawings": 180,
+          "key_drawings": 7,
+          "svg_render_s": 5.53,
+          "anti_translation_qa": {
+            "total_unique_cels": 180,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.58989,
+            "max_contour_rms_px": 100.327,
+            "best_pair": [
+              "cel_0029.png",
+              "cel_0179.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 524
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S12\\shots\\S12_P02\\shot.mp4",
+          "shot_mp4_bytes": 14253697
+        },
+        {
+          "shot_id": "S12_P03",
+          "duration_s": 6.0,
+          "frame_count": 180,
+          "unique_drawings": 121,
+          "key_drawings": 7,
+          "svg_render_s": 4.34,
+          "anti_translation_qa": {
+            "total_unique_cels": 121,
+            "sampled_count": 7,
+            "max_1_minus_iou": 0.7073,
+            "max_contour_rms_px": 219.222,
+            "best_pair": [
+              "cel_0020.png",
+              "cel_0060.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 348
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S12\\shots\\S12_P03\\shot.mp4",
+          "shot_mp4_bytes": 6997848
+        }
+      ]
+    },
+    "S14": {
+      "scene_id": "S14",
+      "title": "Les Fleurs Sauvées (Marguerite & Prairie)",
+      "status": "validated",
+      "elapsed_s": 183.24,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S14\\S14.mp4",
+      "scene_duration_s": 19.8,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S14.png",
+      "shots": [
+        {
+          "shot_id": "S14_P01",
+          "duration_s": 10.8,
+          "frame_count": 324,
+          "unique_drawings": 162,
+          "key_drawings": 7,
+          "svg_render_s": 5.14,
+          "anti_translation_qa": {
+            "total_unique_cels": 162,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.97042,
+            "max_contour_rms_px": 172.472,
+            "best_pair": [
+              "cel_0026.png",
+              "cel_0156.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 470
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S14\\shots\\S14_P01\\shot.mp4",
+          "shot_mp4_bytes": 14418738
+        },
+        {
+          "shot_id": "S14_P02",
+          "duration_s": 9.0,
+          "frame_count": 270,
+          "unique_drawings": 182,
+          "key_drawings": 7,
+          "svg_render_s": 5.76,
+          "anti_translation_qa": {
+            "total_unique_cels": 182,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.98015,
+            "max_contour_rms_px": 136.727,
+            "best_pair": [
+              "cel_0030.png",
+              "cel_0180.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 530
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S14\\shots\\S14_P02\\shot.mp4",
+          "shot_mp4_bytes": 12967046
+        }
+      ]
+    },
+    "S15": {
+      "scene_id": "S15",
+      "title": "Le Papillon Violet Perdu",
+      "status": "validated",
+      "elapsed_s": 226.94,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S15\\S15.mp4",
+      "scene_duration_s": 23.2,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S15.png",
+      "shots": [
+        {
+          "shot_id": "S15_P01",
+          "duration_s": 8.6,
+          "frame_count": 258,
+          "unique_drawings": 129,
+          "key_drawings": 7,
+          "svg_render_s": 4.34,
+          "anti_translation_qa": {
+            "total_unique_cels": 129,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 264.883,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0084.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 371
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S15\\shots\\S15_P01\\shot.mp4",
+          "shot_mp4_bytes": 10883033
+        },
+        {
+          "shot_id": "S15_P02",
+          "duration_s": 7.0,
+          "frame_count": 210,
+          "unique_drawings": 142,
+          "key_drawings": 7,
+          "svg_render_s": 4.74,
+          "anti_translation_qa": {
+            "total_unique_cels": 142,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 380.161,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0092.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 410
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S15\\shots\\S15_P02\\shot.mp4",
+          "shot_mp4_bytes": 9706578
+        },
+        {
+          "shot_id": "S15_P03",
+          "duration_s": 7.6,
+          "frame_count": 228,
+          "unique_drawings": 154,
+          "key_drawings": 7,
+          "svg_render_s": 4.89,
+          "anti_translation_qa": {
+            "total_unique_cels": 154,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.97416,
+            "max_contour_rms_px": 236.826,
+            "best_pair": [
+              "cel_0025.png",
+              "cel_0100.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 446
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S15\\shots\\S15_P03\\shot.mp4",
+          "shot_mp4_bytes": 9777749
+        }
+      ]
+    },
+    "S16": {
+      "scene_id": "S16",
+      "title": "Le Secret des Coquelicots",
+      "status": "validated",
+      "elapsed_s": 323.24,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S16\\S16.mp4",
+      "scene_duration_s": 29.4,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S16.png",
+      "shots": [
+        {
+          "shot_id": "S16_P01",
+          "duration_s": 9.0,
+          "frame_count": 270,
+          "unique_drawings": 124,
+          "key_drawings": 7,
+          "svg_render_s": 4.31,
+          "anti_translation_qa": {
+            "total_unique_cels": 124,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.88007,
+            "max_contour_rms_px": 112.097,
+            "best_pair": [
+              "cel_0080.png",
+              "cel_0120.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 356
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S16\\shots\\S16_P01\\shot.mp4",
+          "shot_mp4_bytes": 11668758
+        },
+        {
+          "shot_id": "S16_P02",
+          "duration_s": 11.0,
+          "frame_count": 330,
+          "unique_drawings": 223,
+          "key_drawings": 7,
+          "svg_render_s": 6.57,
+          "anti_translation_qa": {
+            "total_unique_cels": 223,
+            "sampled_count": 7,
+            "max_1_minus_iou": 0.89164,
+            "max_contour_rms_px": 102.469,
+            "best_pair": [
+              "cel_0037.png",
+              "cel_0222.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 654
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S16\\shots\\S16_P02\\shot.mp4",
+          "shot_mp4_bytes": 14169995
+        },
+        {
+          "shot_id": "S16_P03",
+          "duration_s": 9.4,
+          "frame_count": 282,
+          "unique_drawings": 282,
+          "key_drawings": 7,
+          "svg_render_s": 6.55,
+          "anti_translation_qa": {
+            "total_unique_cels": 282,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 474.39,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0230.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 830
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S16\\shots\\S16_P03\\shot.mp4",
+          "shot_mp4_bytes": 14557185
+        }
+      ]
+    },
+    "S17": {
+      "scene_id": "S17",
+      "title": "Le Coucher de Soleil",
+      "status": "validated",
+      "elapsed_s": 123.26,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S17\\S17.mp4",
+      "scene_duration_s": 18.6,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S17.png",
+      "shots": [
+        {
+          "shot_id": "S17_P01",
+          "duration_s": 8.6,
+          "frame_count": 258,
+          "unique_drawings": 86,
+          "key_drawings": 7,
+          "svg_render_s": 3.31,
+          "anti_translation_qa": {
+            "total_unique_cels": 86,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.74327,
+            "max_contour_rms_px": 86.713,
+            "best_pair": [
+              "cel_0056.png",
+              "cel_0085.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 242
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S17\\shots\\S17_P01\\shot.mp4",
+          "shot_mp4_bytes": 9737922
+        },
+        {
+          "shot_id": "S17_P02",
+          "duration_s": 10.0,
+          "frame_count": 300,
+          "unique_drawings": 138,
+          "key_drawings": 7,
+          "svg_render_s": 4.64,
+          "anti_translation_qa": {
+            "total_unique_cels": 138,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.72979,
+            "max_contour_rms_px": 80.955,
+            "best_pair": [
+              "cel_0022.png",
+              "cel_0066.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 398
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S17\\shots\\S17_P02\\shot.mp4",
+          "shot_mp4_bytes": 12893353
+        }
+      ]
+    },
+    "S18": {
+      "scene_id": "S18",
+      "title": "Le Repos",
+      "status": "validated",
+      "elapsed_s": 120.26,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S18\\S18.mp4",
+      "scene_duration_s": 22.0,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S18.png",
+      "shots": [
+        {
+          "shot_id": "S18_P01",
+          "duration_s": 15.0,
+          "frame_count": 450,
+          "unique_drawings": 150,
+          "key_drawings": 7,
+          "svg_render_s": 4.5,
+          "anti_translation_qa": {
+            "total_unique_cels": 150,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.83801,
+            "max_contour_rms_px": 113.909,
+            "best_pair": [
+              "cel_0024.png",
+              "cel_0048.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 434
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S18\\shots\\S18_P01\\shot.mp4",
+          "shot_mp4_bytes": 16567993
+        },
+        {
+          "shot_id": "S18_P02",
+          "duration_s": 7.0,
+          "frame_count": 210,
+          "unique_drawings": 70,
+          "key_drawings": 7,
+          "svg_render_s": 3.16,
+          "anti_translation_qa": {
+            "total_unique_cels": 70,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.80415,
+            "max_contour_rms_px": 109.844,
+            "best_pair": [
+              "cel_0022.png",
+              "cel_0066.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 194
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S18\\shots\\S18_P02\\shot.mp4",
+          "shot_mp4_bytes": 7685875
+        }
+      ]
+    },
+    "S20": {
+      "scene_id": "S20",
+      "title": "Les Aventures aux Quatre Saisons",
+      "status": "validated",
+      "elapsed_s": 327.67,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\S20.mp4",
+      "scene_duration_s": 34.8,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S20.png",
+      "shots": [
+        {
+          "shot_id": "S20_P01",
+          "duration_s": 9.2,
+          "frame_count": 276,
+          "unique_drawings": 186,
+          "key_drawings": 7,
+          "svg_render_s": 4.98,
+          "anti_translation_qa": {
+            "total_unique_cels": 186,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 279.864,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0030.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 542
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\shots\\S20_P01\\shot.mp4",
+          "shot_mp4_bytes": 13308916
+        },
+        {
+          "shot_id": "S20_P02",
+          "duration_s": 7.0,
+          "frame_count": 210,
+          "unique_drawings": 105,
+          "key_drawings": 7,
+          "svg_render_s": 3.77,
+          "anti_translation_qa": {
+            "total_unique_cels": 105,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.88178,
+            "max_contour_rms_px": 155.695,
+            "best_pair": [
+              "cel_0034.png",
+              "cel_0051.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 299
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\shots\\S20_P02\\shot.mp4",
+          "shot_mp4_bytes": 8062376
+        },
+        {
+          "shot_id": "S20_P03",
+          "duration_s": 12.6,
+          "frame_count": 378,
+          "unique_drawings": 255,
+          "key_drawings": 7,
+          "svg_render_s": 6.84,
+          "anti_translation_qa": {
+            "total_unique_cels": 255,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.68179,
+            "max_contour_rms_px": 137.811,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0254.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 749
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\shots\\S20_P03\\shot.mp4",
+          "shot_mp4_bytes": 16857689
+        },
+        {
+          "shot_id": "S20_P04",
+          "duration_s": 6.0,
+          "frame_count": 180,
+          "unique_drawings": 83,
+          "key_drawings": 7,
+          "svg_render_s": 3.56,
+          "anti_translation_qa": {
+            "total_unique_cels": 83,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99996,
+            "max_contour_rms_px": 264.9,
+            "best_pair": [
+              "cel_0013.png",
+              "cel_0082.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 233
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S20\\shots\\S20_P04\\shot.mp4",
+          "shot_mp4_bytes": 8240949
+        }
+      ]
+    },
+    "S21": {
+      "scene_id": "S21",
+      "title": "Le Retour à la Ruche",
+      "status": "validated",
+      "elapsed_s": 194.67,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S21\\S21.mp4",
+      "scene_duration_s": 18.2,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S21.png",
+      "shots": [
+        {
+          "shot_id": "S21_P01",
+          "duration_s": 6.6,
+          "frame_count": 198,
+          "unique_drawings": 198,
+          "key_drawings": 7,
+          "svg_render_s": 6.27,
+          "anti_translation_qa": {
+            "total_unique_cels": 198,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.99994,
+            "max_contour_rms_px": 152.433,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0160.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 578
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S21\\shots\\S21_P01\\shot.mp4",
+          "shot_mp4_bytes": 9546388
+        },
+        {
+          "shot_id": "S21_P02",
+          "duration_s": 11.6,
+          "frame_count": 348,
+          "unique_drawings": 174,
+          "key_drawings": 7,
+          "svg_render_s": 5.47,
+          "anti_translation_qa": {
+            "total_unique_cels": 174,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.97617,
+            "max_contour_rms_px": 130.489,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0140.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 506
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S21\\shots\\S21_P02\\shot.mp4",
+          "shot_mp4_bytes": 15212519
+        }
+      ]
+    },
+    "S22": {
+      "scene_id": "S22",
+      "title": "Épilogue & Morale Finale",
+      "status": "validated",
+      "elapsed_s": 308.83,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S22\\S22.mp4",
+      "scene_duration_s": 36.4,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S22.png",
+      "shots": [
+        {
+          "shot_id": "S22_P01",
+          "duration_s": 18.0,
+          "frame_count": 540,
+          "unique_drawings": 365,
+          "key_drawings": 7,
+          "svg_render_s": 8.41,
+          "anti_translation_qa": {
+            "total_unique_cels": 365,
+            "sampled_count": 8,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 292.802,
+            "best_pair": [
+              "cel_0060.png",
+              "cel_0364.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 1079
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S22\\shots\\S22_P01\\shot.mp4",
+          "shot_mp4_bytes": 26215952
+        },
+        {
+          "shot_id": "S22_P02",
+          "duration_s": 18.4,
+          "frame_count": 552,
+          "unique_drawings": 253,
+          "key_drawings": 7,
+          "svg_render_s": 5.92,
+          "anti_translation_qa": {
+            "total_unique_cels": 253,
+            "sampled_count": 7,
+            "max_1_minus_iou": 1.0,
+            "max_contour_rms_px": 271.998,
+            "best_pair": [
+              "cel_0084.png",
+              "cel_0168.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 744
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S22\\shots\\S22_P02\\shot.mp4",
+          "shot_mp4_bytes": 24361608
+        }
+      ]
+    },
+    "S23": {
+      "scene_id": "S23",
+      "title": "Générique Officiel V13",
+      "status": "validated",
+      "elapsed_s": 350.1,
+      "scene_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S23\\S23.mp4",
+      "scene_duration_s": 24.0,
+      "contact_sheet": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\qa\\contact_sheets\\pilot_S23.png",
+      "shots": [
+        {
+          "shot_id": "S23_P01",
+          "duration_s": 24.0,
+          "frame_count": 720,
+          "unique_drawings": 720,
+          "key_drawings": 7,
+          "svg_render_s": 17.18,
+          "anti_translation_qa": {
+            "total_unique_cels": 720,
+            "sampled_count": 8,
+            "max_1_minus_iou": 0.931,
+            "max_contour_rms_px": 136.858,
+            "best_pair": [
+              "cel_0000.png",
+              "cel_0595.png"
+            ],
+            "pass": true
+          },
+          "pruned": {
+            "pruned_png_count": 2144
+          },
+          "shot_mp4": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S23\\shots\\S23_P01\\shot.mp4",
+          "shot_mp4_bytes": 36358782
+        }
+      ]
+    }
+  }
+}

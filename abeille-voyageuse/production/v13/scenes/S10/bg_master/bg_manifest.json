@@ -1,0 +1,10 @@
+{
+  "S10_sunflower": {
+    "spec_hash": "7e65cbb6b9570a90587a051792852280b55bb59377c086a8163675108579dd92",
+    "mode": "turbo_1024x576",
+    "seed": 13101,
+    "elapsed_s": 119.34,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S10\\bg_master\\S10_sunflower.png"
+  }
+}

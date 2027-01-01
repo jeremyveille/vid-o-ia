@@ -1,0 +1,10 @@
+{
+  "S04_fountain": {
+    "spec_hash": "3d7768cbe1559797ea386ef8986a335b9b5ebb90fc339d4300ea22913cee7847",
+    "mode": "turbo_1024x576",
+    "seed": 13041,
+    "elapsed_s": 121.68,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S04\\bg_master\\S04_fountain.png"
+  }
+}

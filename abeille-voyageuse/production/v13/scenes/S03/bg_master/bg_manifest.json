@@ -1,0 +1,10 @@
+{
+  "S03_hills": {
+    "spec_hash": "aacb7e2494c99e3614ab1c7fdeaa15e962ea186f3cc888f488400a8c0ec39b68",
+    "mode": "turbo_1024x576",
+    "seed": 13031,
+    "elapsed_s": 121.17,
+    "peak_vram_used_mb": 5441.8,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S03\\bg_master\\S03_hills.png"
+  }
+}

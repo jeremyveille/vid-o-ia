@@ -1,0 +1,10 @@
+{
+  "S06_meadow": {
+    "spec_hash": "dc076bcd415fd2160ced287a8a566a3e0e3d6de8a147c96644f6305405deb093",
+    "mode": "turbo_1024x576",
+    "seed": 13601,
+    "elapsed_s": 113.33,
+    "peak_vram_used_mb": 5103.1,
+    "file": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\scenes\\S06\\bg_master\\S06_meadow.png"
+  }
+}
