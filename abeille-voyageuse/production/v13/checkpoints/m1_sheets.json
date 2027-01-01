@@ -1,0 +1,1422 @@
+{
+  "milestone": "M1",
+  "title": "Reconstruction de Lili & Feuilles de Construction des Personnages Secondaires",
+  "status": "validated",
+  "generated_at_utc": "2027-01-01T10:28:12Z",
+  "assets": [
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\views\\lili_view_front.png",
+      "category": "lili_view",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56371,
+        "bbox": [
+          129,
+          44,
+          390,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 51906,
+      "sha256": "2fca2343f5db578240b1b7bc389eb0c2e9ba5985e6ebe4470cde15d448ffd3f1"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\views\\lili_view_three_quarter_r.png",
+      "category": "lili_view",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56638,
+        "bbox": [
+          80,
+          48,
+          383,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 56452,
+      "sha256": "d84034b3515ec88e9a402e4ad3dcbe9e8251743be0d85922bf94baacb8c4f214"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\views\\lili_view_profile_r.png",
+      "category": "lili_view",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 55680,
+        "bbox": [
+          80,
+          43,
+          383,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 53055,
+      "sha256": "e542d677db56315e08aed7e13d128629781c0d0430527cb19b2f63cdcabce2bb"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\views\\lili_view_back.png",
+      "category": "lili_view",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 55576,
+        "bbox": [
+          129,
+          48,
+          390,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 47777,
+      "sha256": "5be8e8e54ad0428b752b7ab9cf0deaee3fc18c31418a1a99cf2c1af8eca92338"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\views\\lili_view_three_quarter_l.png",
+      "category": "lili_view",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56149,
+        "bbox": [
+          136,
+          48,
+          439,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 54536,
+      "sha256": "f764db29b883b4a1b2a516fd5a9ab1dfc0c8c14eba3c668411a3c7454fe331e1"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\views\\lili_view_profile_l.png",
+      "category": "lili_view",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 55327,
+        "bbox": [
+          136,
+          43,
+          439,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 49405,
+      "sha256": "7e92c8b1ebc2d2318a2aaaf45848089df16db86d88d29c3751deb75f82568c8c"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_fly_up.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56283,
+        "bbox": [
+          95,
+          100,
+          458,
+          427
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 61712,
+      "sha256": "32b02c991a5ce0c546362a15b5f809cdd149a64130ff198bc2ebd8996efb1be5"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_fly_mid.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56817,
+        "bbox": [
+          93,
+          100,
+          458,
+          427
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 63269,
+      "sha256": "f95dbdfe352539d91eee65f5a2a431c0ea47b5e10c752db0f27ae651fb440fa0"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_fly_down.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56558,
+        "bbox": [
+          109,
+          100,
+          458,
+          427
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 64728,
+      "sha256": "4291d6fd92dd356d5c99a8557c1e9e403cd9086f940f02d310bf8679025d4324"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_landing_brake.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56056,
+        "bbox": [
+          100,
+          37,
+          335,
+          435
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 56741,
+      "sha256": "2d47a1a9a8ae75135a55e2cb0a90f5603216fd31b55de158fac5e3b2d5fb6a75"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_landing_contact.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56285,
+        "bbox": [
+          90,
+          57,
+          400,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 57053,
+      "sha256": "b620e70c805663adf97855bacd590eafefd08e358dbf58acb2c4abd36d6fd7b6"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_rest_sit.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 54690,
+        "bbox": [
+          89,
+          51,
+          387,
+          417
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 58201,
+      "sha256": "2c869a23a111ee65e2b10d3f6336b1bfffe142e754aa33a329e77d9b7d6f8e28"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_basket_hold.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 57421,
+        "bbox": [
+          89,
+          81,
+          439,
+          429
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 68187,
+      "sha256": "21ae740dc14f8ccbcec5f8464ef5d042f2ac92c8e062dc8a1b07998508fb8629"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_basket_forage.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 57560,
+        "bbox": [
+          99,
+          115,
+          484,
+          427
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 71849,
+      "sha256": "686e7b93cfa6cadf090f34b6f61afb41ae5776854ae2d05a29e34ea33e8f71d2"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_basket_pour.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 58335,
+        "bbox": [
+          89,
+          81,
+          439,
+          464
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 71461,
+      "sha256": "66b6eb713e87ae505b7f5329f6488d2e30f2da994bd91e88e9239b7cc14038cf"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_sleep.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 54015,
+        "bbox": [
+          150,
+          113,
+          474,
+          422
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 62247,
+      "sha256": "c0a38bf1d5acd51dd58842b1ec54ac7cc3262644cf8e9d53efa22865224fea83"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_read_map.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56426,
+        "bbox": [
+          89,
+          51,
+          387,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 60587,
+      "sha256": "79be4f3e3a4e6bc8a726cde79fbf92d13520babdf8b1804ca98573b0590dc923"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_honey_pot.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 55478,
+        "bbox": [
+          89,
+          51,
+          387,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 60595,
+      "sha256": "c191451afb483da4795f355170322694f9253f245620058c8199154a5003a115"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_hold_lantern.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 63161,
+        "bbox": [
+          86,
+          65,
+          416,
+          454
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 68739,
+      "sha256": "cbd8bd7d53d7a0aa68a6abb609d35e631902cb16ccad2800183d2443458a1322"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\poses\\lili_pose_winter_bonnet.png",
+      "category": "lili_pose",
+      "qa": {
+        "width": 520,
+        "height": 560,
+        "opaque_px": 56259,
+        "bbox": [
+          93,
+          52,
+          389,
+          428
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 51694,
+      "sha256": "7265394c96b5e1987ad0e1c6761cbb925d6b2485eabdef2990b0deaf905dcaee"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\expressions\\lili_expr_joie.png",
+      "category": "lili_expression",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33665,
+      "sha256": "95fe2e1103904386de87d996b5233fc61b1079fef9b1c258544e692d193cd622"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\expressions\\lili_expr_surprise.png",
+      "category": "lili_expression",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33915,
+      "sha256": "56bc8efb60a93b9106b404f7e085edff8211b2a6d8e96084e9f86a9111f73684"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\expressions\\lili_expr_tristesse.png",
+      "category": "lili_expression",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33269,
+        "bbox": [
+          60,
+          47,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 32922,
+      "sha256": "7fad7bc2019bb524c4761cc81e50b5054dead7948efd0688ba6db6b67af97550"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\expressions\\lili_expr_inquietude.png",
+      "category": "lili_expression",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33269,
+        "bbox": [
+          60,
+          47,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 32765,
+      "sha256": "f6a979a443080ae3824c2e34ffa434f602bcee5a8784eab5d400f9f2217b58d0"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\expressions\\lili_expr_emerveillement.png",
+      "category": "lili_expression",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 34088,
+      "sha256": "00ead3ba093db1c684ccd03648cfa8330091419bd0fb969dbefbb766bdf4d399"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\expressions\\lili_expr_fou_rire.png",
+      "category": "lili_expression",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 31834,
+      "sha256": "305b91c824736eae806bc4b9f83766a2093f87344e2e4b544f14edfe414792e8"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\expressions\\lili_expr_serenite.png",
+      "category": "lili_expression",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 30678,
+      "sha256": "2c673588eae6ab6123a839672946454b792542545bfd8b63ac50da67e01f4f29"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_face_M_B_P.png",
+      "category": "lili_viseme_face",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33185,
+      "sha256": "f48652a2ddeadeeadc1ee26608dbf461713c9ae8b1e50e999269a0eecb1317ec"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_mouth_M_B_P.png",
+      "category": "lili_viseme_mouth",
+      "qa": {
+        "width": 180,
+        "height": 120,
+        "opaque_px": 18537,
+        "bbox": [
+          5,
+          5,
+          174,
+          114
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 2415,
+      "sha256": "8ffd0ea270134e474bf8bd0ae33c2e3be38252eaeff7b6eb28abdc8252c09249"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_face_A.png",
+      "category": "lili_viseme_face",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33665,
+      "sha256": "95fe2e1103904386de87d996b5233fc61b1079fef9b1c258544e692d193cd622"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_mouth_A.png",
+      "category": "lili_viseme_mouth",
+      "qa": {
+        "width": 180,
+        "height": 120,
+        "opaque_px": 18537,
+        "bbox": [
+          5,
+          5,
+          174,
+          114
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 3608,
+      "sha256": "710dc3e149f76dfd7c7fafbe81be06bde1ace3e98888f216704cad5390d54dce"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_face_E_I.png",
+      "category": "lili_viseme_face",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33671,
+      "sha256": "d8145fd7d7bc071cdab34f8eb9d6e203e760d167b821dffef0f57a1411c5bfcb"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_mouth_E_I.png",
+      "category": "lili_viseme_mouth",
+      "qa": {
+        "width": 180,
+        "height": 120,
+        "opaque_px": 18537,
+        "bbox": [
+          5,
+          5,
+          174,
+          114
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 3738,
+      "sha256": "a472088196a18387a0f6bf79edfcc70d38b6b9abb055951c36f231dde921d884"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_face_O.png",
+      "category": "lili_viseme_face",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33691,
+      "sha256": "10533225acf6b46be374677adabb4f3c69d71183ed0afcb631d637b3b5c169f5"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_mouth_O.png",
+      "category": "lili_viseme_mouth",
+      "qa": {
+        "width": 180,
+        "height": 120,
+        "opaque_px": 18537,
+        "bbox": [
+          5,
+          5,
+          174,
+          114
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 3779,
+      "sha256": "eebc30a4da056830782e08d34ce6de18234465b928ce9af6a92289091ac9d2a6"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_face_U_OU.png",
+      "category": "lili_viseme_face",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33438,
+      "sha256": "fd27cf27c1726264e814fff7bfef662a7e1595bcba79a810e1cf0c6f4b7864a1"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_mouth_U_OU.png",
+      "category": "lili_viseme_mouth",
+      "qa": {
+        "width": 180,
+        "height": 120,
+        "opaque_px": 18537,
+        "bbox": [
+          5,
+          5,
+          174,
+          114
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 2836,
+      "sha256": "d060283319d607fe73d68db7d60f167511983391d88c4550a0d72c8113cc05f1"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_face_F_V.png",
+      "category": "lili_viseme_face",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33593,
+      "sha256": "79f6289a296156c289090138d81fb8198f81c4b08aae6ec29a14867440dd6166"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_mouth_F_V.png",
+      "category": "lili_viseme_mouth",
+      "qa": {
+        "width": 180,
+        "height": 120,
+        "opaque_px": 18537,
+        "bbox": [
+          5,
+          5,
+          174,
+          114
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 3410,
+      "sha256": "0b7d953a8d176d1ae1deb537cadb1928dbcbbd32dd75dabc3c32b41d54ee2b1a"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_face_L_N_T.png",
+      "category": "lili_viseme_face",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33635,
+      "sha256": "61bbd594c6ff9e97d2d8d78b9be51ffc3fcdbf7f48e75757ca7edeea033d1055"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_mouth_L_N_T.png",
+      "category": "lili_viseme_mouth",
+      "qa": {
+        "width": 180,
+        "height": 120,
+        "opaque_px": 18537,
+        "bbox": [
+          5,
+          5,
+          174,
+          114
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 3556,
+      "sha256": "ba2c2d8a01b590b70d1abdf758bcc5238716d548b7dbeb514a10422b5b32de6d"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_face_REST.png",
+      "category": "lili_viseme_face",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 33314,
+        "bbox": [
+          60,
+          35,
+          286,
+          295
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 33209,
+      "sha256": "d36cadec87c3940f46bd014748e4788f2a2234ac77a795293036eb5918fe1bf2"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\visemes\\lili_viseme_mouth_REST.png",
+      "category": "lili_viseme_mouth",
+      "qa": {
+        "width": 180,
+        "height": 120,
+        "opaque_px": 18537,
+        "bbox": [
+          5,
+          5,
+          174,
+          114
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 2359,
+      "sha256": "935ef6461aeef8037d1343ee5b8fe543476d10aaf2bb015705f55b1b49ae255b"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\coquelicot.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 440,
+        "height": 560,
+        "opaque_px": 38290,
+        "bbox": [
+          104,
+          64,
+          334,
+          520
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 35442,
+      "sha256": "0b7162ee7f597fc8a771d812923937c9e2f7cf57366ee9d5760c5f6b3f14da52"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\tulipe_1_rose.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 520,
+        "opaque_px": 18284,
+        "bbox": [
+          97,
+          79,
+          228,
+          490
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 20625,
+      "sha256": "90a4fe7fa6fc8c5b43edd93ed12777b6c5a7f82fcb5d2154806c2520d609302e"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\tulipe_2_or.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 520,
+        "opaque_px": 17184,
+        "bbox": [
+          106,
+          106,
+          254,
+          490
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 20956,
+      "sha256": "ed398557f13ad40738bdb5ec498f7935bc9dd009c6ff3978cd3e2a95ad0abc05"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\tulipe_3_corail.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 520,
+        "opaque_px": 16030,
+        "bbox": [
+          93,
+          151,
+          224,
+          490
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 19157,
+      "sha256": "8c5230137497f165c139165f1463cbf358a208a995354669327e874e86f45db1"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\marguerite_1.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 480,
+        "opaque_px": 22825,
+        "bbox": [
+          85,
+          69,
+          250,
+          450
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 32157,
+      "sha256": "5b1ba8c908923e2c61c2c0951a90a69f9fbf79a86b9fd0b64ed0be5ec17cbdc2"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\marguerite_2_blush.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 480,
+        "opaque_px": 22860,
+        "bbox": [
+          85,
+          69,
+          250,
+          450
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 32805,
+      "sha256": "edad5910c20d4674142dee4616345694551d47f216d29369d4e0ab4658c85a3c"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\roses_confiture.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 460,
+        "height": 520,
+        "opaque_px": 39695,
+        "bbox": [
+          104,
+          86,
+          392,
+          490
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 34235,
+      "sha256": "46ac61e57282a1e37d623c780f2c68b3cf6b62dad40437f78610f131fe81066b"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\vieux_tournesol.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 540,
+        "height": 680,
+        "opaque_px": 113375,
+        "bbox": [
+          67,
+          24,
+          472,
+          650
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 79760,
+      "sha256": "fa8d3ce59a00272c92d16425da04ff842d9c8d2ddec69f74ba98b59e8f034b83"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\fleur_rose_fatiguee_wilted.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 480,
+        "opaque_px": 10357,
+        "bbox": [
+          148,
+          220,
+          279,
+          449
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 18685,
+      "sha256": "0f6d184e1f0c33a03162cfbf5d50100d0e9adf7643da10b82a972fd88f2f752f"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\fleur_rose_fatiguee_mid.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 480,
+        "opaque_px": 12431,
+        "bbox": [
+          110,
+          125,
+          241,
+          450
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 18845,
+      "sha256": "e7eb101b62754e723c7d37039a6150c0ab2eeea2cd5f0886d554f551e7741f7a"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\fleur_rose_fatiguee_bloomed.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 480,
+        "opaque_px": 17222,
+        "bbox": [
+          108,
+          80,
+          234,
+          450
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 22293,
+      "sha256": "fcdb0d0da52f2d100ba41b1f211b4ef12269ba5592b6e4f46ab13b9df0fcb3be"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\marguerite_fanee_wilted.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 480,
+        "opaque_px": 20858,
+        "bbox": [
+          123,
+          203,
+          324,
+          449
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 29606,
+      "sha256": "13cbbc203c98b6cb30be4e850b54bd09c9bb903401b6821db8789d8f9fef8779"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\marguerite_fanee_recovered.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 480,
+        "opaque_px": 22825,
+        "bbox": [
+          85,
+          69,
+          250,
+          450
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 32157,
+      "sha256": "5b1ba8c908923e2c61c2c0951a90a69f9fbf79a86b9fd0b64ed0be5ec17cbdc2"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\abeille_amie.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 15747,
+        "bbox": [
+          94,
+          55,
+          241,
+          265
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 14873,
+      "sha256": "c5023089c36e6739837d90a65861a6c6c5cb603008ce34bb0d3caf3f03be6bc2"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\hive_bee_left.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 15739,
+        "bbox": [
+          96,
+          49,
+          220,
+          267
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 15420,
+      "sha256": "573200437c02dc279f07f9fdd2b58d4489dcf35147fc0becdc4965397abebce2"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\hive_bee_right.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 15747,
+        "bbox": [
+          96,
+          63,
+          259,
+          261
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 15195,
+      "sha256": "6718369a5c71b0f0620fd157533f37655a4be01b746c988786f73a1cf01bb8ce"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\papillon_orange.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 320,
+        "opaque_px": 27546,
+        "bbox": [
+          68,
+          75,
+          287,
+          244
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 22127,
+      "sha256": "136a1c2ec8f6e230516588a12ddb8b26c8b585582267796d65632952556e4770"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\papillon_violet_crying.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 320,
+        "opaque_px": 27546,
+        "bbox": [
+          68,
+          75,
+          287,
+          244
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 22356,
+      "sha256": "7fb0ee7d66fc29bb71563e36156482fc9cf6198a9f63b946f34c91603d8f89ab"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\papillon_violet_smiling.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 320,
+        "opaque_px": 27546,
+        "bbox": [
+          68,
+          75,
+          287,
+          244
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 22487,
+      "sha256": "eeb2eacefe2142e9c94d9c48e1edadc75484affe1c68755bb6a37e11737684ff"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\meadow_butterfly_blue.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 320,
+        "opaque_px": 27546,
+        "bbox": [
+          68,
+          75,
+          287,
+          244
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 22596,
+      "sha256": "8a0f9cf90393d706a0e62a3c767e6ae98afb28e4efc458e173a85bb29bd3fb65"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\meadow_butterfly_pink.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 320,
+        "opaque_px": 27546,
+        "bbox": [
+          68,
+          75,
+          287,
+          244
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 22555,
+      "sha256": "333914f585cebc64599d3e064bdab5ae22af44d39fd8ed54abde7243613edcad"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\meadow_butterfly_yellow.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 320,
+        "opaque_px": 27546,
+        "bbox": [
+          68,
+          75,
+          287,
+          244
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 22335,
+      "sha256": "c104b6e7cb6379bc328016dcfb7575cca2d3ce0dd08bf0012b73e1850ee4a8e2"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\lapin.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 380,
+        "height": 460,
+        "opaque_px": 31781,
+        "bbox": [
+          107,
+          92,
+          257,
+          409
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 24149,
+      "sha256": "d1e1fdb3f74d40cd94e6d35abc42d307062a825f50ddf484feda677c40710fa3"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\oiseau_bleu.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 340,
+        "height": 340,
+        "opaque_px": 14422,
+        "bbox": [
+          48,
+          122,
+          242,
+          274
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 11802,
+      "sha256": "30c06c4eb942bcac391c12ab945c5ac08fbb6f5218bdeaa93b2898a3ee8257ee"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\poussin.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 320,
+        "height": 320,
+        "opaque_px": 15667,
+        "bbox": [
+          87,
+          90,
+          232,
+          267
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 10562,
+      "sha256": "a80b8aeab78a45843d9c732843c40c67706c6f9d09e5f3d8bcc23ef1f4b9da0e"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\coccinelle.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 260,
+        "height": 260,
+        "opaque_px": 11212,
+        "bbox": [
+          60,
+          57,
+          199,
+          203
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 10973,
+      "sha256": "a6f4db0e0a84c55794eeff2d6c31245a5dc3a912b987cd0d5b8e59352aa05195"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\ecureuil.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 380,
+        "height": 440,
+        "opaque_px": 31056,
+        "bbox": [
+          56,
+          132,
+          270,
+          349
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 20595,
+      "sha256": "9b7024d57d29c7bf8ec5b7f27dafcf47372b01810bf808586838077a33df4b49"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\assets\\winter_snowman.png",
+      "category": "secondary_cel",
+      "qa": {
+        "width": 380,
+        "height": 520,
+        "opaque_px": 44103,
+        "bbox": [
+          58,
+          125,
+          321,
+          456
+        ],
+        "edge_clipped": false,
+        "semi_bright_halo_pct": 0.0
+      },
+      "size": 23372,
+      "sha256": "7e7607158cd25c7cac2a9f814cd772f3d318ef6581f843598c7b8500971a7ff5"
+    }
+  ],
+  "sheets": [
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\MODEL_SHEET_LILI_VUES_V13.png",
+      "width": 2480,
+      "height": 1754,
+      "size": 964885,
+      "sha256": "68c021cf66e78724259056c028e04d022f33fa5d4fdf9e07e8d57b5b44c41b30"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\MODEL_SHEET_LILI_POSES_V13.png",
+      "width": 2560,
+      "height": 1950,
+      "size": 1221796,
+      "sha256": "e649458572f834c564edc2a363da5be5fe2ff216036ed3b45e0ce5eb05b4fa2c"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\lili\\MODEL_SHEET_LILI_EXPRESSIONS_VISEMES_V13.png",
+      "width": 2560,
+      "height": 1860,
+      "size": 1040057,
+      "sha256": "f5305dafdba0232991c139e0945c8b07c14adda43ce36890ab98ecefa6381d7a"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\SECONDARY_SHEET_FLEURS_V13.png",
+      "width": 2560,
+      "height": 1860,
+      "size": 954829,
+      "sha256": "02ccc4f83a73499bee57f1ed6de10470f3f466a79e6940b3336c1ad3a0376259"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\SECONDARY_SHEET_AMIS_FAUNE_V13.png",
+      "width": 2560,
+      "height": 1860,
+      "size": 899515,
+      "sha256": "f993040927bce632d7a7aefb5a22e83fc2d3e1c30fd72838c2603d9f2708c939"
+    },
+    {
+      "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\secondary\\PROPORTIONS_CAST_V13.png",
+      "width": 3360,
+      "height": 1520,
+      "size": 3003287,
+      "sha256": "52b1fc94a7d41f1b1312219d5d37bbe742731000b9b9107b39a5c3c05657d733"
+    }
+  ],
+  "qa_summary": {
+    "total_transparent_assets": 71,
+    "total_compiled_sheets": 6,
+    "edge_clipped_count": 0,
+    "empty_assets_count": 0,
+    "edge_clipped_paths": [],
+    "empty_paths": [],
+    "zero_human_hair_verified": true,
+    "zero_human_ears_verified": true,
+    "visual_inspection_pending": false,
+    "visual_inspection_passed": true,
+    "max_semi_bright_halo_pct": 0.0,
+    "min_opaque_px": 10357,
+    "d4_winter_bonnet_cuff_fixed": true
+  },
+  "validated_at_utc": "2027-01-01T10:28:32Z",
+  "qa_report": {
+    "path": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v13\\sheets\\SHEET_QA_REPORT.md",
+    "size": 5887,
+    "sha256": "243687bc597ef2d65ed0eb9aed41c5147f3162fe5beb013410eb30bcdf3fae2b"
+  }
+}
