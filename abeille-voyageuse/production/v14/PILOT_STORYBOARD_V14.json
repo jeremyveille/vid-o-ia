@@ -1,0 +1,77 @@
+{
+  "schema_version": "14.0-pilot",
+  "project": "L'Abeille Voyageuse V14 — Pilote Artistique 3 Scènes",
+  "resolution": [1920, 1080],
+  "fps": 30,
+  "shots": [
+    {
+      "shot_id": "P01_dawn_wake",
+      "scene": "S02_Le_Reveil",
+      "mode": "fl2va",
+      "h3_frames": 73,
+      "canon_ref": "lili_fly.png",
+      "title": "Le réveil et l'étirement dans la lumière de l'aube",
+      "camera": "Plan moyen doux intérieur bois chaud, léger mouvement respiratoire",
+      "audio_dialogue": "v13_s02_narratrice_01.wav",
+      "start_prompt": "Hand-painted 2D traditional Japanese theatrical animated film frame, matte gouache and watercolor background, soft warm sepia-brown hand-inked outlines with subtle varying line weight, flat two-tone painted cel shading, gentle natural dawn light, subtle cold-pressed paper grain, filmic muted warm-and-sage color palette. Cozy rustic carved wooden beehive bedroom interior with a round wooden window opening onto misty lavender hills and pale golden sunrise rays pouring across a small timber table holding a glass honey jar. On a soft folded sage-green leaf blanket beside the wooden windowsill sits Lili, the exact cute tiny round cartoon honeybee from the reference image (NO human child, NO human hair, NO human ears: round yellow-and-black striped bee body, fluffy cream fur collar, two curved black antennae, straw sun hat with pink five-petal flower resting beside her, translucent pale blue-white veined wings folded gently on her back, tiny brown leather backpack resting on the floor nearby). Lili is waking up curled softly with eyes gently closed in a sleepy peaceful smile, bathed in soft warm rim light with painted contact shadow on the leaf blanket. Same hand-painted brush texture unifying character and background. NO 3D, NO CGI, NO plastic gloss, NO vector clip-art, NO text, NO subtitles.",
+      "end_edit_prompt": "Keep the exact same cozy carved wooden beehive bedroom interior, round window, misty sunrise hills, wooden table, honey jar, sage-green leaf blanket, straw hat with pink flower on the blanket beside her, backpack on the floor, camera angle, soft golden dawn light, matte gouache watercolor style and sepia-brown hand-inked line art 100% identical to the input image. Only change Lili the tiny round yellow-and-black striped honeybee's pose and expression: Lili has woken up, sitting up happily on the leaf blanket with her big warm dark brown eyes wide open gazing lovingly toward the sunlit window, both tiny paws stretched high overhead in a joyful morning stretch, a sweet cheerful smile on her face, translucent wings perking open gently, curved antennae raised alertly. Preserve painted shadows and exact lighting consistency."
+    },
+    {
+      "shot_id": "P02_dawn_departure",
+      "scene": "S02_Le_Reveil",
+      "mode": "i2v",
+      "h3_frames": 73,
+      "canon_ref": "lili_fly.png",
+      "title": "L'élan du départ devant la fenêtre ouverte sur la prairie",
+      "camera": "Contre-jour doux à l'embrasure de la fenêtre, léger recul vers l'horizon",
+      "audio_dialogue": "v13_s02_lili_01.wav",
+      "start_prompt": "Hand-painted 2D traditional Japanese theatrical animated film frame, matte gouache and watercolor background, soft warm sepia-brown hand-inked outlines, flat two-tone cel shading, subtle paper grain, natural soft golden morning light. Medium-wide shot looking past the arched carved-wood window frame of a cozy beehive home toward vast rolling dew-kissed green hills, wild lavender bushes, winding stream, and soft drifting morning clouds. Standing on the sunlit wooden windowsill ready for departure is Lili, the exact cute tiny round cartoon honeybee from the reference image (NO human hair, NO human ears: round yellow-and-black striped bee body, fluffy cream fur collar, warm dark brown eyes, cheerful determined smile, two curved black antennae, straw sun hat with pink five-petal flower securely on her head, translucent veined wings spread halfway ready for takeoff, tiny brown leather backpack strapped on her back). Lili leans slightly forward in gentle takeoff anticipation, bathed in golden morning rim light with soft painted shadow on the windowsill wood. NO 3D, NO CGI, NO plastic gloss, NO vector art, NO text."
+    },
+    {
+      "shot_id": "P03_poppy_flight",
+      "scene": "S05_Coquelicots",
+      "mode": "i2v",
+      "h3_frames": 73,
+      "canon_ref": "lili_fly.png",
+      "title": "Vol rasant à hauteur d'abeille entre les coquelicots géants",
+      "camera": "Travelling avant immersif macroscopique dans la forêt de tiges et pétales",
+      "audio_dialogue": "v13_s05_lili_01.wav",
+      "start_prompt": "Hand-painted 2D traditional Japanese theatrical animated film frame, matte gouache and watercolor background, soft sepia-brown hand-inked outlines, flat two-tone cel shading, natural warm morning sunlight, delicate paper texture. Dramatic low bee-eye-level macroscopic perspective inside a towering wild poppy field — giant curved emerald-green fuzzy stems dotted with glistening morning dew drops rise high above on both sides, huge translucent scarlet-red poppy petals glow softly against the golden backlit morning sky, distant soft sage hills washed in atmospheric haze in the background. Flying gracefully toward the camera between the massive poppy stems is Lili, the exact cute tiny round cartoon honeybee from the reference image (NO human hair, NO human ears: round yellow-and-black striped body, fluffy cream collar, big warm dark eyes shining with wonder, open joyful smile, two curved black antennae trailing slightly with air speed, straw sun hat with pink flower, translucent wings fluttering rapidly, tiny brown leather backpack). Lili banks slightly into a smooth curved flight arc with real sense of weight and wind. Unified hand-painted gouache texture across foreground, flowers, and Lili. NO 3D, NO CGI, NO glossy plastic, NO text."
+    },
+    {
+      "shot_id": "P04_poppy_landing",
+      "scene": "S06_Coquelicots",
+      "mode": "fl2va",
+      "h3_frames": 73,
+      "canon_ref": "lili_pollen.png",
+      "title": "Freinage, atterrissage physique et flexion du pétale de coquelicot",
+      "camera": "Gros plan intime sur le bord du pétale et gouttes de rosée",
+      "audio_dialogue": "v13_s06_lili_01.wav",
+      "start_prompt": "Hand-painted 2D traditional Japanese theatrical animated film frame, matte gouache and watercolor background, soft sepia-brown hand-inked outlines, flat two-tone cel shading, warm sunlit morning atmosphere, delicate paper grain. Intimate close-up at bee-eye height focusing on one large velvety scarlet-red poppy flower with dark purple-black stamen center and glistening round dew drops clinging to the curved crimson petal edge, sunlit green meadow softly out of focus behind. Hovering just a short distance above the upper edge of the crimson petal, tilting backward slightly to brake in mid-air with legs reaching gently down to land, is Lili, the exact cute tiny round cartoon honeybee from the reference image (NO human hair, NO human ears: round yellow-and-black striped body, fluffy cream fur collar, warm dark brown eyes looking downward carefully at the petal, gentle focused smile, two curved black antennae, straw sun hat with pink five-petal flower, translucent veined wings beating fast in braking hover, tiny brown leather backpack, holding her small woven wicker pollen basket). Unified painted light reflecting faintly crimson-warm onto her yellow belly. NO 3D, NO CGI, NO glossy plastic, NO text.",
+      "end_edit_prompt": "Keep the exact same close-up camera framing, large scarlet-red poppy flower, dark center, sunlit blurred green meadow background, morning light, matte gouache watercolor painting and sepia-brown hand-inked line art identical to the input image. Change only Lili and the poppy petal physically: Lili has now landed gently right on the crimson petal edge, feet resting solidly on the petal with a soft dark crimson contact shadow beneath her, her translucent wings relaxed and folded slightly down, holding her woven wicker pollen basket with both tiny paws, smiling warmly with serene happy eyes; and the curved scarlet poppy petal bends noticeably downward under her tiny weight while two small dew drops slide slightly toward the tip. Exact unified painted integration."
+    },
+    {
+      "shot_id": "P05_tired_empathy",
+      "scene": "S13_Fleur_Fatiguee",
+      "mode": "i2v",
+      "h3_frames": 73,
+      "canon_ref": "lili_pollen.png",
+      "title": "Découverte silencieuse de la fleur fatiguée au bord du ruisseau",
+      "camera": "Plan moyen poétique à hauteur de berge, calme et respiration",
+      "audio_dialogue": "v13_s13_fleur_01.wav",
+      "start_prompt": "Hand-painted 2D traditional Japanese theatrical animated film frame, matte gouache and watercolor background, soft sepia-brown hand-inked outlines, flat two-tone cel shading, muted gentle afternoon light, fine paper grain. Quiet poetic creek-bank meadow with soft mossy stones, a clear shallow rippling brook reflecting soft blue sky, tall wild grasses, and distant misty willow trees. On the right stands a single drooping tired wildflower with a curved wilting green stem bending heavily toward the grass, pale dusty-pink slightly curled exhausted petals, and sleepy downcast gentle drawn eyes on its soft muted yellow center. Hovering gently on the left looking down at the tired flower with genuine worry and tender empathy is Lili, the exact cute tiny round cartoon honeybee from the reference image (NO human hair, NO human ears: round yellow-and-black striped body, fluffy cream fur collar, worried tilted eyebrows over warm dark brown eyes, soft concerned closed mouth, curved black antennae drooping slightly with emotion, straw sun hat with pink five-petal flower, calm translucent wings, tiny brown leather backpack, holding her woven wicker basket filled with warm golden pollen). Unified painterly lighting and muted atmospheric mood. NO 3D, NO CGI, NO glossy plastic, NO text."
+    },
+    {
+      "shot_id": "P06_organic_healing",
+      "scene": "S13_Fleur_Fatiguee",
+      "mode": "fl2va",
+      "h3_frames": 73,
+      "canon_ref": "lili_pollen.png",
+      "title": "Don de pollen et redressement organique visible de la fleur",
+      "camera": "Plan rapproché stable permettant de lire toute la métamorphose physique",
+      "audio_dialogue": "v13_s13_fleur_02.wav",
+      "start_prompt": "Hand-painted 2D traditional Japanese theatrical animated film frame, matte gouache and watercolor background, soft sepia-brown hand-inked outlines, flat two-tone cel shading, gentle natural warm afternoon light, subtle paper grain. Medium close-up on the mossy green creek bank with sparkling shallow water softly blurred behind. On the right, the tired pink wildflower bows low on a curved bent green stem with drooping folded leaves and pale curled petals, eyes closed weakly. On the left, hovering close and leaning forward tenderly, is Lili, the exact cute tiny round cartoon honeybee from the reference image (NO human hair, NO human ears: round yellow-and-black striped body, fluffy cream collar, gentle caring smile, curved black antennae, straw sun hat with pink five-petal flower, translucent veined wings, tiny brown leather backpack), holding her woven wicker basket in one paw and carefully sprinkling a delicate pinch of real matte golden pollen specks downward onto the drooping flower center with her other paw. Natural subtle daylight, zero bright glowing flash. NO 3D, NO CGI, NO neon glow, NO glossy plastic, NO text.",
+      "end_edit_prompt": "Keep the exact same camera angle, mossy green creek bank, softly blurred shallow brook, wild grasses, natural warm afternoon sunlight, matte gouache watercolor style and sepia-brown hand-inked line art 100% identical to the input image. Transform only the flower and Lili's expression organically: the pink wildflower on the right has physically straightened tall and strong on an upright vigorous green stem, its leaves unfurled outward crisply, and its bright rosy-pink petals opened wide and full around its warm sunny-yellow center with joyful smiling eyes looking gratefully toward Lili (NO neon glow flash, natural organic painted vitality); on the left, Lili hovers happily holding her wicker basket, beaming with relieved joyful eyes and a warm smile as the last couple of tiny pollen specks settle gently."
+    }
+  ]
+}
