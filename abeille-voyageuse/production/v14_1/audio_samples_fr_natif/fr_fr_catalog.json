@@ -1,0 +1,40 @@
+[
+  {
+    "Name": "Microsoft Server Speech Text to Speech Voice (fr-FR, YvetteNeural)",
+    "ShortName": "fr-FR-YvetteNeural",
+    "Gender": "Female",
+    "Locale": "fr-FR",
+    "LocaleName": "French (France)",
+    "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+    "FriendlyName": "Microsoft Yvette Online (Natural) - French (France)",
+    "Status": "GA",
+    "VoiceTag": {
+      "ContentCategories": [
+        "General"
+      ],
+      "VoicePersonalities": [
+        "Friendly",
+        "Positive"
+      ]
+    }
+  },
+  {
+    "Name": "Microsoft Server Speech Text to Speech Voice (fr-FR, YvesNeural)",
+    "ShortName": "fr-FR-YvesNeural",
+    "Gender": "Male",
+    "Locale": "fr-FR",
+    "LocaleName": "French (France)",
+    "SuggestedCodec": "audio-24khz-48kbitrate-mono-mp3",
+    "FriendlyName": "Microsoft Yves Online (Natural) - French (France)",
+    "Status": "GA",
+    "VoiceTag": {
+      "ContentCategories": [
+        "General"
+      ],
+      "VoicePersonalities": [
+        "Friendly",
+        "Positive"
+      ]
+    }
+  }
+]

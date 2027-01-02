@@ -1,0 +1,222 @@
+[
+  {
+    "id": "narratrice_1_denise",
+    "role": "Narratrice",
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-6%",
+    "pitch": "-1Hz",
+    "duration_s": 9.936,
+    "text": "Au lever du soleil, Lili ouvrit grand les yeux. Dans le silence doré de la prairie, chaque fleur semblait lui murmurer un secret venu d'ailleurs.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\narratrice_1_denise.wav"
+  },
+  {
+    "id": "narratrice_2_vivienne",
+    "role": "Narratrice",
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "rate": "-5%",
+    "pitch": "+0Hz",
+    "duration_s": 9.84,
+    "text": "Au lever du soleil, Lili ouvrit grand les yeux. Dans le silence doré de la prairie, chaque fleur semblait lui murmurer un secret venu d'ailleurs.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\narratrice_2_vivienne.wav"
+  },
+  {
+    "id": "narratrice_3_yvette",
+    "role": "Narratrice",
+    "voice": "fr-FR-YvetteNeural",
+    "rate": "-6%",
+    "pitch": "+0Hz",
+    "duration_s": 9.936,
+    "text": "Au lever du soleil, Lili ouvrit grand les yeux. Dans le silence doré de la prairie, chaque fleur semblait lui murmurer un secret venu d'ailleurs.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\narratrice_3_yvette.wav"
+  },
+  {
+    "id": "lili_1_eloise",
+    "role": "Lili",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-3%",
+    "pitch": "+0Hz",
+    "duration_s": 8.664,
+    "text": "Oh, regarde comme le soleil brille ce matin ! Ne t'inquiète pas, petite fleur, je vais partager mon pollen doré avec toi.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\lili_1_eloise.wav"
+  },
+  {
+    "id": "lili_2_eloise_douce",
+    "role": "Lili",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-7%",
+    "pitch": "-2Hz",
+    "duration_s": 9.048,
+    "text": "Oh, regarde comme le soleil brille ce matin ! Ne t'inquiète pas, petite fleur, je vais partager mon pollen doré avec toi.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\lili_2_eloise_douce.wav"
+  },
+  {
+    "id": "vieux_tournesol_henri",
+    "role": "Vieux Tournesol",
+    "voice": "fr-FR-HenriNeural",
+    "rate": "-10%",
+    "pitch": "-6Hz",
+    "duration_s": 7.44,
+    "text": "Bienvenue, petite voyageuse. Le soleil réveille chaque fleur avec patience et douceur.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\vieux_tournesol_henri.wav"
+  },
+  {
+    "id": "fleur_fatiguee_faible",
+    "role": "Fleur fatiguée (faible)",
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "rate": "-14%",
+    "pitch": "-3Hz",
+    "duration_s": 5.856,
+    "text": "Je suis si fatiguée… mes pétales n'ont plus la force de s'ouvrir vers la lumière.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\fleur_fatiguee_faible.wav"
+  },
+  {
+    "id": "fleur_fatiguee_guerie",
+    "role": "Fleur fatiguée (guérie)",
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "rate": "-2%",
+    "pitch": "+2Hz",
+    "duration_s": 7.128,
+    "text": "Oh… merci infiniment, Lili ! Je sens la vie revenir doucement jusqu'au bout de mes pétales.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\fleur_fatiguee_guerie.wav"
+  },
+  {
+    "id": "coquelicot",
+    "role": "Coquelicot",
+    "voice": "fr-FR-YvetteNeural",
+    "rate": "-1%",
+    "pitch": "+3Hz",
+    "duration_s": 5.976,
+    "text": "Bonjour Lili ! Viens te reposer un instant sur nos pétales tout chauds de soleil !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\coquelicot.wav"
+  },
+  {
+    "id": "rose",
+    "role": "Rose",
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-8%",
+    "pitch": "+2Hz",
+    "duration_s": 6.12,
+    "text": "Respire doucement notre parfum sucré… il garde le souvenir des matinées d'été.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\rose.wav"
+  },
+  {
+    "id": "marguerite",
+    "role": "Marguerite",
+    "voice": "fr-FR-YvetteNeural",
+    "rate": "-2%",
+    "pitch": "-2Hz",
+    "duration_s": 5.28,
+    "text": "Merci d'être passée par ici, Lili, toute la prairie rayonne grâce à toi !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\marguerite.wav"
+  },
+  {
+    "id": "lapin",
+    "role": "Lapin",
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "rate": "+2%",
+    "pitch": "+2Hz",
+    "duration_s": 5.904,
+    "text": "Salut Lili ! On a préparé un super pique-nique à l'ombre du grand chêne, tu viens ?",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\lapin.wav"
+  },
+  {
+    "id": "oiseau",
+    "role": "Oiseau",
+    "voice": "fr-FR-YvesNeural",
+    "rate": "+2%",
+    "pitch": "+6Hz",
+    "duration_s": 4.416,
+    "text": "Suis-moi au-dessus des arbres, le vent est parfait pour voler aujourd'hui !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\oiseau.wav"
+  },
+  {
+    "id": "poussin",
+    "role": "Poussin",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "+2%",
+    "pitch": "+9Hz",
+    "duration_s": 5.712,
+    "text": "Regarde ! J'ai gardé une petite goutte de rosée toute brillante rien que pour toi !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\poussin.wav"
+  },
+  {
+    "id": "coccinelle",
+    "role": "Coccinelle",
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "rate": "+3%",
+    "pitch": "+6Hz",
+    "duration_s": 5.136,
+    "text": "Chut… suis le sentier derrière les feuilles, j'ai trouvé une surprise incroyable !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\coccinelle.wav"
+  },
+  {
+    "id": "papillon",
+    "role": "Papillon",
+    "voice": "fr-FR-RemyMultilingualNeural",
+    "rate": "-9%",
+    "pitch": "-2Hz",
+    "duration_s": 4.608,
+    "text": "Chaque fleur que tu écoutes garde un rêve secret au creux de ses pétales.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\papillon.wav"
+  },
+  {
+    "id": "pilot_s02_lili",
+    "role": "Lili",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-4%",
+    "pitch": "+0Hz",
+    "duration_s": 2.904,
+    "text": "Aujourd'hui, je pars à l'aventure !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\pilot_s02_lili.wav"
+  },
+  {
+    "id": "pilot_s05_lili",
+    "role": "Lili",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-3%",
+    "pitch": "+1Hz",
+    "duration_s": 4.32,
+    "text": "Oh ! Vous êtes encore plus beaux que dans mes rêves !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\pilot_s05_lili.wav"
+  },
+  {
+    "id": "pilot_s13_narratrice",
+    "role": "Narratrice",
+    "voice": "fr-FR-DeniseNeural",
+    "rate": "-6%",
+    "pitch": "-1Hz",
+    "duration_s": 5.208,
+    "text": "Près du ruisseau, une petite fleur semblait avoir perdu toutes ses forces.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\pilot_s13_narratrice.wav"
+  },
+  {
+    "id": "pilot_s13_lili",
+    "role": "Lili",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-7%",
+    "pitch": "-2Hz",
+    "duration_s": 4.2,
+    "text": "Oh, petite fleur… ne sois pas triste, je vais t'aider.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\pilot_s13_lili.wav"
+  },
+  {
+    "id": "pilot_s13_fleur_faible",
+    "role": "Fleur fatiguée (faible)",
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "rate": "-14%",
+    "pitch": "-3Hz",
+    "duration_s": 3.864,
+    "text": "Je suis si fatiguée… je n'ai plus de pollen.",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\pilot_s13_fleur_faible.wav"
+  },
+  {
+    "id": "pilot_s13_fleur_merci",
+    "role": "Fleur fatiguée (guérie)",
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "rate": "-2%",
+    "pitch": "+2Hz",
+    "duration_s": 3.96,
+    "text": "Merci Lili ! Tu es si gentille !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\audio_samples_fr_natif\\pilot_s13_fleur_merci.wav"
+  }
+]
