@@ -1,0 +1,65 @@
+[
+  {
+    "id": "p02_lili_go",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-4%",
+    "pitch": "+1Hz",
+    "duration_s": 1.338,
+    "text": "Allez… c'est parti !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_2\\audio_fr\\p02_lili_go.wav"
+  },
+  {
+    "id": "p03_lili_oh",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-10%",
+    "pitch": "+2Hz",
+    "duration_s": 1.25,
+    "text": "Oh… comme c'est beau…",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_2\\audio_fr\\p03_lili_oh.wav"
+  },
+  {
+    "id": "tf03_lili_worry",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-9%",
+    "pitch": "-2Hz",
+    "duration_s": 2.375,
+    "text": "Oh… Mais qu'est-ce qui t'arrive ?",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_2\\audio_fr\\tf03_lili_worry.wav"
+  },
+  {
+    "id": "tf04_fleur_tired",
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "rate": "-16%",
+    "pitch": "-3Hz",
+    "duration_s": 1.482,
+    "text": "Je suis tellement fatiguée…",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_2\\audio_fr\\tf04_fleur_tired.wav"
+  },
+  {
+    "id": "tf06_lili_idea",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-4%",
+    "pitch": "+0Hz",
+    "duration_s": 3.141,
+    "text": "Attends… J'ai peut-être quelque chose pour toi !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_2\\audio_fr\\tf06_lili_idea.wav"
+  },
+  {
+    "id": "tf09_fleur_merci",
+    "voice": "fr-FR-VivienneMultilingualNeural",
+    "rate": "-8%",
+    "pitch": "+2Hz",
+    "duration_s": 1.406,
+    "text": "Merci, Lili…",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_2\\audio_fr\\tf09_fleur_merci.wav"
+  },
+  {
+    "id": "tf10_lili_care",
+    "voice": "fr-FR-EloiseNeural",
+    "rate": "-6%",
+    "pitch": "-1Hz",
+    "duration_s": 1.186,
+    "text": "Prends bien soin de toi !",
+    "wav": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_2\\audio_fr\\tf10_lili_care.wav"
+  }
+]
