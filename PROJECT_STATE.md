@@ -460,3 +460,29 @@
   5. `L_Abeille_Voyageuse_Film_Animation_2D_Cinema_V12_1080p30_Partage.mp4` (`CRF 21`, **`278,93 Mo`**, mêmes specs/chapitres/loudness).
 - **Rapports & comparatifs (`production/v12/`) :** `Rapport_QA_V12.md`, `Comparatif_V11_V12.md`, `qa/qa_v12_report.json`, `Comparatif_5m50_V11_vs_V12_NoGhost.mp4`, `Comparatif_Vieux_Tournesol_V11_vs_V12_1080p30.mp4`, `v12_full_part1.jpg`, `v12_full_part2.jpg`.
 - **Prochaines étapes :** validation humaine par visionnage/écoute intégrale du film V12 ; aucune opération Git destructive ni push effectués.
+
+---
+
+## 24. V13 (rejetée artistiquement), Pilote V14 & Perfectionnement V14.1 (`production/v14/`, `production/v14_1/`) — **PILOTES & CASTING PRÊTS POUR VALIDATION HUMAINE (02/01/2027)**
+
+> **Diagnostic V13 (honnête) :** Malgré `30/30 QA PASS` techniques, la V13 (`production/v13/`, poussée jusqu'au commit `21efc42`) utilisait un moteur SVG vectoriel procédural collé sur des décors gouache — rupture picturale nette (`S07`, `S08`, `S09`, `S12`, `S20`).
+> **Rupture qualitative V14 / V14.1 :** **Zéro SVG procédural** — 100 % keyframes peintes unifiées (`Qwen-Image 2.1 Turbo`, CLIP GPU `~3,5 min/image`) + animation réelle `MiniMax H3 FL2VA` (`672×384`, `56f @ 24 fps`, `20 steps`, `~12,7 min/clip` sur RX 6700 XT ; `73f` saturait la RAM à `645 s/it`).
+> **Règle d'or verrouillée :** **inspection visuelle et correction obligatoire des keyframes AVANT toute génération vidéo.**
+
+- **Pilote V14 original (préservé intact, commits `0d0475c..97572bf` poussés sur `origin/main`) :** `production/v14/masters/L_Abeille_Voyageuse_Pilote_V14_1080p30.mp4` (`24,55 Mo`, `16,63 s`, `1920×1080@30/1 CFR`, `-16,1 LUFS`, TP `-2,5 dBFS`).
+- **Pilote V14.1 corrigé (`production/v14_1/`) — 2 micro-artefacts résolus :**
+  - `P01_dawn_wake_v141` (`13,4 min`) : fleur rose unique verrouillée à **gauche** du chapeau (zéro dédoublement vs V14 `f=22..31`). Preuve : `comparisons/P01_before_after_v14_vs_v141.{mp4,jpg}`.
+  - `P04_poppy_landing_v141` (`12,3 min`) : sac à dos marron visible derrière les épaules, séparé du panier (zéro morphing vs V14 `f=16..27`) + goutte de rosée qui rebondit. Preuve : `comparisons/P04_before_after_v14_vs_v141.{mp4,jpg}`.
+  - Master : `masters/L_Abeille_Voyageuse_Pilote_V14_1_1080p30.mp4` (`25,63 Mo`, `20,77 s`, `30/1 CFR`, AAC `48 kHz` `fra`, `-17,1 LUFS`, TP `-1,6 dBFS`).
+- **Pilote émotionnel *La Fleur Fatiguée* (`32,12 s`, 10 temps dramatiques, guérison organique en 3 étapes sans flash) :**
+  - `masters/Pilote_Emotionnel_Fleur_Fatiguee_V14_1_1080p30.mp4` (`36,73 Mo`, `32,12 s`, `30/1 CFR`, AAC `48 kHz` `fra`, `-17,6 LUFS`, TP `-4,7 dBFS`).
+  - Planches : `qa/v141_pilot_contact_sheet.jpg`, `qa/v141_fleur_fatiguee_contact_sheet.jpg`.
+- **Bible vocale française métropolitaine / accent parisien (`BIBLE_VOCALE_PARISIENNE_V14_1.md`) & pivot vers voix natives `fr-FR` :**
+  - Constat honnête utilisateur : `Qwen3-TTS 1.7B VoiceDesign` conserve un léger accent anglophone (corpus EN/ZH dominant).
+  - **Solution définitive testée et vérifiée à l'oreille (`audio_samples_fr_natif/`, `22` WAV `48 kHz` en `59 s`)** : **7 voix neuronales natives `fr-FR` gratuites (`edge-tts`)**, **zéro accent anglophone**, **100 % identité verrouillée identique à vie** par personnage :
+    - `fr-FR-DeniseNeural` (**Narratrice** & Rose) · `fr-FR-EloiseNeural` (**Lili** & Poussin) · `fr-FR-HenriNeural` (**Vieux Tournesol**) · `fr-FR-VivienneMultilingualNeural` (**Fleur fatiguée faible/guérie** & Coccinelle) · `fr-FR-YvetteNeural` (Coquelicot & Marguerite) · `fr-FR-RemyMultilingualNeural` (Lapin & Papillon) · `fr-FR-YvesNeural` (Oiseau).
+  - **Pilotes ré-assemblés en 2-passes `-16,0 LUFS` (prêts à écouter) :**
+    - `masters/L_Abeille_Voyageuse_Pilote_V14_1_FR_Natif_1080p30.mp4` (`27,54 Mo`, `23,18 s`).
+    - `masters/Pilote_Emotionnel_Fleur_Fatiguee_V14_1_FR_Natif_1080p30.mp4` (`37,41 Mo`, `30,49 s`).
+- **Planning complet 23 scènes (`STORYBOARD_COMPLET_V14_1.md` & `PLANNING_PRODUCTION_V14_1.json`) :** `125` clips H3 `56f`, `125` keyframes, **`~33,8 h` GPU** estimées en 4 lots reprenables. Rapport complet : `production/v14_1/RAPPORT_QA_V14_1.md`.
+- **En attente :** validation humaine des deux pilotes V14.1, du choix des voix secondaires et du téléchargement de `Qwen3-TTS-12Hz-1.7B-Base` avant lancement du film complet.
