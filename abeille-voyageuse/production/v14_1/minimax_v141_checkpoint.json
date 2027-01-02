@@ -1,0 +1,74 @@
+{
+  "shots": {
+    "P01_dawn_wake_v141": {
+      "done": true,
+      "mode": "fl2va",
+      "seed": 14911,
+      "length": 56,
+      "steps": 20,
+      "bytes": 333153,
+      "elapsed_s": 806.3,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\qa\\P01_dawn_wake_v141_strip.jpg"
+    },
+    "P04_poppy_landing_v141": {
+      "done": true,
+      "mode": "fl2va",
+      "seed": 14927,
+      "length": 56,
+      "steps": 20,
+      "bytes": 368823,
+      "elapsed_s": 736.0,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\qa\\P04_poppy_landing_v141_strip.jpg"
+    },
+    "TF03_lili_worry_cu": {
+      "done": true,
+      "mode": "i2v",
+      "seed": 14941,
+      "length": 56,
+      "steps": 20,
+      "bytes": 450875,
+      "elapsed_s": 736.3,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\qa\\TF03_lili_worry_cu_strip.jpg"
+    },
+    "TF04_flower_weak_cu": {
+      "done": true,
+      "mode": "i2v",
+      "seed": 14957,
+      "length": 56,
+      "steps": 20,
+      "bytes": 457827,
+      "elapsed_s": 756.0,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\qa\\TF04_flower_weak_cu_strip.jpg"
+    },
+    "TF06_pollen_mid": {
+      "done": true,
+      "mode": "fl2va",
+      "seed": 14973,
+      "length": 56,
+      "steps": 20,
+      "bytes": 370438,
+      "elapsed_s": 806.4,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\qa\\TF06_pollen_mid_strip.jpg"
+    },
+    "TF09_flower_thanks_cu": {
+      "done": true,
+      "mode": "i2v",
+      "seed": 14989,
+      "length": 56,
+      "steps": 20,
+      "bytes": 339304,
+      "elapsed_s": 751.2,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\qa\\TF09_flower_thanks_cu_strip.jpg"
+    },
+    "TF10_lili_tender_smile": {
+      "done": true,
+      "mode": "i2v",
+      "seed": 15007,
+      "length": 56,
+      "steps": 20,
+      "bytes": 564973,
+      "elapsed_s": 751.2,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14_1\\qa\\TF10_lili_tender_smile_strip.jpg"
+    }
+  }
+}

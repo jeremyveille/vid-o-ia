@@ -1,0 +1,170 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "TF03_lili_worry_cu_start.png"
+    }
+  },
+  "2": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "3": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "type": "minimax",
+      "device": "default"
+    }
+  },
+  "4": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+    }
+  },
+  "5": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    }
+  },
+  "6": {
+    "class_type": "MiniMaxH3ImageToVideo",
+    "inputs": {
+      "clip": [
+        "3",
+        0
+      ],
+      "vae": [
+        "4",
+        0
+      ],
+      "first_frame": [
+        "1",
+        0
+      ],
+      "prompt": "Hand-painted 2D traditional Japanese theatrical cel animation film, matte gouache and watercolor background, soft warm sepia-brown hand-inked contours, flat two-tone cel shading, subtle paper grain, natural daylight, organic fluid character acting with real weight, anticipation, inertia, and follow-through. Keep character identity and painting style 100% consistent. NO 3D, NO CGI, NO plastic gloss, NO neon glow flash, NO double hat flowers, NO disappearing backpack, NO text, NO subtitles, NO human hair, NO human ears. Emotional intimate close-up of Lili hovering softly beside a quiet sunlit creek bank, blurred willow foliage and rippling water behind. Holding her woven wicker pollen basket close to her chest, her single pink hat flower firmly on the left, Lili gazes down to the right with genuine worry and tender empathy: she blinks slowly, breathes softly, tilts her head with concern as her curved antennae droop slightly, tiny mouth gently parted in quiet compassion. Audio: hushed rippling brook, calm soft wing hover, faint willow breeze.",
+      "width": 672,
+      "height": 384,
+      "length": 56
+    }
+  },
+  "7": {
+    "class_type": "BasicGuider",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "conditioning": [
+        "6",
+        0
+      ]
+    }
+  },
+  "8": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "res_multistep"
+    }
+  },
+  "9": {
+    "class_type": "BasicScheduler",
+    "inputs": {
+      "model": [
+        "2",
+        0
+      ],
+      "scheduler": "simple",
+      "steps": 20,
+      "denoise": 1.0
+    }
+  },
+  "10": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 14941
+    }
+  },
+  "11": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "10",
+        0
+      ],
+      "guider": [
+        "7",
+        0
+      ],
+      "sampler": [
+        "8",
+        0
+      ],
+      "sigmas": [
+        "9",
+        0
+      ],
+      "latent_image": [
+        "6",
+        1
+      ]
+    }
+  },
+  "12": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "11",
+        0
+      ],
+      "vae": [
+        "4",
+        0
+      ]
+    }
+  },
+  "13": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "11",
+        0
+      ],
+      "vae": [
+        "5",
+        0
+      ]
+    }
+  },
+  "14": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "12",
+        0
+      ],
+      "audio": [
+        "13",
+        0
+      ],
+      "fps": 24
+    }
+  },
+  "15": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "14",
+        0
+      ],
+      "filename_prefix": "video/v141_TF03_lili_worry_cu",
+      "format": "auto",
+      "format.codec": "auto"
+    }
+  }
+}
