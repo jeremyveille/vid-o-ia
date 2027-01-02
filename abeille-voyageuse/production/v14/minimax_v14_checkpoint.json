@@ -1,0 +1,58 @@
+{
+  "shots": {
+    "P01_dawn_wake": {
+      "done": true,
+      "mode": "fl2va",
+      "length": 56,
+      "steps": 20,
+      "bytes": 359587,
+      "elapsed_s": 746.0,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14\\qa\\P01_dawn_wake_strip.jpg"
+    },
+    "P02_dawn_departure": {
+      "done": true,
+      "mode": "i2v",
+      "length": 56,
+      "steps": 20,
+      "bytes": 486183,
+      "elapsed_s": 731.0,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14\\qa\\P02_dawn_departure_strip.jpg"
+    },
+    "P03_poppy_flight": {
+      "done": true,
+      "mode": "i2v",
+      "length": 56,
+      "steps": 20,
+      "bytes": 603834,
+      "elapsed_s": 751.0,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14\\qa\\P03_poppy_flight_strip.jpg"
+    },
+    "P04_poppy_landing": {
+      "done": true,
+      "mode": "fl2va",
+      "length": 56,
+      "steps": 20,
+      "bytes": 403363,
+      "elapsed_s": 806.1,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14\\qa\\P04_poppy_landing_strip.jpg"
+    },
+    "P05_tired_empathy": {
+      "done": true,
+      "mode": "i2v",
+      "length": 56,
+      "steps": 20,
+      "bytes": 471837,
+      "elapsed_s": 755.9,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14\\qa\\P05_tired_empathy_strip.jpg"
+    },
+    "P06_organic_healing": {
+      "done": true,
+      "mode": "fl2va",
+      "length": 56,
+      "steps": 20,
+      "bytes": 457706,
+      "elapsed_s": 806.2,
+      "strip": "C:\\Users\\jerem\\vidéo ia\\abeille-voyageuse\\production\\v14\\qa\\P06_organic_healing_strip.jpg"
+    }
+  }
+}
