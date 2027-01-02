@@ -486,3 +486,15 @@
     - `masters/Pilote_Emotionnel_Fleur_Fatiguee_V14_1_FR_Natif_1080p30.mp4` (`37,41 Mo`, `30,49 s`).
 - **Planning complet 23 scènes (`STORYBOARD_COMPLET_V14_1.md` & `PLANNING_PRODUCTION_V14_1.json`) :** `125` clips H3 `56f`, `125` keyframes, **`~33,8 h` GPU** estimées en 4 lots reprenables. Rapport complet : `production/v14_1/RAPPORT_QA_V14_1.md`.
 - **En attente :** validation humaine des deux pilotes V14.1, du choix des voix secondaires et du téléchargement de `Qwen3-TTS-12Hz-1.7B-Base` avant lancement du film complet.
+
+---
+
+## 25. Refonte Narrative Cinéma V14.2 (`production/v14_2/`) — **0 % Narration, Voix Natives `fr-FR`, Ambiances & Silences *Ma* (02/01/2027)**
+
+> **Diagnostic V14.1 :** *Fleur Fatiguée* contenait encore `17,0 %` de narration extérieure, `39,2 %` de dialogue et `100 %` de musique continue ; *Pilote V14.1* contenait `66,0 %` de dialogue et `100 %` de musique continue (aspect « livre audio illustré »).
+> **Objectif V14.2 (« montrer plutôt que raconter ») :** **`0,0 %` de narration** dans les deux pilotes (`≤ 5 %` sur le film complet), dialogues spontanés naturels, voix natives métropolitaines verrouillées (`fr-FR-EloiseNeural` = Lili, `fr-FR-VivienneMultilingualNeural` = Fleur fatiguée), **7 couches d'ambiances/bruitages stéréo `48 kHz`**, musique sélective (`48–52 %`) et vrais silences *Ma* (`72–87 %` hors parole).
+
+- **Pilote Principal V14.2 Cinéma FR :** `production/v14_2/masters/L_Abeille_Voyageuse_Pilote_V14_2_Cinema_FR_1080p30.mp4` (`19,32 s`, `25,61 Mo`, `1080p30 CFR`, `0,0 %` narration, `13,4 %` dialogue, `86,6 %` respiration/nature, `48,4 %` musique, `-16,2 LUFS`, TP `-1,5 dBTP`).
+- **Pilote Émotionnel *La Fleur Fatiguée* V14.2 Cinéma FR :** `production/v14_2/masters/Pilote_Emotionnel_Fleur_Fatiguee_V14_2_Cinema_FR_1080p30.mp4` (`34,54 s`, `45,79 Mo`, `1080p30 CFR`, `0,0 %` narration, `27,8 %` dialogue, `72,2 %` respiration/nature, `52,4 %` musique, `-16,9 LUFS`, TP `-1,5 dBTP`).
+- **Documentation & comparaison :** `SCENARIO_CINEMA_V14_2.md`, `RAPPORT_COMPARAISON_V14_1_VS_V14_2.md`, `qa/v142_metrics_comparison.json`, `qa/v142_pilot_cinema_sheet.jpg`, `qa/v142_fleur_fatiguee_cinema_sheet.jpg`.
+- **Statut :** en attente de validation humaine avant lancement des lots du film complet. Aucune version antérieure modifiée.

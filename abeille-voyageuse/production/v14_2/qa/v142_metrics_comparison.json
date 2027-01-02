@@ -1,0 +1,32 @@
+{
+  "v14_2_pilot": {
+    "file": "L_Abeille_Voyageuse_Pilote_V14_2_Cinema_FR_1080p30.mp4",
+    "total_s": 19.32,
+    "size_mb": 25.61,
+    "narration_s": 0.0,
+    "narration_pct": 0.0,
+    "dialogue_s": 2.59,
+    "dialogue_pct": 13.4,
+    "non_speech_s": 16.73,
+    "non_speech_pct": 86.6,
+    "music_s": 9.35,
+    "music_pct": 48.4,
+    "lufs": -16.2,
+    "tp_dbfs": -1.5
+  },
+  "v14_2_fleur_fatiguee": {
+    "file": "Pilote_Emotionnel_Fleur_Fatiguee_V14_2_Cinema_FR_1080p30.mp4",
+    "total_s": 34.54,
+    "size_mb": 45.79,
+    "narration_s": 0.0,
+    "narration_pct": 0.0,
+    "dialogue_s": 9.59,
+    "dialogue_pct": 27.8,
+    "non_speech_s": 24.95,
+    "non_speech_pct": 72.2,
+    "music_s": 18.11,
+    "music_pct": 52.4,
+    "lufs": -16.9,
+    "tp_dbfs": -1.5
+  }
+}
